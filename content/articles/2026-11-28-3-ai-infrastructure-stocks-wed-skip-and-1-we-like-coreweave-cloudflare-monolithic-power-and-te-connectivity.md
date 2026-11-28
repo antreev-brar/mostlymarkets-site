@@ -2,7 +2,7 @@
 title = "3 AI Infrastructure Stocks We'd Skip and 1 We Like: CoreWeave, Cloudflare, Monolithic Power and TE Connectivity"
 dek = "CoreWeave burns cash, Cloudflare trades at 170 times expected earnings and Monolithic Power above its own history. TE Connectivity earns its growth and costs less than usual."
 type = "list"
-published = 2026-11-28T15:55:00-05:00
+published = 2026-11-28T15:38:00-05:00
 author = "theo-park"
 tickers = ["TEL", "CRWV", "NET", "MPWR"]
 event = "list-2026-11-28-3"
