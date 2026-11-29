@@ -85,7 +85,7 @@ like: MO
 
 **The price:** 13.1 times expected earnings, against a staples median of 17.8 times, and 14.1 times free cash flow.
 
-**What could go wrong:** Altria says it is evaluating a cash bid for Imperial Brands, a company worth about $34 billion to $35 billion, and under UK takeover rules it has until 24 December to bid or walk away, The Japan Times, MarketScreener and BayStreet reported. A deal that size, against Altria's $21.4 billion of net debt in September, would test the dividend cover; our case assumes it stays covered.
+**What could go wrong:** Altria says it is evaluating a cash bid for Imperial Brands, a company worth about $34 billion to $35 billion, and under UK takeover rules it has until 24 December to bid or walk away, The Japan Times, MarketScreener and BayStreet reported. A deal that size, against Altria's $21.4 billion of net debt in September, would test the dividend cover; our case assumes it stays covered ([our brief on the bid](/news/2026-11-26/altria-mo-confirms-it-is-weighing-an-all-cash-offer-for-imperial-brands/)).
 
 ```chart
 {"kind": "compare", "tickers": ["MO", "OKE", "HRL", "UPS"], "range": "1y", "end": "2026-11-27", "highlight": "MO",
@@ -93,4 +93,4 @@ like: MO
  "subtitle": "Share price change over 12 months, rebased, %"}
 ```
 
-We'll revisit the list after Hormel's report on Thursday and once Altria decides on Imperial, by 24 December.
+We'll revisit the list after Hormel's report on Thursday and once Altria decides on Imperial, by 24 December. Our [breakdown of Altria](/news/2026-11-26/altria-mo-eyes-imperial-brands-as-its-cigarette-volumes-shrink-is-the-business-still-strong/) has the full case.
