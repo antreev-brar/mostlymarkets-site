@@ -17,7 +17,7 @@ sources = [
   "https://www.tradingview.com/news/seekingalpha:17bae9527094b:0-nvidia-to-deploy-ai-factories-in-israel-with-200-000-gpus-through-2030/",
 ]
 cover_brief = "A busy maximalist cartoon of a sunny Mediterranean building site by the sea, packed edge to edge with cheering grey-haired builders in hard hats as a giant plain green computer chip the size of a house is lowered by a tall crane onto a half-built hall full of glowing server racks in the centre, and fixed straight across the chip's flat front, facing the viewer, is a huge flat white board in plain thick black block capitals reading 'NVIDIA', while directly above it from the crane arm hangs one huge flat blue banner in plain white block capitals reading 'AI FACTORIES', while a balding foreman waves a long blank contract, four middle-aged builders push wheelbarrows of plain chips toward four separate halls, a bearded engineer unrolls blueprints, a grey-haired electrician drags a thick power cable from a substation, a calendar post shows a blank page, a cement mixer turns, a clerk checks a clipboard of permits, a coffee cart serves tired workers, a news crew films from a scaffold, a cat naps on a crate and a pigeon sits on the crane hook; every other surface is plain and unlettered"
-cover_alt = "A cartoon of a crane lowering an NVIDIA chip onto a seaside data hall under a AI FACTORIES banner"
+cover_alt = "A cartoon of a crane lowering an NVIDIA chip onto a seaside data hall under an AI FACTORIES banner"
 cover_text = ["NVIDIA", "AI FACTORIES"]
 +++
 
