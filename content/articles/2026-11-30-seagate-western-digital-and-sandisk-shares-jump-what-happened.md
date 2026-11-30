@@ -22,7 +22,7 @@ sources = [
   "https://finance.yahoo.com/technology/ai/articles/mu-sndk-skhy-jump-overnight-083558184.html",
   "https://www.moomoo.com/news/post/1006145685/is-the-projected-memory-chip-oversupply-in-2028-29-a",
   "https://stocktwits.com/news-articles/markets/equity/sndk-mu-wdc-other-memory-stocks-rally-as-investors-return-to-beaten-down-ai-names/cNbCupeR9ND",
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRVM05UekM0Z3VoS2hRSm1BQWJ1WmlNM0hpV21hczFKNkt3WlAyams5MlJ0ZTkzNkk",
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRVM05UekM0Z3VoS2hRSm1BQWJ1WmlNM0hpV21hczFKNkt3WlAyams5MlJ0ZTkzNkk4bUtKWjlPaWFJbDZiU2d6RnJQQ08tczV2UUhhUDV4VDMzR0VJUTJ2bmJCQ2dzb08xcDk2azViWS1TQ2N4QllSemQ5a0hHa1ZPa0FEbktBVHZaM0NIbnFFMl9KdUVOWFlIUTZSUE1EcXAxMkZJR2ZwbngweUJkRHJLMjZoQy1FRHZKYTZ1c3FjcENY?oc=5",
   "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B10K:0-us-stocks-open-higher-as-ai-recovery-continues-after-choppy-run/",
 ]
 +++
