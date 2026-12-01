@@ -2,7 +2,7 @@
 title = "Waymo Picks AMD (AMD) Processors for Its Robotaxis in a Multiyear Deal"
 dek = "AMD was up 7.3% as of 12:15 p.m. ET on Tuesday after Alphabet's Waymo chose its x86 embedded processors for its self-driving computer. Terms weren't disclosed."
 type = "brief"
-published = 2026-12-01T12:34:00-05:00
+published = 2026-12-01T12:28:00-05:00
 author = "dev-malhotra"
 tickers = ["AMD", "GOOGL", "INTC"]
 themes = ["ai-capex"]
@@ -25,6 +25,6 @@ sources = [
 
 On Tuesday, Alphabet's ($GOOGL) self-driving unit Waymo said it had chosen AMD's ($AMD) embedded processors, including its x86 chips, to help run the computer in its robotaxis under a multiyear partnership, the companies said in a release, and Bloomberg reported. Neither side disclosed the value or length of the deal. AMD **rose 7.3%** to $459.03 as of 12:15 p.m. ET, up from a 4.4% gain at 10:30 a.m., before the announcement, when it was rising with the rest of AI hardware ([our morning story](/news/2026-12-01/coherent-amd-and-vertiv-shares-jump-what-happened/)).
 
-The chips will handle sensor processing, perception and real-time vehicle control as Waymo grows its fleet, the release said. The win is partly a swap: Waymo's earlier vehicles ran on Intel ($INTC) processors from the same x86 family. In August Waymo said it had designed its own chip for sensor data and named AMD among seven outside suppliers, alongside Nvidia, its blog and The Next Web reported, so AMD's role is now spelled out.
+The chips will handle sensor processing, perception and real-time vehicle control as Waymo grows its fleet, the release said. Waymo's earlier vehicles ran on Intel ($INTC) processors from the same x86 family. In August Waymo said it had designed its own chip for sensor data and named AMD among seven outside suppliers, alongside Nvidia, its blog and The Next Web reported, so AMD's role is now spelled out.
 
 For AMD the deal adds a named, long-term customer outside the data center. What isn't known yet is the size: neither company said how many vehicles the chips will go into or what Waymo will pay.
