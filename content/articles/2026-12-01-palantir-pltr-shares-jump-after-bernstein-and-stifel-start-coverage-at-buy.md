@@ -36,7 +36,7 @@ Shares of data-analytics software maker Palantir Technologies ($PLTR) **jumped 5
 Bernstein sees a path for Palantir to reach $100 billion of annual recurring revenue within ten years, as a software platform for the world's largest organizations, Stocktwits and TipRanks reported. Stifel analyst Brad Reback called it a clear beneficiary of sovereign AI, governments building their own AI systems, and based his target on about 45 times Stifel's estimate of 2028 free cash flow of $11.1 billion, according to Investing.com and Seeking Alpha.
 
 ## Why it matters
-The two notes take on the worry that has dogged the stock since its [third-quarter report](/news/2026-11-03/palantir-pltr-shares-slide-as-its-new-contracts-grow-just-6/): that a valuation this high leaves no room for slower contract growth. Stifel's \$205 target, 22% above Monday's close, rests on paying 45 times free cash flow two years out, which shows how much growth even the bulls are pricing in.
+The two notes take on the worry that has dogged the stock since its [third-quarter report](/news/2026-11-03/palantir-pltr-shares-slide-as-its-new-contracts-grow-just-6/): that a valuation this high leaves no room for slower contract growth. Stifel's $205 target, 22% above Monday's close, rests on paying 45 times free cash flow two years out, which shows how much growth even the bulls are pricing in.
 
 ## What the market is telling us
 Palantir's shares moved 5% or more on 38 of the last 252 sessions, so a move this size is common for the stock. At Monday's $168.39 close the stock was down 5.3% this year and 19.4% below its 52-week closing high of $209.05 from 9 October.
