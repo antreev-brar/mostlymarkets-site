@@ -23,7 +23,7 @@ sources = [
 ]
 +++
 
-South Korea's chip exports rose **265% from a year earlier** to a record $62.98 billion in November, the trade ministry said on Tuesday, as reported by CNBC and the Seoul Economic Daily. Total exports doubled to a record $121.64 billion, and chips made up 51.8% of them, the first month above half.
+South Korea's chip exports rose **265% from a year earlier** to a record $63 billion ($62.98 billion) in November, the trade ministry said on Tuesday, as reported by CNBC and the Seoul Economic Daily. Total exports doubled to a record $121.64 billion, and chips made up 51.8% of them, the first month above half.
 
 Korea is home to Samsung and SK Hynix, the two biggest memory makers, so its customs data is the earliest monthly read on memory prices and volumes. The ministry credited AI demand for high-bandwidth memory and data-center solid-state drives, which has kept memory prices high, the reports said. That backs up the KB Securities note that drove [Monday's jump in Seagate, Western Digital and Sandisk](/news/2026-11-30/seagate-western-digital-and-sandisk-shares-jump-what-happened/), and it came in the same November that the S&P 500 lost 3.1%. Micron ($MU) was up 2.7% before the bell as of 6:15 a.m. ET and Sandisk ($SNDK) 1.6%.
 
