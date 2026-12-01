@@ -40,7 +40,7 @@ The target sits about 35% above Monday's close of $408.90. Susquehanna pointed t
 
 The e-commerce point is the one the stock now rests on. AppLovin's engine picks which ads to show inside mobile games, and its growth case depends on getting retailers and other non-game advertisers to pay for the same reach. Its third-quarter sales rose 55% and its forecast beat estimates, sending the stock [up 31% on 5 November](/news/2026-11-05/applovin-app-soars-31-as-q3-sales-rise-55-and-its-forecast-tops-estimates/), and it has since held talks to buy the ad-tech firm Criteo, [Reuters reported](/news/2026-11-18/applovin-app-is-in-talks-to-buy-ad-tech-firm-criteo-reuters-reports/) on 18 November.
 
-AppLovin said on Monday that it will take part in the UBS Global Technology and AI Conference, and has not said whether the Criteo talks are still going.
+AppLovin said on Monday that it will take part in the UBS Global Technology and AI Conference, where it can update investors on the Criteo talks.
 
 ## What the market is telling us
 
