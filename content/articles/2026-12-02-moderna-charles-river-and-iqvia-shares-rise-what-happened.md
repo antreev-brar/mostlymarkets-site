@@ -25,7 +25,7 @@ sources = [
 +++
 
 ## What happened
-Shares of Moderna ($MRNA) **rose 8.0%** to $257.58 by 10:30 a.m. ET on Wednesday, and drug-testing lab operator Charles River Laboratories ($CRL) gained 5.2% and clinical-research firm IQVIA ($IQV) 4.8%, with no news from any of the three. Health-care stocks were up across our coverage, from Thermo Fisher ($TMO), up 2.7%, to Eli Lilly ($LLY), up 3.2%, while Nvidia ($NVDA) fell 4.3% and the Nasdaq Composite 0.9%.
+Shares of Moderna ($MRNA) **rose 8.0%** to $257.58 by 10:30 a.m. ET on Wednesday, and drug-testing lab operator Charles River Laboratories ($CRL) gained 5.2% and clinical-research firm IQVIA ($IQV) 4.8%, with no news from any of the three companies. (Update: IQVIA's gain followed price-target increases from Truist and Stifel after its investor day; [our story](/news/2026-12-02/iqvia-iqv-shares-jump-after-analysts-raise-targets-on-its-investor-day/).) Health-care stocks were up across our coverage, from Thermo Fisher ($TMO), up 2.7%, to Eli Lilly ($LLY), up 3.2%, while Nvidia ($NVDA) fell 4.3% and the Nasdaq Composite 0.9%.
 
 ```chart
 {"kind": "hbars", "labels": ["Moderna", "Charles River", "IQVIA", "Illumina", "Amgen", "Eli Lilly", "Thermo Fisher", "Nasdaq Composite", "Nvidia"], "values": [7.99, 5.15, 4.75, 3.68, 3.56, 3.15, 2.65, -0.92, -4.28], "unit": "%", "title": "Health care rose across the board while chips fell", "subtitle": "Change from Tuesday's close as of 10:30 a.m. ET, %", "source": "Mostly Markets quote data"}
