@@ -2,7 +2,7 @@
 title = "Stock Market Today: Nvidia Drags the Nasdaq Lower as Health Care Lifts the Dow"
 dek = "The Nasdaq fell 0.45% on Wednesday as Nvidia dropped 3.2% before Jensen Huang's Senate hearing, while health care pushed the Dow up 0.63%. Salesforce sank 11% after hours."
 type = "market-wrap"
-published = 2026-12-02T16:45:00-05:00
+published = 2026-12-02T16:29:30-05:00
 author = "nora-whitfield"
 tickers = ["NVDA", "AMGN", "F", "CRM", "SNOW"]
 logos = ["NVDA", "AMGN", "CRM"]
