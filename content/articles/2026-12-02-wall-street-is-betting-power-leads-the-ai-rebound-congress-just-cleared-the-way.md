@@ -1,6 +1,6 @@
 +++
 title = "Wall Street Is Betting Power Leads the AI Rebound. Congress Just Cleared the Way"
-dek = "The House passed a permitting overhaul 249-176 on Monday as Bloom Energy rose 45% in a week. But the bill also bills data centers for the grid, and turbine orders are cooling."
+dek = "The House passed a permitting overhaul 249-176 on Tuesday as Bloom Energy rose 45% in a week. But the bill also bills data centers for the grid, and turbine orders are cooling."
 type = "narrative"
 published = 2026-12-02T07:29:28-05:00
 author = "dev-malhotra"
@@ -46,19 +46,19 @@ sources = [
 ]
 +++
 
-The story investors are telling about AI has moved from chips to electricity: the binding limit on how fast data centers get built is power, so the companies that make, wire and deliver it should lead the recovery from November's tech rout. On Monday, 1 December, Washington handed that story its biggest prop yet, when the House passed the Bipartisan American Affordability and Jobs Act, a permitting overhaul for power plants and transmission lines, by **249 to 176**, sending it to President Trump, CNBC and NPR reported.
+The story investors are telling about AI has moved from chips to electricity: the binding limit on how fast data centers get built is power, so the companies that make, wire and deliver it should lead the recovery from November's tech rout. On Tuesday, 1 December, Washington handed that story its biggest prop yet, when the House passed the Bipartisan American Affordability and Jobs Act, a permitting overhaul for power plants and transmission lines, by **249 to 176**, sending it to President Trump, CNBC and NPR reported.
 
-The stocks had already started running. Bloom Energy ($BE), the fuel-cell maker, closed Monday **up 45.3%** from its 24 November close in our prices, after a SpaceX filing for 4.3 gigawatts of its cells. Quanta Services ($PWR), the biggest US power-line builder, jumped 9.4% on Monday alone. Nvidia ($NVDA) gained 0.8% over the same four sessions.
+The stocks had already started running. Bloom Energy ($BE), the fuel-cell maker, closed Tuesday **up 45.3%** from its 24 November close in our prices, after a SpaceX filing for 4.3 gigawatts of its cells. Quanta Services ($PWR), the biggest US power-line builder, jumped 9.4% on Tuesday alone. Nvidia ($NVDA) gained 0.8% over the same four sessions.
 
 ```stat
-[{"value": "249-176", "label": "House vote on Monday", "note": "Senate passed it 62-33 on 19 November; now awaits Trump's signature", "tone": "up"},
+[{"value": "249-176", "label": "House vote on Tuesday", "note": "Senate passed it 62-33 on 19 November; now awaits Trump's signature", "tone": "up"},
  {"value": "+45.3%", "label": "Bloom Energy since 24 November", "note": "Close 24 November to close 1 December, our prices", "tone": "up"},
  {"value": "+0.8%", "label": "Nvidia, same four sessions", "note": "The chip leader barely moved while power names ran", "tone": "up"}]
 ```
 
 ```highlights
 The short version
-- **What's happening:** Power-equipment stocks have led the AI rebound since 24 November, and Congress cleared a law on Monday that speeds approvals for power plants and grid lines.
+- **What's happening:** Power-equipment stocks have led the AI rebound since 24 November, and Congress cleared a law on Tuesday that speeds approvals for power plants and grid lines.
 - **Why it matters:** If power is what limits AI building, the sellers of turbines, fuel cells, cooling and grid work hold the scarce asset, and the law makes their customers' projects faster to start.
 - **Our read:** Partly supported. Demand is real and in filings, but the same law makes big data centers pay for grid upgrades, turbine orders slowed last quarter, and Bloom costs about 154 times its free cash flow.
 ```
