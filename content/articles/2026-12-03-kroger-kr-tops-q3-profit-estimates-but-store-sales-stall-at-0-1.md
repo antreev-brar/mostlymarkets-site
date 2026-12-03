@@ -11,6 +11,8 @@ moves = [
   { ticker = "KR", price = 64.58, change_pct = -3.53, session = "pre-market", asof = 2026-12-03T07:12:00-05:00 },
 ]
 sources = [
+  "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_PLX36JC5T:0-brief-kroger-q3-adjusted-eps-usd-1-23-vs-ibes-estimate-usd-1-16/",
+  "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47E0V0:0-grocer-kroger-misses-comparable-sales-estimate-as-consumers-trade-down/",
   "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
   "https://www.prnewswire.com/news-releases/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026-302956067.html",
   "https://kalkine.com/news/announcements/kroger-q3-2026-eps-123-new-2b-buyback-approved",
@@ -24,7 +26,7 @@ cover_alt = "A cartoon of a KROGER grocery basket marching on a treadmill in a s
 cover_text = ["KROGER", "STUCK AT ZERO"]
 +++
 
-Kroger ($KR) reported fiscal third-quarter adjusted earnings of **$1.23 a share** before the open on Thursday, up 17% from a year earlier and above the $1.16 analysts expected, according to the consensus compiled by Investing.com (Zacks had $1.17). Sales rose 3.0% to $34.87 billion, ahead of the $34.6 billion expected, but identical sales without fuel, the grocer's measure of sales at stores open a year, rose just 0.1%. The shares **fell 3.5%** to $64.58 in pre-market trading as of 7:12 a.m. ET.
+Kroger ($KR) reported fiscal third-quarter adjusted earnings of **$1.23 a share** before the open on Thursday, up 17% from a year earlier and above the $1.16 analysts expected, according to LSEG I/B/E/S data cited by Reuters. Sales rose 3.0% to $34.87 billion, ahead of the $34.6 billion expected, but identical sales without fuel, the grocer's measure of sales at stores open a year, rose just 0.1%, short of what analysts expected, Reuters reported. The shares **fell 3.5%** to $64.58 in pre-market trading as of 7:12 a.m. ET.
 
 ```chart
 {"kind": "bars", "labels": ["Q3 FY24", "Q4 FY24", "Q2 FY25", "Q3 FY25", "Q4 FY25", "Q2 FY26", "Q3 FY26"],
@@ -37,8 +39,8 @@ Kroger ($KR) reported fiscal third-quarter adjusted earnings of **$1.23 a share*
 ```highlights
 Kroger (KR) Q3 FY2026 highlights
 - **Sales:** $34.87 billion vs analyst estimates of $34.6 billion (Investing.com), up 3.0% year on year, a 0.8% beat
-- **Adjusted EPS:** $1.23 vs $1.16 expected (Investing.com; Zacks $1.17), a 6% beat, up from $1.05; GAAP EPS $1.11 against a $2.02 loss a year ago
-- **Identical sales without fuel:** up 0.1%, from 0.2% in Q2 and 2.6% a year ago (a 1.43-point drag from Medicare drug-price rules)
+- **Adjusted EPS:** $1.23 vs $1.16 expected (LSEG I/B/E/S via Reuters; Zacks $1.17), a 6% beat, up from $1.05; GAAP EPS $1.11 against a $2.02 loss a year ago
+- **Identical sales without fuel:** up 0.1%, below estimates, from 0.2% in Q2 and 2.6% a year ago (a 1.43-point drag from Medicare drug-price rules)
 - **Adjusted eCommerce sales:** up 16%; retail media revenue up 27%
 - **Full-year adjusted EPS guidance:** $5.20 to $5.35, from $5.10 to $5.30; identical sales and FIFO operating profit now at the low end
 - **New buyback:** $2 billion, to be completed by the end of fiscal 2027

@@ -16,6 +16,7 @@ sources = [
   "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63819755/dollar-general-salesforce-and-3-stocks-to-watch-heading-into-thursday-2",
   "https://www.tradingview.com/news/tradingview:bcfd566033e59:0-dg-q3-26-earnings-eps-estimate-is-1-42-usd/",
   "https://www.nasdaq.com/market-activity/earnings",
+  "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E0EP:0-dollar-general-q3-sales-slightly-miss-estimates-lifts-outlook/",
   "https://www.sec.gov/Archives/edgar/data/29534/000110465925118286/tm2532496d1_ex99.htm",
 ]
 cover_brief = "A busy maximalist cartoon of a crowded small-town discount store parking lot on a grey December morning, packed edge to edge with grey-haired shoppers in winter coats and balding middle-aged traders in overcoats: in the centre a giant plain yellow shopping cart, loaded high with plain cereal boxes and paper towels, rolls up a ramp and stalls at a flat plateau at the top, its front wheels spinning in the air, with a very wide flat white board fixed straight across the cart's front, facing the viewer, reading in plain thick black block capitals 'DOLLAR GENERAL', while directly above the cart hangs a huge flat red banner reading in plain thick white block capitals 'FLAT Q4', while all around traders in overcoats leap back clutching their hats, a grey-haired store manager waves a long blank receipt, a plain unbadged delivery truck unloads crates, a middle-aged cashier counts coins, plain gift boxes tumble off the cart, a news crew films from a bench and a pigeon pecks at spilled popcorn; every other sign is blank"
@@ -23,7 +24,7 @@ cover_alt = "A cartoon of a DOLLAR GENERAL shopping cart stalling at the top of 
 cover_text = ["DOLLAR GENERAL", "FLAT Q4"]
 +++
 
-Dollar General ($DG) reported fiscal third-quarter earnings of **$1.49 a share** before the open on Thursday, up 16.4% from a year earlier and above the $1.40 analysts expected, the Zacks consensus shown on Nasdaq's earnings calendar. Net sales rose 4.5% to $11.13 billion, in line with the $11.14 billion Benzinga's survey expected, and same-store sales rose 3.1%. The shares **fell 5.7%** to $125.70 in pre-market trading as of 7:14 a.m. ET. The full-year forecast it nudged up implies a fourth quarter with little or no profit growth.
+Dollar General ($DG) reported fiscal third-quarter earnings of **$1.49 a share** before the open on Thursday, up 16.4% from a year earlier and above the $1.40 analysts expected, the Zacks consensus shown on Nasdaq's earnings calendar. Net sales rose 4.5% to $11.13 billion, a hair short of the $11.14 billion Benzinga's survey expected (Reuters also called it a slight miss), and same-store sales rose 3.1%. The shares **fell 5.7%** to $125.70 in pre-market trading as of 7:14 a.m. ET. The full-year forecast it nudged up implies a fourth quarter with little or no profit growth.
 
 ```chart
 {"kind": "bars", "labels": ["Q4 FY24", "Q1 FY25", "Q2 FY25", "Q3 FY25", "Q4 FY25", "Q1 FY26", "Q2 FY26", "Q3 FY26"],
@@ -35,7 +36,7 @@ Dollar General ($DG) reported fiscal third-quarter earnings of **$1.49 a share**
 
 ```highlights
 Dollar General (DG) Q3 FY2026 highlights
-- **Net sales:** $11.13 billion vs analyst estimates of $11.14 billion (Benzinga), up 4.5% year on year, in line
+- **Net sales:** $11.13 billion vs analyst estimates of $11.14 billion (Benzinga), up 4.5% year on year, a slight miss
 - **Diluted EPS:** $1.49 vs $1.40 expected (Zacks via Nasdaq), a 6% beat, up from $1.28
 - **Same-store sales:** up 3.1% (traffic up 1.4%, average basket up 1.6%), slower than Q2's 3.5%
 - **Operating profit:** $476.5 million, up 11.9%; gross margin 30.6%, up 0.65 points
