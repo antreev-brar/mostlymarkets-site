@@ -26,7 +26,7 @@ sources = [
 
 Goldman Sachs analyst James Schneider upgraded Micron ($MU) to Buy from Neutral on Thursday, calling the stock "mispriced" after its pullback, though he cut his price target to **$1,100** from $1,250, Yahoo Finance and TheFly reported. Micron rose 4.8% to $754.00 by 10:30 a.m. ET.
 
-It was one of six rating changes in Goldman's 2027 chip outlook: Texas Instruments ($TXN) rose to Neutral from Sell, while Seagate ($STX) and NXP ($NXPI) were cut to Neutral and onsemi ($ON) to Sell,, Seagate on Toshiba's plans to make more hard drives and the other two on their reliance on carmakers, Yahoo Finance, Seeking Alpha and GuruFocus reported. Goldman expects AI data-center building to be stronger in 2028 than in 2027.
+It was one of six rating changes in Goldman's 2027 chip outlook: Texas Instruments ($TXN) rose to Neutral from Sell, while Seagate ($STX) and NXP ($NXPI) were cut to Neutral and onsemi ($ON) to Sell: Seagate on Toshiba's plans to make more hard drives and the other two on their reliance on carmakers, Yahoo Finance, Seeking Alpha and GuruFocus reported. Goldman expects AI data-center building to be stronger in 2028 than in 2027.
 
 The upgrade lands on a stock that closed Wednesday **40.7% below** its 25 June closing high of $1,213.56, though still up 152.1% this year, by our prices. Micron reports its next quarter on 17 December, which will show whether memory prices are still rising.
 
