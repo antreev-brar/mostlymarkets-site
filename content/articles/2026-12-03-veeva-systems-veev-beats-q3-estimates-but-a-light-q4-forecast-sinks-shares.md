@@ -2,7 +2,7 @@
 title = "Veeva Systems (VEEV) Beats Q3 Estimates, but a Light Q4 Forecast Sinks Shares"
 dek = "Veeva's revenue rose 18% to $953.4 million, beating estimates, but its Q4 EPS forecast of $2.29 fell short of the $2.31 expected. Shares fell 7.6% after hours."
 type = "earnings-recap"
-published = 2026-12-03T17:14:00-05:00
+published = 2026-12-03T16:33:00-05:00
 author = "dev-malhotra"
 tickers = ["VEEV"]
 event = "recap-VEEV-2026-12-03"

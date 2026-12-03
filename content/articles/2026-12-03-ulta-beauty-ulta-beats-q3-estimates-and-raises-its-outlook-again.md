@@ -2,7 +2,7 @@
 title = "Ulta Beauty (ULTA) Beats Q3 Estimates and Raises Its Outlook Again"
 dek = "Ulta's sales at stores open a year rose 5.8%, EPS of $5.90 beat forecasts, and it raised its full-year EPS range to $29.05 to $29.25. Shares rose 2.2% after hours."
 type = "earnings-recap"
-published = 2026-12-03T16:58:00-05:00
+published = 2026-12-03T16:31:00-05:00
 author = "claire-okafor"
 tickers = ["ULTA"]
 event = "recap-ULTA-2026-12-03"

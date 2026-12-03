@@ -2,7 +2,7 @@
 title = "Stock Market Today: Security Stocks Soar and Bitcoin Sinks on the NSA Encryption Call"
 dek = "F5 rose 18.1% and Palo Alto 14.2% while bitcoin fell 12.8% and Strategy 15.5% on Thursday after the NSA's quantum warning. The S&P 500 ended up 0.06%."
 type = "market-wrap"
-published = 2026-12-03T16:45:00-05:00
+published = 2026-12-03T16:29:00-05:00
 author = "nora-whitfield"
 tickers = []
 event = "wrap-2026-12-03"
