@@ -2,7 +2,7 @@
 title = "Kroger (KR) Tops Q3 Profit Estimates, but Store Sales Stall at 0.1%"
 dek = "Kroger's adjusted EPS of $1.23 beat the $1.16 expected, but sales at stores open a year rose just 0.1% and it now sees full-year sales at the low end. The stock fell 3.5% before the open."
 type = "earnings-recap"
-published = 2026-12-03T07:40:00-05:00
+published = 2026-12-03T07:31:00-05:00
 author = "claire-okafor"
 tickers = ["KR", "WMT", "COST"]
 event = "recap-KR-2026-12-03"
