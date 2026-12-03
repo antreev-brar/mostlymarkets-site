@@ -26,4 +26,4 @@ Hormel Foods ($HRL) reported fiscal fourth-quarter adjusted earnings of **34 cen
 
 The bigger problem is next year. Hormel guided fiscal 2027 adjusted EPS to **$1.32 to $1.42**, below the roughly $1.48 analysts expected, Investing.com said, and plans marketing spending "significantly above recent levels," which squeezes profit while it tries to win back volume. It raised its dividend 1%, to an annual $1.18 a share. The shares fell 4.9% to $20.98 before the open, as of 7:10 a.m. ET, and were already 16.8% below their June high.
 
-The outlook already counts a drag on EPS from Brakebush Brothers, the chicken processor it just finished buying, and a boost from an extra 53rd week, the release said, so the gap to forecasts comes from the base business.
+The outlook already counts a drag on EPS from Brakebush Brothers, the chicken processor it just finished buying, and a boost from an extra 53rd week, the release said.
