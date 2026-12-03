@@ -1,0 +1,340 @@
+{
+ "id": "list-2026-12-03-3",
+ "kind": "list",
+ "story_type": "list",
+ "priority": 48,
+ "created": "2026-12-03T13:30:14-05:00",
+ "expires": "2026-12-03T23:59:00-05:00",
+ "tickers": [],
+ "headline_hint": "3 Value Stocks We Like and 1 We'd Skip",
+ "instructions": "Theme: Value, screened on the lowest forward P/E among companies whose revenue grew over the last 12 months. Pick 3 to like and 1 to skip from pack.candidates (picks block: like: A, B, C / skip: E). Every reason must rest on a dated number from data/fundamentals or the latest results, and on what changed recently (the stock's latest news in data/news/<T>.json). The candidates leave out the stocks in our lists of the last 14 days. Follow the list template in docs/STYLE.md.",
+ "quotes_asof": "2026-12-03T13:30:09-05:00",
+ "pack": {
+  "theme": "value",
+  "screen": "the lowest forward P/E among companies whose revenue grew over the last 12 months",
+  "like": 3,
+  "skip": 1,
+  "candidates": [
+   {
+    "ticker": "VLO",
+    "name": "Valero Energy",
+    "industry": "Oil & Gas Refining & Marketing",
+    "metric": 6.16,
+    "price": 359.7,
+    "pe": 8.09,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 153327000000,
+     "revenue_growth_yoy_pct": 24.6,
+     "gross_margin_pct": 12.3,
+     "operating_margin_pct": 11.5,
+     "net_margin_pct": 8.4,
+     "eps_diluted": 44.48,
+     "ocf": 15959000000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "APTV",
+    "name": "Aptiv",
+    "industry": "Automotive Parts & Equipment",
+    "metric": 6.45,
+    "price": 37.67,
+    "pe": 9.75,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 16712000000,
+     "revenue_growth_yoy_pct": 4.1,
+     "gross_margin_pct": 20.0,
+     "operating_margin_pct": 8.7,
+     "net_margin_pct": 4.6,
+     "eps_diluted": 3.63,
+     "ocf": 1087000000,
+     "fcf": 393000000,
+     "fcf_margin_pct": 2.4
+    }
+   },
+   {
+    "ticker": "SYF",
+    "name": "Synchrony Financial",
+    "industry": "Consumer Finance",
+    "metric": 6.61,
+    "price": 66.34,
+    "pe": 6.93,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 19314000000,
+     "revenue_growth_yoy_pct": 2.6,
+     "gross_margin_pct": null,
+     "operating_margin_pct": null,
+     "net_margin_pct": 17.3,
+     "eps_diluted": 9.58,
+     "ocf": 9555000000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "VTRS",
+    "name": "Viatris",
+    "industry": "Pharmaceuticals",
+    "metric": 7.29,
+    "price": 19.85,
+    "pe": -37.42,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 14681000000,
+     "revenue_growth_yoy_pct": 4.3,
+     "gross_margin_pct": 35.4,
+     "operating_margin_pct": -0.0,
+     "net_margin_pct": -4.1,
+     "eps_diluted": -0.57,
+     "ocf": 2485300000,
+     "fcf": 2110400000,
+     "fcf_margin_pct": 14.4
+    }
+   },
+   {
+    "ticker": "UHS",
+    "name": "Universal Health Services",
+    "industry": "Health Care Facilities",
+    "metric": 7.66,
+    "price": 171.65,
+    "pe": 7.18,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 18352594000,
+     "revenue_growth_yoy_pct": 8.0,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 10.8,
+     "net_margin_pct": 8.0,
+     "eps_diluted": 23.91,
+     "ocf": 2056180000,
+     "fcf": 1115228000,
+     "fcf_margin_pct": 6.1
+    }
+   },
+   {
+    "ticker": "COF",
+    "name": "Capital One",
+    "industry": "Consumer Finance",
+    "metric": 7.72,
+    "price": 179.5,
+    "pe": 10.98,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 63008000000,
+     "revenue_growth_yoy_pct": 31.2,
+     "gross_margin_pct": null,
+     "operating_margin_pct": null,
+     "net_margin_pct": 17.2,
+     "eps_diluted": 16.92,
+     "ocf": 28010000000,
+     "fcf": 26254000000,
+     "fcf_margin_pct": 41.7
+    }
+   },
+   {
+    "ticker": "DVN",
+    "name": "Devon Energy",
+    "industry": "Oil & Gas Exploration & Production",
+    "metric": 8.05,
+    "price": 43.95,
+    "pe": 10.96,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 23820000000,
+     "revenue_growth_yoy_pct": 35.7,
+     "gross_margin_pct": null,
+     "operating_margin_pct": null,
+     "net_margin_pct": 15.1,
+     "eps_diluted": 4.0,
+     "ocf": 9671000000,
+     "fcf": 5218000000,
+     "fcf_margin_pct": 21.9
+    }
+   },
+   {
+    "ticker": "FANG",
+    "name": "Diamondback Energy",
+    "industry": "Oil & Gas Exploration & Production",
+    "metric": 8.1,
+    "price": 183.81,
+    "pe": 25.03,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 18609000000,
+     "revenue_growth_yoy_pct": 21.1,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 12.6,
+     "net_margin_pct": 11.0,
+     "eps_diluted": 7.34,
+     "ocf": 10359000000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "CI",
+    "name": "Cigna",
+    "industry": "Health Care Services",
+    "metric": 8.26,
+    "price": 267.33,
+    "pe": 11.83,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 286317000000,
+     "revenue_growth_yoy_pct": 6.8,
+     "gross_margin_pct": 20.7,
+     "operating_margin_pct": 3.4,
+     "net_margin_pct": 2.1,
+     "eps_diluted": 22.67,
+     "ocf": 9430000000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "PCG",
+    "name": "PG&E",
+    "industry": "Multi-Utilities",
+    "metric": 8.27,
+    "price": 14.48,
+    "pe": 10.74,
+    "ttm": {
+     "end": "2026-06-30",
+     "revenue": 25837000000,
+     "revenue_growth_yoy_pct": 5.7,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 20.0,
+     "net_margin_pct": 12.3,
+     "eps_diluted": 1.39,
+     "ocf": 8147000000,
+     "fcf": -4263000000,
+     "fcf_margin_pct": -16.5
+    }
+   },
+   {
+    "ticker": "OMC",
+    "name": "Omnicom Group",
+    "industry": "Advertising",
+    "metric": 8.51,
+    "price": 92.27,
+    "pe": 51.39,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 24757000000,
+     "revenue_growth_yoy_pct": 54.1,
+     "gross_margin_pct": 12.6,
+     "operating_margin_pct": 6.4,
+     "net_margin_pct": 2.8,
+     "eps_diluted": 1.79,
+     "ocf": 3075200000,
+     "fcf": 2863300000,
+     "fcf_margin_pct": 11.6
+    }
+   },
+   {
+    "ticker": "PRU",
+    "name": "Prudential Financial",
+    "industry": "Life & Health Insurance",
+    "metric": 8.84,
+    "price": 118.59,
+    "pe": 10.79,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 61326000000,
+     "revenue_growth_yoy_pct": 6.5,
+     "gross_margin_pct": null,
+     "operating_margin_pct": null,
+     "net_margin_pct": 6.3,
+     "eps_diluted": 10.99,
+     "ocf": 10606000000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "VTR",
+    "name": "Ventas",
+    "industry": "Health Care REITs",
+    "metric": 115.2,
+    "price": 88.13,
+    "pe": 166.75,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 6784366000,
+     "revenue_growth_yoy_pct": 22.1,
+     "gross_margin_pct": null,
+     "operating_margin_pct": null,
+     "net_margin_pct": 4.0,
+     "eps_diluted": 0.53,
+     "ocf": 1912422000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "LYV",
+    "name": "Live Nation Entertainment",
+    "industry": "Movies & Entertainment",
+    "metric": 135.92,
+    "price": 189.07,
+    "pe": -591.58,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 27878427000,
+     "revenue_growth_yoy_pct": 13.5,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 3.2,
+     "net_margin_pct": 0.5,
+     "eps_diluted": -0.17,
+     "ocf": 2046690000,
+     "fcf": 892992000,
+     "fcf_margin_pct": 3.2
+    }
+   },
+   {
+    "ticker": "CPT",
+    "name": "Camden Property Trust",
+    "industry": "Multi-Family Residential REITs",
+    "metric": 141.88,
+    "price": 98.04,
+    "pe": 9.18,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 14933000,
+     "revenue_growth_yoy_pct": 61.9,
+     "gross_margin_pct": null,
+     "operating_margin_pct": null,
+     "net_margin_pct": 7484.5,
+     "eps_diluted": 10.74,
+     "ocf": 712828000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "industry": "Automobile Manufacturers",
+    "metric": 216.59,
+    "price": 427.98,
+    "pe": 514.39,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 103570000000,
+     "revenue_growth_yoy_pct": 8.3,
+     "gross_margin_pct": 19.3,
+     "operating_margin_pct": 3.3,
+     "net_margin_pct": 3.1,
+     "eps_diluted": 0.91,
+     "ocf": 18710000000,
+     "fcf": 3303000000,
+     "fcf_margin_pct": 3.2
+    }
+   }
+  ]
+ }
+}
