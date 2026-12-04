@@ -2,7 +2,7 @@
 title = "Employers Cut 6,000 Jobs in November, Missing Forecasts Days Before a Fed Decision"
 dek = "US payrolls fell by 6,000 in November against a forecast gain of about 90,000, and earlier months were cut by 78,000. The 10-year yield fell to 5.04% as traders pared bets on Fed hikes."
 type = "macro"
-published = 2026-12-04T09:52:00-05:00
+published = 2026-12-04T09:29:00-05:00
 author = "nora-whitfield"
 tickers = []
 event = "macro-2026-12-04"
