@@ -2,7 +2,7 @@
 title = "GE Vernova (GEV) Shares Slide After a Downgrade on a Gas-Turbine Glut"
 dek = "GE Vernova fell 7.2% by 10:15 a.m. ET on Friday after Rothschild & Co Redburn cut it to Neutral, warning of a gas-turbine glut into the 2030s, a day after the CEO touted a $250 billion backlog."
 type = "why-it-moved"
-published = 2026-12-04T10:52:00-05:00
+published = 2026-12-04T10:29:00-05:00
 author = "theo-park"
 tickers = ["GEV", "VRT", "BE", "ETN"]
 reason = "Analyst downgrade"

@@ -2,7 +2,7 @@
 title = "Why Arm Holdings (ARM) Stock Is Sinking Today"
 dek = "Arm plunged 10.9% by 10:15 a.m. ET on Friday as a report that OpenAI's revenue has stalled hit AI chip stocks, a day after a short seller questioned how much of Arm's growth comes from SoftBank."
 type = "why-it-moved"
-published = 2026-12-04T11:02:00-05:00
+published = 2026-12-04T10:30:00-05:00
 author = "dev-malhotra"
 tickers = ["ARM", "CRDO", "ALAB", "MPWR", "NVDA"]
 reason = "Sector move"
