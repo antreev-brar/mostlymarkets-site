@@ -1,0 +1,254 @@
+{
+ "id": "list-2026-12-04-2",
+ "kind": "list",
+ "story_type": "list",
+ "priority": 48,
+ "created": "2026-12-04T10:30:27-05:00",
+ "expires": "2026-12-04T23:59:00-05:00",
+ "tickers": [],
+ "headline_hint": "2 Stocks We Like After Their Earnings and 1 We'd Skip",
+ "instructions": "Theme: After Earnings, screened on companies worth $10bn+ that reported results in the last seven days and that we recapped. Pick 2 to like and 1 to skip from pack.candidates (picks block: like: A, B / skip: E). Each stock's case starts from the quarter it just reported (link our recap in candidates[].our_recap), then the long-run numbers. Every reason must rest on a dated number from data/fundamentals or the latest results, and on what changed recently (the stock's latest news in data/news/<T>.json). The candidates leave out the stocks in our lists of the last 14 days. Follow the list template in docs/STYLE.md.",
+ "quotes_asof": "2026-12-04T10:30:23-05:00",
+ "pack": {
+  "theme": "after-earnings",
+  "screen": "companies worth $10bn+ that reported results in the last seven days and that we recapped",
+  "like": 2,
+  "skip": 1,
+  "candidates": [
+   {
+    "ticker": "SNOW",
+    "name": "Snowflake",
+    "industry": "Application Software",
+    "our_recap": {
+     "title": "Snowflake (SNOW) Jumps 8% as Product Revenue Growth Speeds Up to 45%",
+     "path": "/news/2026-12-02/snowflake-snow-jumps-8-as-product-revenue-growth-speeds-up-to-45/",
+     "date": "2026-12-02"
+    },
+    "quote": {
+     "price": 289.94,
+     "change_pct": 2.23,
+     "prev_close": 283.61,
+     "time": "2026-12-04T10:30:01.944-0500",
+     "mktcap": "102.291B",
+     "pe": -98.08,
+     "fpe": 102.34,
+     "yr_high": 384.56,
+     "yr_low": 118.3,
+     "ext": {
+      "session": "PRE_MKT",
+      "price": 279.2,
+      "change_pct": -1.55,
+      "time": "2026-12-04T09:29:01.488-0500"
+     }
+    },
+    "ttm": {
+     "end": "2026-07-31",
+     "revenue": 5434647000,
+     "revenue_growth_yoy_pct": 32.0,
+     "gross_margin_pct": 67.0,
+     "operating_margin_pct": -22.8,
+     "net_margin_pct": -20.1,
+     "eps_diluted": -3.18,
+     "ocf": 1253253000,
+     "fcf": 1195274000,
+     "fcf_margin_pct": 22.0
+    }
+   },
+   {
+    "ticker": "KR",
+    "name": "Kroger",
+    "industry": "Food Retail",
+    "our_recap": {
+     "title": "Kroger (KR) Tops Q3 Profit Estimates, but Store Sales Stall at 0.1%",
+     "path": "/news/2026-12-03/kroger-kr-tops-q3-profit-estimates-but-store-sales-stall-at-0-1/",
+     "date": "2026-12-03"
+    },
+    "quote": {
+     "price": 72.21,
+     "change_pct": 6.58,
+     "prev_close": 67.75,
+     "time": "2026-12-04T10:30:03.575-0500",
+     "mktcap": "42.646B",
+     "pe": 39.21,
+     "fpe": 13.26,
+     "yr_high": 76.58,
+     "yr_low": 54.15,
+     "ext": {
+      "session": "PRE_MKT",
+      "price": 68.79,
+      "change_pct": 1.54,
+      "time": "2026-12-04T09:29:28.455-0500"
+     }
+    },
+    "ttm": {
+     "end": "2026-08-15",
+     "revenue": 149326000000,
+     "revenue_growth_yoy_pct": 1.6,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 1.4,
+     "net_margin_pct": 0.7,
+     "eps_diluted": 1.85,
+     "ocf": 6708000000,
+     "fcf": 2384000000,
+     "fcf_margin_pct": 1.6
+    }
+   },
+   {
+    "ticker": "NTAP",
+    "name": "NetApp",
+    "industry": "Technology Hardware, Storage & Peripherals",
+    "our_recap": {
+     "title": "NetApp (NTAP) Tops Q2 Estimates as Revenue Jumps 35% and Raises Its Outlook Again",
+     "path": "/news/2026-12-01/netapp-ntap-tops-q2-estimates-as-revenue-jumps-35-and-raises-its-outlook-again/",
+     "date": "2026-12-01"
+    },
+    "quote": {
+     "price": 174.22,
+     "change_pct": -0.55,
+     "prev_close": 175.19,
+     "time": "2026-12-04T10:30:00.037-0500",
+     "mktcap": "34.051B",
+     "pe": 22.22,
+     "fpe": 14.93,
+     "yr_high": 240.87,
+     "yr_low": 93.69,
+     "ext": {
+      "session": "PRE_MKT",
+      "price": 171.0,
+      "change_pct": -2.39,
+      "time": "2026-12-04T08:34:25.571-0500"
+     }
+    },
+    "ttm": {
+     "end": "2026-10-30",
+     "revenue": 7986000000,
+     "revenue_growth_yoy_pct": 20.3,
+     "gross_margin_pct": 69.0,
+     "operating_margin_pct": 25.4,
+     "net_margin_pct": 19.6,
+     "eps_diluted": 7.85,
+     "ocf": 2224000000,
+     "fcf": 1919000000,
+     "fcf_margin_pct": 24.0
+    }
+   },
+   {
+    "ticker": "DG",
+    "name": "Dollar General",
+    "industry": "Consumer Staples Merchandise Retail",
+    "our_recap": {
+     "title": "Dollar General (DG) Beats Q3 Profit Estimates, but Its Forecast Implies a Flat Q4",
+     "path": "/news/2026-12-03/dollar-general-dg-beats-q3-profit-estimates-but-its-forecast-implies-a-flat-q4/",
+     "date": "2026-12-03"
+    },
+    "quote": {
+     "price": 137.68,
+     "change_pct": 2.73,
+     "prev_close": 134.02,
+     "time": "2026-12-04T10:29:56.190-0500",
+     "mktcap": "30.375B",
+     "pe": 17.89,
+     "fpe": 16.83,
+     "yr_high": 158.23,
+     "yr_low": 99.57,
+     "ext": {
+      "session": "PRE_MKT",
+      "price": 136.0,
+      "change_pct": 1.48,
+      "time": "2026-12-04T09:10:08.396-0500"
+     }
+    },
+    "ttm": {
+     "end": "2026-10-30",
+     "revenue": 44121081000,
+     "revenue_growth_yoy_pct": 4.8,
+     "gross_margin_pct": 31.3,
+     "operating_margin_pct": 5.6,
+     "net_margin_pct": 4.0,
+     "eps_diluted": 7.9,
+     "ocf": 3023503000,
+     "fcf": 1649526000,
+     "fcf_margin_pct": 3.7
+    }
+   },
+   {
+    "ticker": "ULTA",
+    "name": "Ulta Beauty",
+    "industry": "Other Specialty Retail",
+    "our_recap": {
+     "title": "Ulta Beauty (ULTA) Beats Q3 Estimates and Raises Its Outlook Again",
+     "path": "/news/2026-12-03/ulta-beauty-ulta-beats-q3-estimates-and-raises-its-outlook-again/",
+     "date": "2026-12-03"
+    },
+    "quote": {
+     "price": 679.9,
+     "change_pct": 6.83,
+     "prev_close": 636.45,
+     "time": "2026-12-04T10:30:21.152-0500",
+     "mktcap": "29.071B",
+     "pe": 24.77,
+     "fpe": 21.74,
+     "yr_high": 714.97,
+     "yr_low": 443.6,
+     "ext": {
+      "session": "PRE_MKT",
+      "price": 652.5,
+      "change_pct": 2.52,
+      "time": "2026-12-04T09:27:39.905-0500"
+     }
+    },
+    "ttm": {
+     "end": "2026-10-31",
+     "revenue": 13179386000,
+     "revenue_growth_yoy_pct": 10.0,
+     "gross_margin_pct": 39.3,
+     "operating_margin_pct": 12.5,
+     "net_margin_pct": 9.3,
+     "eps_diluted": 28.21,
+     "ocf": 1690669000,
+     "fcf": 1264981000,
+     "fcf_margin_pct": 9.6
+    }
+   },
+   {
+    "ticker": "MDB",
+    "name": "MongoDB",
+    "industry": "Application Software",
+    "our_recap": {
+     "title": "MongoDB (MDB) Beats Q3 Estimates, but Its Forecast Implies Slower Growth",
+     "path": "/news/2026-12-01/mongodb-mdb-beats-q3-estimates-but-its-forecast-implies-slower-growth/",
+     "date": "2026-12-01"
+    },
+    "quote": {
+     "price": 262.66,
+     "change_pct": 1.02,
+     "prev_close": 260.02,
+     "time": "2026-12-04T10:30:00.311-0500",
+     "mktcap": "21.146B",
+     "pe": 176.92,
+     "fpe": 34.36,
+     "yr_high": 473.1,
+     "yr_low": 215.68,
+     "ext": {
+      "session": "PRE_MKT",
+      "price": 258.34,
+      "change_pct": -0.65,
+      "time": "2026-12-04T09:30:00.289-0500"
+     }
+    },
+    "ttm": {
+     "end": "2026-10-31",
+     "revenue": 2936163000,
+     "revenue_growth_yoy_pct": 26.7,
+     "gross_margin_pct": 72.9,
+     "operating_margin_pct": 1.3,
+     "net_margin_pct": 4.2,
+     "eps_diluted": 1.48,
+     "ocf": 696826000,
+     "fcf": 687478000,
+     "fcf_margin_pct": 23.4
+    }
+   }
+  ]
+ }
+}
