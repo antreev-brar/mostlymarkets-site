@@ -18,7 +18,7 @@ cover_alt = "A cartoon of a lagging BANK OF AMERICA rowing boat with a snapped o
 cover_text = ["BANK OF AMERICA", "SINCE 2021"]
 +++
 
-Some Bank of America ($BAC) investors have privately asked whether Chief Executive Brian Moynihan should step down, the Wall Street Journal reported late on Friday, as carried by Investing.com. Their complaints are weak shareholder returns and the bank's pandemic-era build-up of low-yielding bonds, which still weighs on its earnings, the Journal and BigGo Finance reported. Some also see the board as too close to Moynihan to push for change, the reports said.
+Some Bank of America ($BAC) investors have privately asked whether Chief Executive Brian Moynihan should step down, the Wall Street Journal reported late on Friday, as carried by Investing.com. Their complaints are weak shareholder returns and the bank's pandemic-era build-up of low-yielding bonds, which left it with billions in unrealized losses, the Journal and BigGo Finance reported. Some also see the board as too close to Moynihan to push for change, the reports said.
 
 ```stat
 [{"ticker": "BAC", "metric": "ytd", "date": "2026-12-04", "label": "Bank of America this year", "note": "To $46.80, 27.8% below its August high"},
@@ -27,4 +27,4 @@ Some Bank of America ($BAC) investors have privately asked whether Chief Executi
 
 The gap is the case in one number. Since 3 December 2021, Bank of America's shares have risen **6.7%**, while JPMorgan ($JPM) has doubled, by our price data; the stock is down 14.9% this year, against 1.4% for JPMorgan. No investor is named in the report, and Bank of America did not announce any change, so this is pressure, not a plan.
 
-What isn't known yet: whether any large holder will say it in public, and how the board responds; neither the bank nor the board had commented in the coverage.
+What isn't known yet: whether any large holder will say it in public,, and how the board responds.
