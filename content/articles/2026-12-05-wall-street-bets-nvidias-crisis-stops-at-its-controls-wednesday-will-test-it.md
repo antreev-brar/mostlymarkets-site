@@ -20,6 +20,8 @@ sources = [
   "https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026",
   "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1YD:0-nvidia-files-non-timely-10-q-with-sec-identifies-material-weaknesses-in-financial-reporting/",
   "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+  "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+  "https://www.businesstoday.in/latest/corporate/story/governance-crisis-nvidia-misses-10-q-deadline-for-first-time-since-2006-probes-ex-sales-chief-ajay-puri-571412-2026-12-05",
   "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
   "https://www.theregister.com/2024/10/30/supermicro_audit_ey_quit",
   "https://www.kiplinger.com/investing/stocks/super-micro-stock-plunges-as-delisting-fears-rise-what-to-know",
@@ -61,7 +63,7 @@ The notice says the weaknesses did not cause a misstatement of past financial st
 
 ### 2. The weaknesses are about people, not transactions
 
-The notice names two: senior management "failed to set an appropriate tone at the top," and executives did not report relationships as Nvidia's policies require, the filing says and Stock Analysis and 24/7 Wall St reported. That matches the board's probe, opened on 8 November, into Huang's relationship with a former executive of Megaspeed, the Singapore firm at the center of the smuggling allegations.
+The notice names two: senior management "failed to set an appropriate tone at the top," and executives did not report relationships as Nvidia's policies require, the filing says and Stock Analysis and 24/7 Wall St reported. Hotline reports about former sales chief Jay Puri, whose wife was a senior sales executive at customer Super Micro, were not passed up the line, CNBC and Business Today reported; the board's probe, opened on 8 November, also covers Huang's relationship with a former executive of Megaspeed, the Singapore firm at the center of the smuggling allegations.
 
 ```chart
 {"kind": "price", "ticker": "NVDA", "range": "3m", "end": "2026-12-04", "mark": "last",
@@ -107,7 +109,7 @@ The first is the strongest. Governance failures cost a multiple; an export-compl
 | Company | How it's exposed | Stock this year |
 |---|---|---|
 | Nvidia ($NVDA) | The 10-Q, the Taiwan review and the probes | -25.6% |
-| Super Micro ($SMCI) | Named in the smuggling probes; its own filing crisis in 2024 | -16.2% |
+| Super Micro ($SMCI) | Its former sales executive is at the center of the Puri probe; it had its own filing crisis in 2024 | -16.2% |
 | Dell ($DELL) | Builds Nvidia servers; told to halt shipments to four Southeast Asian countries | +182.1% |
 | AMD ($AMD) | The alternative if buyers hedge away from Nvidia | +110.7% |
 | Broadcom ($AVGO) | Custom chips as the other alternative | -8.4% |
