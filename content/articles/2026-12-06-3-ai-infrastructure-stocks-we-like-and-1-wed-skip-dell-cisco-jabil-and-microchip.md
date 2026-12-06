@@ -79,7 +79,7 @@ skip: MCHP
 
 1. The rebound hides a shrinking business. Revenue fell 2.8% a year over five fiscal years, in the bottom quarter of 25 chipmakers, and earnings per share fell **19.5% a year**, against a 22.3% gain for the median.
 2. Profitability has gone backwards: its operating margin is 8.0 points lower than five years ago, while the median chipmaker's rose 5.6 points.
-3. The spin-off is far off. On 29 November it said it will put its data-center unit into a separate company, PMC Solutions, from 1 April 2027 and seek a listing in 12 to 18 months, keeping at least 80%, Data Center Dynamics and RTTNews reported. That unit is small next to the whole, and net debt is 4.3 years of operating profit.
+3. The spin-off is far off. On 29 November it said it will put its data-center unit into a separate company, PMC Solutions, from 1 April 2027 and seek a listing in 12 to 18 months, keeping at least 80%, Data Center Dynamics and RTTNews reported ([our story](/news/2026-11-29/microchip-mchp-will-spin-off-its-data-center-unit-and-list-it-within-18-months/)). That unit is small next to the whole, and net debt is 4.3 years of operating profit.
 
 **The price:** 15.5 times forward earnings against a 19.2 chipmaker median, cheap because the earnings are still recovering.
 **What would change our mind:** two quarters of rising operating margins and debt falling toward two years of operating profit.
