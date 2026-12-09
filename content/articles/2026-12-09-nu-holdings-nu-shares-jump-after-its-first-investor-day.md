@@ -2,7 +2,7 @@
 title = "Nu Holdings (NU) Shares Jump After Its First Investor Day"
 dek = "Nu rose 7.7% by 10:15 a.m. ET on Wednesday after Nubank's parent set a return-on-equity goal above 40% through 2031 and doubled its buyback plan to $2 billion."
 type = "why-it-moved"
-published = 2026-12-09T10:33:00-05:00
+published = 2026-12-09T10:30:30-05:00
 author = "theo-park"
 tickers = ["NU"]
 reason = "Guidance"

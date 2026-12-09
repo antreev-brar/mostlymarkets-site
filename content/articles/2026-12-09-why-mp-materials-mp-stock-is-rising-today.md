@@ -2,7 +2,7 @@
 title = "Why MP Materials (MP) Stock Is Rising Today"
 dek = "MP Materials rose 5.3% by 10:30 a.m. ET on Wednesday with no company news, after falling 12.8% over three sessions on a report the Pentagon will grant waivers for Chinese minerals."
 type = "why-it-moved"
-published = 2026-12-09T10:41:00-05:00
+published = 2026-12-09T10:32:00-05:00
 author = "theo-park"
 tickers = ["MP"]
 reason = "No clear news"

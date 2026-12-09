@@ -2,7 +2,7 @@
 title = "Coinbase (COIN), Circle (CRCL) and Strategy (MSTR) Shares Jump: What Happened"
 dek = "Coinbase rose 12.9%, Circle 11.6% and Strategy 9.3% by 10:15 a.m. ET on Wednesday as bitcoin climbed back to about $50,000 on a squeeze of short sellers and ETF buying."
 type = "why-it-moved"
-published = 2026-12-09T10:31:00-05:00
+published = 2026-12-09T10:29:30-05:00
 author = "nora-whitfield"
 tickers = ["COIN", "CRCL", "MSTR", "HOOD"]
 reason = "Sector move"

@@ -2,7 +2,7 @@
 title = "Supermicro (SMCI) Shares Jump After It Says It Isn't a Target of the Chip Case"
 dek = "Supermicro rose 5.0% by 10:30 a.m. ET on Wednesday after saying it is not a target of the US case over $2.5 billion of Nvidia-powered servers and that it blocked Megaspeed in 2025."
 type = "why-it-moved"
-published = 2026-12-09T10:38:00-05:00
+published = 2026-12-09T10:31:00-05:00
 author = "dev-malhotra"
 tickers = ["SMCI", "NVDA"]
 reason = "Legal or regulatory"
