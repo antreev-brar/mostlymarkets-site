@@ -24,6 +24,6 @@ sources = [
 
 KKR ($KKR) and Blackstone ($BX) lead the race to become strategic partners to Tokyo Electric Power, or Tepco, Reuters reported late on Tuesday, citing three people familiar with the matter; the Japan Times and Investing.com carried the report. The structure under study would put Tepco's **transmission, retail, renewable and thermal power** businesses into a new holding company that outside investors could majority-own, with nuclear left out and the Japanese government keeping a golden share with veto rights.
 
-It would be the first time a foreign-led group controlled major Japanese grid and generation assets, Reuters reported. For the winner, it would mean control of the grid that serves Japan's capital, one of the largest pools of power assets any buyout firm could own. Blackstone comes to it with its stock down 22.0% this year and 26.5% below its January high, by our prices.
+It would be the first time a foreign-led group controlled major Japanese grid and generation assets, Reuters reported. For the winner, it would mean control of the grid that serves Japan's capital. Blackstone comes to it with its stock down 22.0% this year and 26.5% below its January high, by our prices.
 
 Japan Industrial Partners and SoftBank Group are still in the running, and Tepco said nothing has been decided that requires disclosure. No price has been reported; that, and whether Tokyo's golden share limits what a buyer can do with prices and spending, decide whether the deal is worth winning. KKR was down 1.22% before the bell at 5:44 a.m. ET, in our data.
