@@ -1,6 +1,6 @@
 +++
 title = "Adobe (ADBE) Tops Q4 Estimates but Guides Recurring Revenue Growth to 3%"
-dek = "Adobe beat on fourth-quarter revenue and EPS, but forecast about 3% growth in annual recurring revenue for 2027 and flat Creativity sales. The stock fell 7.2% after hours."
+dek = "Adobe beat on fourth-quarter revenue and EPS, but guided 2027 revenue below the $29 billion analysts expected and recurring revenue growth to 3%. The stock fell 7.2% after hours."
 type = "earnings-recap"
 published = 2026-12-09T16:29:47-05:00
 author = "dev-malhotra"
@@ -17,6 +17,8 @@ sources = [
   "https://www.marketbeat.com/earnings/reports/2026-12-9-adobe-inc-stock/",
   "https://www.proactiveinvestors.com/companies/news/1103087/adobe-faces-cautious-2027-outlook-as-discounting-deepens-jefferies-says-1103087.html",
   "https://www.panabee.com/news/adobe-earnings-q4-2026",
+  "https://www.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5077409",
+  "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
   "https://www.benzinga.com/trading-ideas/movers/26/12/64007728/adobe-stock-falls-ahead-of-earnings-traders-position-for-big-move",
   "https://www.tradingview.com/news/gurufocus:16f852b8d094b:0-adobe-stocks-fall-4-37-ahead-of-fiscal-q4-report-and-new-ceo-s-first-outlook/",
 ]
@@ -55,9 +57,9 @@ Revenue from AI-first products more than tripled to over $450 million in fiscal 
 
 ## The outlook
 
-This is where the report disappointed. Adobe expects ARR to grow about 3% in fiscal 2027 and Creativity subscription revenue to be **relatively flat**, the release said. Jefferies had expected ARR growth guidance of about 8%, down from 10.2% in fiscal 2026, Proactive Investors reported before the report.
+This is where the report disappointed. The revenue range of $27.90 billion to $28.10 billion falls short of the roughly **$29.0 billion** analysts expected, Investing.com and Yahoo Finance reported, and both tied the after-hours drop to the outlook. Adobe also expects ARR to grow about 3% in fiscal 2027 and Creativity subscription revenue to be **relatively flat**, the release said. Jefferies had expected ARR growth guidance of about 8%, down from 10.2% in fiscal 2026, Proactive Investors reported before the report.
 
-The revenue range of $27.90 billion to $28.10 billion includes about $520 million from a 53rd week in the first quarter. Without it, growth is about 3% to 3.5% by our arithmetic, a quarter of fiscal 2026's 12%. Adjusted EPS of $28.00 to $28.20 would still be up 14% to 15%, helped by buybacks that cut the share count to about 365 million.
+That revenue range includes about $520 million from a 53rd week in the first quarter. Without it, growth is about 3% to 3.5% by our arithmetic, a quarter of fiscal 2026's 12%. Adjusted EPS of $28.00 to $28.20 would still be up 14% to 15%, helped by buybacks that cut the share count to about 365 million.
 
 ## Our take
 
