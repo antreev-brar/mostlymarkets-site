@@ -2,7 +2,7 @@
 title = "Bulls vs Bears on Broadcom (AVGO): Is the $115 Billion AI Path Still Intact?"
 dek = "Broadcom reports after Wednesday's close, 35% below its June high. Bernstein and BofA say the AI ramp is intact; Rothschild Redburn and Ming-Chi Kuo say Google and AI-lab money are the cracks."
 type = "viewpoints"
-published = 2026-12-09T10:36:00-05:00
+published = 2026-12-09T10:35:00-05:00
 author = "dev-malhotra"
 tickers = ["AVGO", "GOOGL", "NVDA"]
 event = "viewpoints-2026-12-09"
