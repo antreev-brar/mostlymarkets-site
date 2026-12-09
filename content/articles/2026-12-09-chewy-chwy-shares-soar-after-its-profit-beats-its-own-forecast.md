@@ -2,7 +2,7 @@
 title = "Chewy (CHWY) Shares Soar After Its Profit Beats Its Own Forecast"
 dek = "Chewy jumped 26.1% by 10:15 a.m. ET on Wednesday after its third-quarter profit margin beat its own forecast, it raised its 2026 sales outlook and added $1.25 billion to its buyback."
 type = "why-it-moved"
-published = 2026-12-09T10:47:00-05:00
+published = 2026-12-09T10:28:00-05:00
 author = "claire-okafor"
 tickers = ["CHWY"]
 reason = "Earnings"

@@ -2,7 +2,7 @@
 title = "Micron (MU) Shares Soar as Its $35 Billion Buyback Window Opens"
 dek = "Micron jumped 9.5% by 10:15 a.m. ET on Wednesday, the first day its CHIPS Act grant terms let it start spending a $35.16 billion share buyback authorization."
 type = "why-it-moved"
-published = 2026-12-09T11:02:00-05:00
+published = 2026-12-09T10:29:00-05:00
 author = "dev-malhotra"
 tickers = ["MU"]
 reason = "Management"
