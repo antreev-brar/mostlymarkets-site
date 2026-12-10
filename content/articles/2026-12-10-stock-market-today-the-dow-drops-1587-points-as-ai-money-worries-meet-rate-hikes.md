@@ -62,7 +62,7 @@ Yet the 10-year Treasury yield edged down to 4.92%, because the drop in stocks s
 
 ## After the bell
 
-Costco ($COST) was due to report its fiscal first quarter after the close; its shares were up 1.3% at $1,080.29 in after-hours trading as of 4:15 p.m. ET, after falling 1.4% in the session. Our recap follows tonight.
+Costco ($COST) [beat first-quarter estimates](/news/2026-12-10/costco-cost-beats-q1-estimates-but-refunds-and-tax-did-most-of-the-work/) with earnings of $5.66 a share, though 73 cents came from tax benefits and refunded tariffs, its release showed. The shares were up 0.3% at $1,069.72 after hours as of 4:29 p.m. ET, after falling 1.4% in the session.
 
 ## The numbers
 
