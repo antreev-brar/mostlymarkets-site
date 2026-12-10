@@ -19,9 +19,9 @@ sources = [
   "https://whbl.com/2026/12/10/birkenstock-forecasts-sales-profit-below-estimates/",
   "https://www.chartmill.com/news/BIRK/Chartmill-59727-Birkenstock-NYSEBIRK-Shares-Slide-Despite-Q4-Beat",
 ]
-cover_brief = "A busy maximalist cartoon of a crowded old indoor ice rink on a winter afternoon, packed edge to edge with alarmed grey-haired skaters and middle-aged rink attendants: in the centre a giant plain brown cork-soled sandal the size of a sofa sits on the ice as a long crack opens under it and it tips into icy water, while skaters leap clear and spill their drinks, with one very wide flat white sign on two thick posts planted straight in front of the sandal, facing the viewer, in plain thick black block capitals reading 'BIRKENSTOCK', while directly above the sandal hangs one big flat orange banner in plain thick black block capitals reading 'AMERICAS FLAT', while a balding referee blows a whistle, a grey-haired man in a suit drops a tray of hot drinks, a middle-aged woman clutches the rail, a bearded attendant runs with a rope, a plain unbadged ice machine stalls in the corner, a stack of plain shoe boxes topples by the skate hire and a news crew films from the stands; every other surface is blank and unmarked"
-cover_alt = "A cartoon of a giant sandal sinking through cracked rink ice behind a BIRKENSTOCK sign, under an AMERICAS FLAT banner"
-cover_text = ["BIRKENSTOCK", "AMERICAS FLAT"]
+cover_brief = "A busy maximalist cartoon of a crowded old indoor ice rink on a winter afternoon, packed edge to edge with alarmed grey-haired skaters: in the centre a giant plain brown cork sandal the size of a car breaks through cracking ice and tips into icy water, with one very wide flat white board bolted straight across its front strap, facing the viewer, reading in plain thick black block capitals 'BIRKENSTOCK', while directly above the sandal hangs one huge flat red banner reading in plain thick white block capitals 'DOWN 19%', while skaters leap clear and spill their drinks, a balding referee blows a whistle, a grey-haired man in a suit drops a tray of hot cocoa, a middle-aged woman clutches the rail, a bearded attendant throws a rope, a plain unbadged ice machine stalls, a stack of plain shoe boxes topples, plain clogs slide across the ice and a news crew films from the stands; every other surface is blank and unmarked"
+cover_alt = "A cartoon of a giant BIRKENSTOCK sandal breaking through rink ice under a DOWN 19% banner"
+cover_text = ["BIRKENSTOCK", "DOWN 19%"]
 +++
 
 ## What happened
