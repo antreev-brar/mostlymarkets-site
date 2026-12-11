@@ -2,7 +2,7 @@
 title = "3 Fast-Grower Stocks We Like and 1 We'd Skip: Quanta, Carvana, BlackRock and Supermicro"
 dek = "Quanta, Carvana and BlackRock turn fast sales growth into profit. Supermicro's sales have more than doubled in a year, but it burns cash at gross margins a quarter of its peers'."
 type = "list"
-published = 2026-12-11T16:52:00-05:00
+published = 2026-12-11T16:33:20-05:00
 author = "theo-park"
 tickers = ["PWR", "CVNA", "BLK", "SMCI"]
 event = "list-2026-12-11-4"
