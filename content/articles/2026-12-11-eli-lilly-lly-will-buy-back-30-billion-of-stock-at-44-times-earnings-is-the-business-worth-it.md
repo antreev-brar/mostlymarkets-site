@@ -2,7 +2,7 @@
 title = "Eli Lilly (LLY) Will Buy Back $30 Billion of Stock at 44 Times Earnings. Is It Worth It?"
 dek = "Lilly is up 63% since its April low and now plans to spend a year's operating cash on its own shares. The business is the best in pharma; the price leaves little room for falling drug prices."
 type = "breakdown"
-published = 2026-12-11T12:45:00-05:00
+published = 2026-12-11T12:30:00-05:00
 author = "claire-okafor"
 tickers = ["LLY", "NVO", "JNJ", "MRK", "PFE"]
 event = "breakdown-2026-12-11-1"
