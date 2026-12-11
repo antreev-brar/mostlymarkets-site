@@ -1,0 +1,608 @@
+{
+ "id": "wrap-2026-12-11",
+ "kind": "market-wrap",
+ "story_type": "market-wrap",
+ "priority": 85,
+ "created": "2026-12-11T16:15:15-05:00",
+ "expires": "2026-12-11T23:59:00-05:00",
+ "tickers": [],
+ "headline_hint": "Stock Market Today: <the story of the day>",
+ "instructions": "The close. Use pack.markets for the numbers table. Link today's stories where they fit.",
+ "quotes_asof": "2026-12-11T16:15:10-05:00",
+ "pack": {
+  "markets": {
+   ".SPX": {
+    "price": 7066.17,
+    "change": 19.6,
+    "change_pct": 0.28,
+    "prev_close": 7046.57,
+    "open": 7035.73,
+    "high": 7124.74,
+    "low": 7029.13,
+    "volume": 0,
+    "time": "2026-12-11T16:15:10.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 7844.52,
+    "yr_low": 6316.91,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "S&P 500"
+   },
+   ".IXIC": {
+    "price": 23587.962,
+    "change": 253.622,
+    "change_pct": 1.09,
+    "prev_close": 23334.339,
+    "open": 23358.511,
+    "high": 23717.384,
+    "low": 23278.072,
+    "volume": 3131086145,
+    "time": "2026-12-11T16:15:10.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 27722.75,
+    "yr_low": 20690.25,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Nasdaq Composite"
+   },
+   ".DJI": {
+    "price": 48993.88,
+    "change": -154.71,
+    "change_pct": -0.31,
+    "prev_close": 49148.59,
+    "open": 48968.95,
+    "high": 49501.76,
+    "low": 48968.95,
+    "volume": 605751450,
+    "time": "2026-12-11T16:15:10.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 54744.33,
+    "yr_low": 45057.28,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Dow Jones Industrial Average"
+   },
+   ".RUT": {
+    "price": 2646.577,
+    "change": -6.449,
+    "change_pct": -0.24,
+    "prev_close": 2653.026,
+    "open": 2650.749,
+    "high": 2673.525,
+    "low": 2636.402,
+    "volume": 0,
+    "time": "2026-12-11T15:59:00.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 3069.71,
+    "yr_low": 2404.99,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Russell 2000"
+   },
+   ".VIX": {
+    "price": 23.25,
+    "change": -2.98,
+    "change_pct": -11.36,
+    "prev_close": 26.23,
+    "open": 27.37,
+    "high": 27.95,
+    "low": 22.68,
+    "volume": 0,
+    "time": "2026-12-11T16:15:01.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 40.03,
+    "yr_low": 13.38,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "VIX"
+   },
+   "US10Y": {
+    "price": 4.895,
+    "change": -0.034,
+    "change_pct": -0.6898,
+    "prev_close": 4.929,
+    "open": 4.899,
+    "high": 4.917,
+    "low": 4.853,
+    "volume": 0,
+    "time": "2026-12-11T16:14:18.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.37,
+    "yr_low": 3.93,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "10-year Treasury yield"
+   },
+   "US2Y": {
+    "price": 4.761,
+    "change": -0.01,
+    "change_pct": 0.0234,
+    "prev_close": 4.771,
+    "open": 4.748,
+    "high": 4.767,
+    "low": 4.691,
+    "volume": 0,
+    "time": "2026-12-11T16:14:18.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.03,
+    "yr_low": 3.37,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "2-year Treasury yield"
+   },
+   "@CL.1": {
+    "price": 77.09,
+    "change": -4.82,
+    "change_pct": -5.88,
+    "prev_close": 81.91,
+    "open": 81.37,
+    "high": 81.39,
+    "low": 75.68,
+    "volume": 271602,
+    "time": "2026-12-11T16:04:55.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 119.48,
+    "yr_low": 54.98,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "WTI crude oil"
+   },
+   "@LCO.1": {
+    "price": 84.69,
+    "change": -5.49,
+    "change_pct": -6.09,
+    "prev_close": 90.18,
+    "open": 89.5,
+    "high": 89.51,
+    "low": 83.74,
+    "volume": 424302,
+    "time": "2026-12-11T22:05:04.000+0100",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 126.41,
+    "yr_low": 58.72,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Brent crude oil"
+   },
+   "@GC.1": {
+    "price": 3744.1,
+    "change": -1.7,
+    "change_pct": -0.05,
+    "prev_close": 3745.8,
+    "open": 3704.9,
+    "high": 3763.1,
+    "low": 3662.3,
+    "volume": 121751,
+    "time": "2026-12-11T16:05:03.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5586.2,
+    "yr_low": 3425.2,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Gold"
+   },
+   "BTC.CM=": {
+    "price": 46717.83,
+    "change": -668.89,
+    "change_pct": -1.41,
+    "prev_close": 47386.72,
+    "open": 47317.86,
+    "high": 47519.8,
+    "low": 45638.8,
+    "volume": 0,
+    "time": "2026-12-11T16:15:06.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 97915.9,
+    "yr_low": 40906.74,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Bitcoin"
+   },
+   ".DXY": {
+    "price": 105.489,
+    "change": -0.181,
+    "change_pct": -0.17,
+    "prev_close": 105.67,
+    "open": 105.633,
+    "high": 105.695,
+    "low": 104.951,
+    "volume": 0,
+    "time": "2026-12-11T16:15:08.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 105.76,
+    "yr_low": 95.55,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "US dollar index"
+   }
+  },
+  "top_moves": [
+   {
+    "ticker": "GME",
+    "name": "GameStop",
+    "change_pct": -17.56,
+    "price": 20.8
+   },
+   {
+    "ticker": "DELL",
+    "name": "Dell Technologies",
+    "change_pct": -8.85,
+    "price": 300.8
+   },
+   {
+    "ticker": "PFG",
+    "name": "Principal Financial Group",
+    "change_pct": -8.63,
+    "price": 89.64
+   },
+   {
+    "ticker": "APA",
+    "name": "APA",
+    "change_pct": -8.26,
+    "price": 39.98
+   },
+   {
+    "ticker": "HAL",
+    "name": "Halliburton",
+    "change_pct": -7.97,
+    "price": 27.82
+   },
+   {
+    "ticker": "CF",
+    "name": "CF Industries",
+    "change_pct": -7.39,
+    "price": 107.03
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "change_pct": -7.24,
+    "price": 40.75
+   },
+   {
+    "ticker": "HBAN",
+    "name": "Huntington Bancshares",
+    "change_pct": -6.65,
+    "price": 12.64
+   },
+   {
+    "ticker": "NBIS",
+    "name": "Nebius Group",
+    "change_pct": -6.58,
+    "price": 84.29
+   },
+   {
+    "ticker": "MSTR",
+    "name": "Strategy",
+    "change_pct": -6.48,
+    "price": 60.16
+   },
+   {
+    "ticker": "UAL",
+    "name": "United Airlines Holdings",
+    "change_pct": 10.81,
+    "price": 113.19
+   },
+   {
+    "ticker": "SHOP",
+    "name": "Shopify",
+    "change_pct": 10.31,
+    "price": 161.28
+   },
+   {
+    "ticker": "RIVN",
+    "name": "Rivian",
+    "change_pct": 8.81,
+    "price": 11.98
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "change_pct": 8.72,
+    "price": 350.8
+   },
+   {
+    "ticker": "AFRM",
+    "name": "Affirm",
+    "change_pct": 7.35,
+    "price": 66.17
+   },
+   {
+    "ticker": "COHR",
+    "name": "Coherent",
+    "change_pct": 6.96,
+    "price": 255.83
+   },
+   {
+    "ticker": "BIDU",
+    "name": "Baidu",
+    "change_pct": 6.94,
+    "price": 65.84
+   },
+   {
+    "ticker": "LUV",
+    "name": "Southwest Airlines",
+    "change_pct": 6.84,
+    "price": 43.74
+   },
+   {
+    "ticker": "TER",
+    "name": "Teradyne",
+    "change_pct": 6.78,
+    "price": 225.77
+   },
+   {
+    "ticker": "DAL",
+    "name": "Delta Air Lines",
+    "change_pct": 6.76,
+    "price": 85.58
+   }
+  ],
+  "todays_stories": [
+   {
+    "path": "/news/2026-12-11/2-high-margin-stocks-we-like-and-1-wed-skip-fortinet-eqt-and-estee-lauder/",
+    "date": "2026-12-11",
+    "title": "2 High-Margin Stocks We Like and 1 We'd Skip: Fortinet, EQT and Est\u00e9e Lauder",
+    "type": "list",
+    "tickers": [
+     "FTNT",
+     "EQT",
+     "EL"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/3-cash-machine-stocks-we-like-and-1-wed-skip-verisign-verisk-salesforce-and-palo-alto/",
+    "date": "2026-12-11",
+    "title": "3 Cash Machine Stocks We Like and 1 We'd Skip: Verisign, Verisk, Salesforce and Palo Alto",
+    "type": "list",
+    "tickers": [
+     "VRSN",
+     "VRSK",
+     "CRM",
+     "PANW"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/3-compounder-stocks-wed-skip-and-1-we-like-texas-instruments-gartner-keysight-and-intuitive-surgical/",
+    "date": "2026-12-11",
+    "title": "3 Compounder Stocks We'd Skip and 1 We Like: Texas Instruments, Gartner, Keysight and Intuitive Surgical",
+    "type": "list",
+    "tickers": [
+     "ISRG",
+     "TXN",
+     "IT",
+     "KEYS"
+    ]
+   },
+   {
+    "path": "/daily/2026-12-11/",
+    "date": "2026-12-11",
+    "title": "AI's Money Worries Cost the Dow 1,587 Points. Oil Fell to Its Lowest Since August Overnight",
+    "type": "daily",
+    "tickers": [
+     "NVDA",
+     "CAT",
+     "URI",
+     "AVGO",
+     "CIEN",
+     "GME",
+     "ORCL",
+     "MU"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/american-express-and-mccormick-freeze-401k-plans-as-principals-pfg-outage-drags-on/",
+    "date": "2026-12-11",
+    "title": "American Express and McCormick Freeze 401(k) Plans as Principal's (PFG) Outage Drags On",
+    "type": "brief",
+    "tickers": [
+     "PFG",
+     "AXP",
+     "MKC"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/bulls-vs-bears-on-coreweave-crwv-can-it-fund-the-build-out-without-sinking-shareholders/",
+    "date": "2026-12-11",
+    "title": "Bulls vs Bears on CoreWeave (CRWV): Can It Fund the Build-Out Without Sinking Shareholders?",
+    "type": "viewpoints",
+    "tickers": [
+     "CRWV",
+     "NBIS",
+     "NVDA"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/chevron-cvx-buys-lukoils-stake-in-iraqs-west-qurna-2-field-lukoils-co-founder-says/",
+    "date": "2026-12-11",
+    "title": "Chevron (CVX) Buys Lukoil's Stake in Iraq's West Qurna 2, Lukoil's Co-Founder Says",
+    "type": "brief",
+    "tickers": [
+     "CVX"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/eli-lilly-lly-will-buy-back-30-billion-of-stock-at-44-times-earnings-is-the-business-worth-it/",
+    "date": "2026-12-11",
+    "title": "Eli Lilly (LLY) Will Buy Back $30 Billion of Stock at 44 Times Earnings. Is It Worth It?",
+    "type": "breakdown",
+    "tickers": [
+     "LLY",
+     "NVO",
+     "JNJ",
+     "MRK",
+     "PFE"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/exxon-chevron-and-apa-shares-slide-what-happened/",
+    "date": "2026-12-11",
+    "title": "Exxon, Chevron and APA Shares Slide: What Happened",
+    "type": "why-it-moved",
+    "tickers": [
+     "XOM",
+     "CVX",
+     "APA",
+     "BP",
+     "SHEL",
+     "COP",
+     "EOG",
+     "PSX",
+     "TRGP"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/huntington-hban-investigates-a-hackers-claim-of-a-1-terabyte-data-breach/",
+    "date": "2026-12-11",
+    "title": "Huntington (HBAN) Investigates a Hacker's Claim of a 1-Terabyte Data Breach",
+    "type": "brief",
+    "tickers": [
+     "HBAN"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/japan-tobacco-plans-to-join-altria-mo-in-a-bid-for-imperial-brands-nikkei-says/",
+    "date": "2026-12-11",
+    "title": "Japan Tobacco Plans to Join Altria (MO) in a Bid for Imperial Brands, Nikkei Says",
+    "type": "brief",
+    "tickers": [
+     "MO"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/merck-mrk-wins-eu-committee-backing-for-its-lipfendra-cholesterol-pill/",
+    "date": "2026-12-11",
+    "title": "Merck (MRK) Wins EU Committee Backing for Its Lipfendra Cholesterol Pill",
+    "type": "brief",
+    "tickers": [
+     "MRK"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/micron-mu-jumps-7-after-shipping-the-first-car-grade-lpddr6-memory-samples/",
+    "date": "2026-12-11",
+    "title": "Micron (MU) Jumps 7% After Shipping the First Car-Grade LPDDR6 Memory Samples",
+    "type": "brief",
+    "tickers": [
+     "MU",
+     "AVGO"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/netflix-nflx-wins-us-rights-to-the-2030-and-2034-world-cups-outbidding-amazon-and-fox/",
+    "date": "2026-12-11",
+    "title": "Netflix (NFLX) Wins US Rights to the 2030 and 2034 World Cups, Outbidding Amazon and Fox",
+    "type": "brief",
+    "tickers": [
+     "NFLX",
+     "FOXA",
+     "AMZN"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/novo-nordisk-nvo-owner-replaces-its-chair-ending-sorensens-dual-role/",
+    "date": "2026-12-11",
+    "title": "Novo Nordisk's (NVO) Owner Replaces Its Chair, Ending Sorensen's Dual Role",
+    "type": "brief",
+    "tickers": [
+     "NVO"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/stocks-making-the-biggest-moves-yesterday-tempus-ai-ciena-united-rentals-nebius-and-applied-materials/",
+    "date": "2026-12-11",
+    "title": "Stocks Making the Biggest Moves Yesterday: Tempus AI, Ciena, United Rentals, Nebius and Applied Materials",
+    "type": "movers",
+    "tickers": [
+     "TEM",
+     "CIEN",
+     "URI",
+     "NBIS",
+     "AMAT"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/united-southwest-and-delta-shares-jump-what-happened/",
+    "date": "2026-12-11",
+    "title": "United, Southwest and Delta Shares Jump: What Happened",
+    "type": "why-it-moved",
+    "tickers": [
+     "UAL",
+     "LUV",
+     "DAL"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/wall-street-is-betting-oils-war-premium-is-gone-the-iea-just-shrank-the-glut/",
+    "date": "2026-12-11",
+    "title": "Wall Street Is Betting Oil's War Premium Is Gone. The IEA Just Shrank the Glut",
+    "type": "narrative",
+    "tickers": [
+     "XOM",
+     "CVX",
+     "COP",
+     "OXY",
+     "UAL",
+     "DAL"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/why-dell-technologies-dell-stock-is-falling-today/",
+    "date": "2026-12-11",
+    "title": "Why Dell Technologies (DELL) Stock Is Falling Today",
+    "type": "why-it-moved",
+    "tickers": [
+     "DELL",
+     "NVDA"
+    ]
+   },
+   {
+    "path": "/news/2026-12-11/why-gamestop-gme-stock-is-sinking-today/",
+    "date": "2026-12-11",
+    "title": "Why GameStop (GME) Stock Is Sinking Today",
+    "type": "why-it-moved",
+    "tickers": [
+     "GME",
+     "EBAY"
+    ]
+   }
+  ],
+  "reporting_after_close": []
+ }
+}
