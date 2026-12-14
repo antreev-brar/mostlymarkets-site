@@ -1,0 +1,622 @@
+{
+ "id": "wrap-2026-12-14",
+ "kind": "market-wrap",
+ "story_type": "market-wrap",
+ "priority": 85,
+ "created": "2026-12-14T16:15:15-05:00",
+ "expires": "2026-12-14T23:59:00-05:00",
+ "tickers": [],
+ "headline_hint": "Stock Market Today: <the story of the day>",
+ "instructions": "The close. Use pack.markets for the numbers table. Link today's stories where they fit.",
+ "quotes_asof": "2026-12-14T16:15:10-05:00",
+ "pack": {
+  "markets": {
+   ".SPX": {
+    "price": 6984.58,
+    "change": -81.59,
+    "change_pct": -1.15,
+    "prev_close": 7066.17,
+    "open": 7081.46,
+    "high": 7126.6,
+    "low": 6983.69,
+    "volume": 0,
+    "time": "2026-12-14T16:15:10.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 7844.52,
+    "yr_low": 6316.91,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "S&P 500"
+   },
+   ".IXIC": {
+    "price": 23308.749,
+    "change": -279.212,
+    "change_pct": -1.18,
+    "prev_close": 23587.962,
+    "open": 23623.198,
+    "high": 23914.218,
+    "low": 23305.498,
+    "volume": 1539780901,
+    "time": "2026-12-14T16:15:10.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 27722.75,
+    "yr_low": 20690.25,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Nasdaq Composite"
+   },
+   ".DJI": {
+    "price": 48499.55,
+    "change": -494.33,
+    "change_pct": -1.01,
+    "prev_close": 48993.88,
+    "open": 49018.96,
+    "high": 49144.18,
+    "low": 48495.06,
+    "volume": 572195404,
+    "time": "2026-12-14T16:15:10.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 54744.33,
+    "yr_low": 45057.28,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Dow Jones Industrial Average"
+   },
+   ".RUT": {
+    "price": 2621.075,
+    "change": -25.085,
+    "change_pct": -0.95,
+    "prev_close": 2646.159,
+    "open": 2655.406,
+    "high": 2670.142,
+    "low": 2621.075,
+    "volume": 0,
+    "time": "2026-12-14T15:59:00.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 3069.71,
+    "yr_low": 2404.99,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Russell 2000"
+   },
+   ".VIX": {
+    "price": 24.61,
+    "change": 1.36,
+    "change_pct": 5.85,
+    "prev_close": 23.25,
+    "open": 22.55,
+    "high": 25.3,
+    "low": 21.97,
+    "volume": 0,
+    "time": "2026-12-14T16:15:01.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 40.03,
+    "yr_low": 13.38,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "VIX"
+   },
+   "US10Y": {
+    "price": 4.855,
+    "change": -0.028,
+    "change_pct": -0.5734,
+    "prev_close": 4.883,
+    "open": 4.899,
+    "high": 4.919,
+    "low": 4.843,
+    "volume": 0,
+    "time": "2026-12-14T16:15:04.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.37,
+    "yr_low": 3.93,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "10-year Treasury yield"
+   },
+   "US2Y": {
+    "price": 4.725,
+    "change": -0.032,
+    "change_pct": 0.0625,
+    "prev_close": 4.757,
+    "open": 4.761,
+    "high": 4.784,
+    "low": 4.717,
+    "volume": 0,
+    "time": "2026-12-14T16:15:08.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.03,
+    "yr_low": 3.37,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "2-year Treasury yield"
+   },
+   "@CL.1": {
+    "price": 77.51,
+    "change": 0.31,
+    "change_pct": 0.4,
+    "prev_close": 77.2,
+    "open": 76.81,
+    "high": 78.47,
+    "low": 76.78,
+    "volume": 167740,
+    "time": "2026-12-14T16:05:06.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 119.48,
+    "yr_low": 54.98,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "WTI crude oil"
+   },
+   "@LCO.1": {
+    "price": 84.78,
+    "change": 0.01,
+    "change_pct": 0.01,
+    "prev_close": 84.77,
+    "open": 84.47,
+    "high": 86.19,
+    "low": 84.44,
+    "volume": 212423,
+    "time": "2026-12-14T22:05:07.000+0100",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 126.41,
+    "yr_low": 58.72,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Brent crude oil"
+   },
+   "@GC.1": {
+    "price": 3681.9,
+    "change": -61.8,
+    "change_pct": -1.65,
+    "prev_close": 3743.7,
+    "open": 3756.3,
+    "high": 3770.5,
+    "low": 3675.8,
+    "volume": 92773,
+    "time": "2026-12-14T16:05:05.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5586.2,
+    "yr_low": 3425.2,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Gold"
+   },
+   "BTC.CM=": {
+    "price": 46421.9,
+    "change": -1523.71,
+    "change_pct": -3.18,
+    "prev_close": 47945.61,
+    "open": 47916.58,
+    "high": 47992.59,
+    "low": 46131.54,
+    "volume": 0,
+    "time": "2026-12-14T16:15:06.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 97915.9,
+    "yr_low": 40906.74,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Bitcoin"
+   },
+   ".DXY": {
+    "price": 105.924,
+    "change": 0.418,
+    "change_pct": 0.4,
+    "prev_close": 105.506,
+    "open": 105.493,
+    "high": 105.963,
+    "low": 105.445,
+    "volume": 0,
+    "time": "2026-12-14T16:15:10.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 105.96,
+    "yr_low": 95.55,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "US dollar index"
+   }
+  },
+  "top_moves": [
+   {
+    "ticker": "TTWO",
+    "name": "Take-Two Interactive",
+    "change_pct": -9.4,
+    "price": 210.15
+   },
+   {
+    "ticker": "BMY",
+    "name": "Bristol Myers Squibb",
+    "change_pct": -8.4,
+    "price": 54.87
+   },
+   {
+    "ticker": "EXPE",
+    "name": "Expedia Group",
+    "change_pct": -6.02,
+    "price": 240.74
+   },
+   {
+    "ticker": "PDD",
+    "name": "PDD Holdings",
+    "change_pct": -5.94,
+    "price": 86.08
+   },
+   {
+    "ticker": "CMG",
+    "name": "Chipotle Mexican Grill",
+    "change_pct": -5.8,
+    "price": 37.69
+   },
+   {
+    "ticker": "BA",
+    "name": "Boeing",
+    "change_pct": -5.44,
+    "price": 151.17
+   },
+   {
+    "ticker": "MPWR",
+    "name": "Monolithic Power Systems",
+    "change_pct": -5.36,
+    "price": 1288.3
+   },
+   {
+    "ticker": "CRDO",
+    "name": "Credo Technology",
+    "change_pct": -5.31,
+    "price": 83.7
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "change_pct": -5.11,
+    "price": 51.86
+   },
+   {
+    "ticker": "TXN",
+    "name": "Texas Instruments",
+    "change_pct": -5.08,
+    "price": 261.85
+   },
+   {
+    "ticker": "SKYD",
+    "name": "Skydance",
+    "change_pct": 9.63,
+    "price": 7.74
+   },
+   {
+    "ticker": "DDOG",
+    "name": "Datadog",
+    "change_pct": 6.44,
+    "price": 176.0
+   },
+   {
+    "ticker": "PCG",
+    "name": "PG&E",
+    "change_pct": 6.18,
+    "price": 14.43
+   },
+   {
+    "ticker": "INCY",
+    "name": "Incyte",
+    "change_pct": 5.9,
+    "price": 123.46
+   },
+   {
+    "ticker": "PFG",
+    "name": "Principal Financial Group",
+    "change_pct": 5.0,
+    "price": 94.12
+   },
+   {
+    "ticker": "SNOW",
+    "name": "Snowflake",
+    "change_pct": 4.94,
+    "price": 278.1
+   },
+   {
+    "ticker": "CEG",
+    "name": "Constellation Energy",
+    "change_pct": 4.32,
+    "price": 235.7
+   },
+   {
+    "ticker": "SNPS",
+    "name": "Synopsys",
+    "change_pct": 4.26,
+    "price": 453.55
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "change_pct": 3.84,
+    "price": 362.57
+   },
+   {
+    "ticker": "WDC",
+    "name": "Western Digital",
+    "change_pct": 3.77,
+    "price": 315.35
+   }
+  ],
+  "todays_stories": [
+   {
+    "path": "/news/2026-12-14/2-cash-machine-stocks-we-like-and-1-wed-skip-mastercard-moodys-and-sandisk/",
+    "date": "2026-12-14",
+    "title": "2 Cash Machine Stocks We Like and 1 We'd Skip: Mastercard, Moody's and Sandisk",
+    "type": "list",
+    "tickers": [
+     "MA",
+     "MCO",
+     "SNDK"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/3-beaten-down-quality-stocks-we-like-and-1-wed-skip-applovin-netflix-caterpillar-and-bloom-energy/",
+    "date": "2026-12-14",
+    "title": "3 Beaten-Down Quality Stocks We Like and 1 We'd Skip: AppLovin, Netflix, Caterpillar and Bloom Energy",
+    "type": "list",
+    "tickers": [
+     "APP",
+     "NFLX",
+     "CAT",
+     "BE"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/3-fast-grower-stocks-wed-skip-and-1-we-like-coreweave-mp-materials-rocket-lab-and-teradyne/",
+    "date": "2026-12-14",
+    "title": "3 Fast-Grower Stocks We'd Skip and 1 We Like: CoreWeave, MP Materials, Rocket Lab and Teradyne",
+    "type": "list",
+    "tickers": [
+     "TER",
+     "CRWV",
+     "MP",
+     "RKLB"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/bp-bp-agrees-to-sell-its-north-sea-business-to-serica-for-up-to-3-6-billion/",
+    "date": "2026-12-14",
+    "title": "BP (BP) Agrees to Sell Its North Sea Business to Serica for Up to $3.6 Billion",
+    "type": "brief",
+    "tickers": [
+     "BP"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/broadcom-avgo-is-also-its-ai-customers-lender-is-the-business-still-strong/",
+    "date": "2026-12-14",
+    "title": "Broadcom (AVGO) Is Also Its AI Customers' Lender. Is the Business Still Strong?",
+    "type": "breakdown",
+    "tickers": [
+     "AVGO",
+     "NVDA",
+     "MRVL",
+     "AMD"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/coreweave-crwv-closes-a-4-3-billion-investment-grade-loan-at-a-7-4-yield/",
+    "date": "2026-12-14",
+    "title": "CoreWeave (CRWV) Closes a $4.3 Billion Investment-Grade Loan at a 7.4% Yield",
+    "type": "brief",
+    "tickers": [
+     "CRWV",
+     "META"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/datadog-snowflake-and-cloudflare-shares-jump-what-happened/",
+    "date": "2026-12-14",
+    "title": "Datadog, Snowflake and Cloudflare Shares Jump: What Happened",
+    "type": "why-it-moved",
+    "tickers": [
+     "DDOG",
+     "SNOW",
+     "NET",
+     "MDB"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/ge-aerospace-ge-drops-its-first-777x-engine-seal-fix-after-it-fails-a-durability-test/",
+    "date": "2026-12-14",
+    "title": "GE Aerospace (GE) Drops Its First 777X Engine-Seal Fix After It Fails a Durability Test",
+    "type": "brief",
+    "tickers": [
+     "GE",
+     "BA"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/johnson-johnson-jnj-medtech-chief-schmid-retires-as-cfo-wolk-adds-vice-chairman/",
+    "date": "2026-12-14",
+    "title": "Johnson & Johnson (JNJ) MedTech Chief Schmid Retires as CFO Wolk Adds Vice Chairman Role",
+    "type": "brief",
+    "tickers": [
+     "JNJ"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/marvell-mrvl-jumps-5-as-bank-of-america-upgrades-it-after-a-40-slide-on-the-lumentum-deal/",
+    "date": "2026-12-14",
+    "title": "Marvell (MRVL) Jumps 5% as Bank of America Says the Lumentum Selloff Went Too Far",
+    "type": "why-it-moved",
+    "tickers": [
+     "MRVL",
+     "LITE",
+     "COHR",
+     "MU",
+     "ALAB"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/microsofts-msft-azure-storage-outage-lasted-11-hours-and-grounded-indigo-flights/",
+    "date": "2026-12-14",
+    "title": "Microsoft's (MSFT) Azure Storage Outage Lasted 11 Hours and Grounded IndiGo Flights",
+    "type": "brief",
+    "tickers": [
+     "MSFT"
+    ]
+   },
+   {
+    "path": "/daily/2026-12-14/",
+    "date": "2026-12-14",
+    "title": "Oracle Reports Tonight as AI's Chip-Backed Debt Passes $232 Billion and GE's 777X Fix Fails",
+    "type": "daily",
+    "tickers": [
+     "ORCL",
+     "GE",
+     "BA",
+     "MSFT",
+     "RIO",
+     "AVGO",
+     "MU"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/principal-financial-pfg-tells-the-sec-its-cyber-incident-is-not-material-as-the-outage-runs-on/",
+    "date": "2026-12-14",
+    "title": "Principal Financial (PFG) Tells the SEC Its Cyber Incident Is Not Material as the Outage Runs On",
+    "type": "brief",
+    "tickers": [
+     "PFG"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/rio-tinto-rio-lines-up-12-billion-of-asset-deals-to-fund-copper-and-cut-debt/",
+    "date": "2026-12-14",
+    "title": "Rio Tinto (RIO) Lines Up $12 Billion of Asset Deals to Fund Copper and Cut Debt",
+    "type": "brief",
+    "tickers": [
+     "RIO"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/rocket-lab-rklb-wins-a-591-million-viasat-order-for-160-satellite-buses/",
+    "date": "2026-12-14",
+    "title": "Rocket Lab (RKLB) Wins a $591 Million Viasat Order for 160 Satellite Buses",
+    "type": "brief",
+    "tickers": [
+     "RKLB"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/sandisk-western-digital-and-seagate-shares-jump-what-happened/",
+    "date": "2026-12-14",
+    "title": "Sandisk, Western Digital and Seagate Shares Jump: What Happened",
+    "type": "why-it-moved",
+    "tickers": [
+     "SNDK",
+     "WDC",
+     "STX",
+     "MU"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/saudi-arabia-signs-for-up-to-48-lockheed-lmt-f-35s-opening-talks-on-a-24-3-billion-deal/",
+    "date": "2026-12-14",
+    "title": "Saudi Arabia Signs for Up to 48 Lockheed (LMT) F-35s, Opening Talks on a $24.3 Billion Deal",
+    "type": "brief",
+    "tickers": [
+     "LMT",
+     "RTX"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/the-debate-over-ai-spending-bouckaert-says-it-peaks-in-2027-arya-says-buy-the-networks/",
+    "date": "2026-12-14",
+    "title": "The Debate Over AI Spending: JPMorgan's Bouckaert Says It Peaks in 2027, BofA's Arya Says Buy the Networks",
+    "type": "viewpoints",
+    "tickers": [
+     "ORCL",
+     "MRVL",
+     "NVDA",
+     "MU",
+     "COHR"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/wall-street-is-betting-used-ai-chips-can-carry-232-billion-of-debt-moodys-gives-them-three-years/",
+    "date": "2026-12-14",
+    "title": "Wall Street Is Betting Used AI Chips Can Carry $232 Billion of Debt. Moody's Gives Them 3 Years",
+    "type": "narrative",
+    "tickers": [
+     "NVDA",
+     "CRWV",
+     "APO",
+     "AVGO",
+     "BX"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/why-bristol-myers-squibb-bmy-stock-is-sinking-today/",
+    "date": "2026-12-14",
+    "title": "Why Bristol Myers Squibb (BMY) Stock Is Sinking Today",
+    "type": "why-it-moved",
+    "tickers": [
+     "BMY",
+     "JNJ"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/why-oracle-orcl-stock-is-up-today/",
+    "date": "2026-12-14",
+    "title": "Why Oracle (ORCL) Stock Is Up Today, Hours Before Its Earnings",
+    "type": "why-it-moved",
+    "tickers": [
+     "ORCL",
+     "MRVL",
+     "MU"
+    ]
+   },
+   {
+    "path": "/news/2026-12-14/why-tesla-tsla-stock-is-up-today/",
+    "date": "2026-12-14",
+    "title": "Why Tesla (TSLA) Stock Is Up Today Before the EU's Self-Driving Vote",
+    "type": "why-it-moved",
+    "tickers": [
+     "TSLA"
+    ]
+   }
+  ],
+  "reporting_after_close": [
+   "ORCL"
+  ]
+ }
+}
