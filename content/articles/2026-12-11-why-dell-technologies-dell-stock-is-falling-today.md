@@ -18,8 +18,8 @@ sources = [
   "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
   "https://www.tradingview.com/news/DJN_DN20261210008113:0-nvidia-overhauls-overseas-business",
 ]
-cover_brief = "A busy maximalist cartoon of a crowded old warehouse loading dock on a grey winter morning, packed edge to edge with alarmed middle-aged dock workers: in the centre one giant grey server cabinet as tall as a house tips backwards off the broken end of a cracked loading ramp, and high directly above the cabinet hangs one huge flat red banner, wider than the cabinet, reading in plain thick white block capitals 'DELL', while behind it plain green server cabinets on a conveyor roll straight past into a plain unbadged blank white van, salesmen leap clear clutching order books, a grey-haired foreman blows a whistle, a bearded driver chains a cabinet inside the van, a pigeon perches on a forklift and a news crew films from a stack of crates; every other surface is blank and unmarked"
-cover_alt = "A cartoon of a server cabinet tipping off a broken loading ramp under a DELL banner as other cabinets roll past"
+cover_brief = "A busy maximalist cartoon of a crowded old warehouse loading dock on a grey winter morning, packed edge to edge with alarmed middle-aged dock workers: in the centre one giant grey server cabinet as tall as a house tips backwards off the broken end of a cracked loading ramp, with one square flat white board, exactly as wide as the cabinet, bolted straight across its front, facing the viewer, reading only the four huge plain thick black block capitals 'DELL' and nothing else, while behind it plain green server cabinets on a conveyor roll straight past into a plain unbadged blank white van, salesmen leap clear clutching order books, a grey-haired foreman blows a whistle, a bearded driver chains a cabinet inside the van, a pigeon perches on a forklift and a news crew films from a stack of crates; every other surface is blank and unmarked"
+cover_alt = "A cartoon of a server cabinet tipping off a broken loading ramp marked DELL as other cabinets roll past"
 cover_text = ["DELL"]
 +++
 
