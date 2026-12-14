@@ -18,9 +18,9 @@ sources = [
   "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
   "https://www.tradingview.com/news/DJN_DN20261210008113:0-nvidia-overhauls-overseas-business",
 ]
-cover_brief = "A busy maximalist cartoon of a crowded old warehouse loading dock on a grey winter morning, packed edge to edge with alarmed middle-aged dock workers: in the centre one giant grey server cabinet as tall as a house tips backwards off the broken end of a cracked loading ramp, with one square flat white board, exactly as wide as the cabinet, bolted straight across its front, facing the viewer, reading only the four huge plain thick black block capitals 'DELL' and nothing else, while behind it plain green server cabinets on a conveyor roll straight past into a plain unbadged blank white van, salesmen leap clear clutching order books, a grey-haired foreman blows a whistle, a bearded driver chains a cabinet inside the van, a pigeon perches on a forklift and a news crew films from a stack of crates; every other surface is blank and unmarked"
-cover_alt = "A cartoon of a server cabinet tipping off a broken loading ramp marked DELL as other cabinets roll past"
-cover_text = ["DELL"]
+cover_brief = "A busy maximalist cartoon of a crowded old warehouse loading dock on a grey winter morning, packed edge to edge with alarmed middle-aged dock workers: in the centre of the frame one giant grey server cabinet as tall as a house tips backwards off the broken end of a cracked loading ramp, with one big flat plain wooden board bolted straight across its front, facing the viewer, hand-painted in plain upright white block capitals, every letter level and the same size, reading 'DELL', while directly above the cabinet hangs a big flat red banner reading in plain white block capitals 'CUT OUT', while behind it plain green server cabinets on a conveyor roll straight past into a plain unbadged blank white van, salesmen leap clear clutching order books, a grey-haired foreman blows a whistle, a bearded driver chains a cabinet inside the van, a forklift driver drops his coffee, a pigeon perches on the forklift, plain blank invoices flutter in the air and a news crew films from a stack of plain crates; every other surface is blank and unmarked"
+cover_alt = "A cartoon of a DELL server cabinet tipping off a broken loading ramp under a CUT OUT banner as other cabinets roll past into a van"
+cover_text = ["DELL", "CUT OUT"]
 +++
 
 ## What happened
