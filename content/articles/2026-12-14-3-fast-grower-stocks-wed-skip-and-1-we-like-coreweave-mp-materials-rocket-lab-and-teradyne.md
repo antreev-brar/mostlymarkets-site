@@ -61,7 +61,7 @@ like: TER
 **What would change our mind:** free cash flow turning positive as contracts start paying ([our bulls and bears](/news/2026-12-11/bulls-vs-bears-on-coreweave-crwv-can-it-fund-the-build-out-without-sinking-shareholders/) has both sides).
 
 ### 2. MP Materials ($MP)
-**Revenue growth: 71.6% in the 12 months to September 2026.** MP mines and refines rare earths at Mountain Pass, California, and is starting to make magnets.
+**Revenue growth: 71.6% in the 12 months to September 2026.** MP mines rare earths in California and is starting to make magnets.
 
 1. **It grew sales and lost money doing it.** Operating margin was **-20.5%** over 12 months, last of the 17 materials stocks we cover and 40.7 points lower than five years ago. Free cash flow was -134.5% of sales.
 2. **Forecasts keep falling.** On 10 December Morgan Stanley cut its price target to $58 from $66, its second cut since October, TIKR and DefenseWorld reported.
@@ -72,20 +72,20 @@ like: TER
 **What would change our mind:** recurring magnet revenue from General Motors ($GM) and a narrower loss in the fourth-quarter report.
 
 ### 3. Rocket Lab ($RKLB)
-**Revenue growth: 59.0% in the 12 months to September 2026.** Rocket Lab launches small satellites on its Electron rocket, builds spacecraft parts and is developing a larger rocket, Neutron.
+**Revenue growth: 59.0% in the 12 months to September 2026.** Rocket Lab launches small satellites, builds spacecraft and is developing a larger rocket, Neutron.
 
 1. **Five years of growth, no profit yet.** Sales grew **76.5% a year** over five fiscal years, top tenth among industrials, but operating margin was -27.6% against a 17.2% median.
-2. **The big product is late.** On 14 October Rocket Lab moved Neutron's first launch from the fourth quarter of 2026 into 2027 after finding flaws in a carbon-fibre fuel-tank dome, Space.com and Satellite Today reported.
+2. **The big product is late.** On 14 October Rocket Lab moved Neutron's first launch from the fourth quarter of 2026 into 2027 after finding flaws in a fuel-tank dome, Space.com and Satellite Today reported.
 3. **Shareholders fund the gap.** Diluted shares rose 31.1% over two years, in the bottom tenth of its peers. Net cash of $4.4 billion gives it room.
 
-**The price:** about 41 times sales on a $36.1 billion market value, even after a **62.8%** fall from its May closing high. We [skipped it on 19 November](/news/2026-11-19/3-fast-grower-stocks-we-like-and-1-wed-skip-palantir-mercadolibre-dell-and-rocket-lab/), and the numbers haven't changed.
+**The price:** about 41 times sales on a $36.1 billion market value, even after a **62.8%** fall from its May closing high. We [skipped it on 19 November](/news/2026-11-19/3-fast-grower-stocks-we-like-and-1-wed-skip-palantir-mercadolibre-dell-and-rocket-lab/). Monday's [$591 million Viasat order](/news/2026-12-14/rocket-lab-rklb-wins-a-591-million-viasat-order-for-160-satellite-buses/) adds sales, not yet profit.
 
 **What would change our mind:** a firm Neutron launch date, expected after tank tests in early 2027.
 
 ## 1 stock we like
 
 ### Teradyne ($TER)
-**Revenue growth: 74.9% in the 12 months to September 2026.** Teradyne makes the machines that test chips, including AI processors and memory, before they ship, plus factory robots.
+**Revenue growth: 74.9% in the 12 months to September 2026.** Teradyne makes machines that test chips, including AI processors and memory, plus factory robots.
 
 1. **The growth is profitable.** Third-quarter revenue rose 70% to **$1.31 billion** and adjusted earnings of $2.29 a share beat the $2.04 Zacks consensus, the company's 27 October release and Zacks reported. Operating margin over 12 months was 32.1%, above the 30.6% median of the 25 chipmakers and equipment makers we cover.
 2. **It earns well on its capital.** Return on capital was about 39%, in the top quarter of its peers, whose median is 17.8%.
@@ -99,4 +99,4 @@ like: TER
 {"kind": "compare", "tickers": ["TER", "CRWV", "MP", "RKLB"], "range": "6m", "end": "2026-12-11", "highlight": "TER", "title": "All four have fallen hard since the summer", "subtitle": "Share price, % change over six months to 11 December 2026"}
 ```
 
-We'll revisit fast growers once fourth-quarter results arrive in late January and February.
+We'll revisit fast growers after fourth-quarter results.
