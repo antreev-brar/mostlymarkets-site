@@ -86,7 +86,7 @@ The S&P 500 rose 0.28% on Friday, and by our estimate Broadcom ($AVGO), up 8.7%,
  {"ticker": "GE", "metric": "ytd", "date": "2026-12-11", "label": "GE Aerospace this year", "note": "9.2% below its August high"}]
 ```
 
-GE Aerospace is switching to a different mid-seal design for the GE9X engine after its first redesign **failed a durability test**, Bloomberg and The Air Current reported on Sunday. The FAA will not certify the 777-9 until it approves the seal, and The Air Current said the change risks pushing the plane's debut beyond 2027. That lands a day after Boeing [signed Vietnam deals for up to 20 777X jets](/news/2026-12-13/boeing-ba-signs-vietnam-deals-led-by-up-to-20-777x-jets-worth-19-5-billion/).
+GE Aerospace is switching to a different mid-seal design for the GE9X engine after its first redesign **failed a durability test**, Bloomberg and The Air Current reported on Sunday. The FAA will not certify the 777-9 until it approves the seal, and The Air Current said the change risks pushing the plane's debut beyond 2027. It landed the same day Boeing [signed Vietnam deals for up to 20 777X jets](/news/2026-12-13/boeing-ba-signs-vietnam-deals-led-by-up-to-20-777x-jets-worth-19-5-billion/).
 
 ### Azure was down for about 11 hours on Sunday
 
