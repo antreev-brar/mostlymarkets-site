@@ -24,7 +24,7 @@ sources = [
 ]
 +++
 
-Nvidia ($NVDA) has given Amazon ($AMZN) up to **364 days** to pay for tens of billions of dollars of its most advanced AI chips, under a contract signed earlier this year, the Financial Times reported early on Tuesday, 15 December, as Bloomberg and Reuters relayed. Meta Platforms ($META) got a 90-day window in a separate deal, the FT said, as The Next Web and Futu reported. Neither company has commented.
+Nvidia ($NVDA) has given Amazon ($AMZN) up to **364 days** to pay for tens of billions of dollars of its most advanced AI chips, under a contract signed earlier this year, the Financial Times reported early on Tuesday, 15 December, as Bloomberg and Reuters relayed. Meta Platforms ($META) got a 90-day window in a separate deal, the FT said, as The Next Web and Futu reported.
 
 ```stat
 [{"value": "364 days", "label": "Amazon's time to pay", "note": "FT, 15 December"},
