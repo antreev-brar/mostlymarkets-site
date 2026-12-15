@@ -2,7 +2,7 @@
 title = "TSMC (TSM) Sells More Than Ever at 14 Times Earnings. Is the Business Broken?"
 dek = "TSMC's November sales rose 63.5% and its market share hit a record 74%, yet its US shares are 34% below their high at 14.3 times forward earnings. The worry is its customers' money, not its factories."
 type = "breakdown"
-published = 2026-12-15T13:05:00-05:00
+published = 2026-12-15T12:32:00-05:00
 author = "dev-malhotra"
 tickers = ["TSM", "NVDA", "AVGO", "INTC"]
 event = "breakdown-2026-12-15-1"
