@@ -2,7 +2,7 @@
 title = "Nvidia (NVDA) Gives Amazon (AMZN) Up to a Year to Pay for Its AI Chips"
 dek = "Amazon can take up to 364 days to pay for tens of billions of dollars of Nvidia chips, the FT reported. Nvidia's cash flow already trailed its profit by $17 billion last quarter."
 type = "brief"
-published = 2026-12-15T06:40:00-05:00
+published = 2026-12-15T06:30:30-05:00
 author = "dev-malhotra"
 tickers = ["NVDA", "AMZN", "META"]
 event = "news-AMZN-2026-12-15-nvidia-offers-amazon-up-to-a-year-to-pay"
