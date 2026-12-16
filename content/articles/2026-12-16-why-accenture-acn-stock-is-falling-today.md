@@ -39,7 +39,7 @@ The day's market offers the likeliest context. Money flowed into AI hardware on 
 
 ## Why it matters
 
-The worry hanging over Accenture all year is that AI tools let clients do more of their own work and shrink the projects consultants bill for. On 18 June, a weaker revenue forecast than expected sent the stock to its worst one-day drop on record, MarketWatch and The Motley Fool reported; it bottomed at $124.44 on 30 June and nearly doubled from there. Kalkine and TradingKey tied this month's earlier declines to the same fears about AI and corporate IT budgets.
+The worry hanging over Accenture all year is that AI tools let clients do more of their own work and shrink the projects consultants bill for. On 18 June, a weaker revenue forecast than expected knocked about 18% off the stock in a day, MarketWatch and The Motley Fool reported; it bottomed at $124.44 on 30 June and nearly doubled from there. Kalkine and TradingKey tied this month's earlier declines to the same fears about AI and corporate IT budgets.
 
 Accenture issues its results before a conference call at 8:00 a.m. ET on Thursday, 17 December, its newsroom said. New bookings, and whether its generative-AI work grows fast enough to offset shrinking older contracts, are the numbers that will show whether today's selling was early or wrong.
 
