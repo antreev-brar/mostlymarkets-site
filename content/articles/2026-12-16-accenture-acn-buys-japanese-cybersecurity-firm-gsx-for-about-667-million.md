@@ -1,6 +1,6 @@
 +++
 title = "Accenture (ACN) Buys Japanese Cybersecurity Firm GSX for About $667 Million"
-dek = "Accenture completed a ¥108.1 billion ($667 million) tender offer for Global Security Experts, its 28th security deal since 2015, two days before its first-quarter results."
+dek = "Accenture completed a ¥108.1 billion ($667 million) tender offer for Global Security Experts, its 28th security deal since 2015, a day before its first-quarter results."
 type = "brief"
 published = 2026-12-16T06:31:57-05:00
 author = "dev-malhotra"
