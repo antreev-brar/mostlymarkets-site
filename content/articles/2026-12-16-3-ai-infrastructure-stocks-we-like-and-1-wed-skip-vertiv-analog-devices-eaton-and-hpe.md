@@ -56,7 +56,7 @@ skip: HPE
 2. Growth reaches the owner: earnings per share rose 24.2% a year over five years, above the 22.3% median, while the share count fell 2.5% in two years.
 3. Operating margin rose 15.5 points in five years to 38.6%, in its peers' top quarter.
 
-**The price:** 18.8 times forward earnings, close to the chipmaker median of 17.7, and a trailing 31.6 times against its own median of 62.0 since late 2024. It is down 18.8% in a month since a flat first-quarter forecast ([our recap](/news/2026-11-24/analog-devices-adi-beats-q4-estimates-but-a-flat-q1-forecast-sends-shares-down-8/)).
+**The price:** 18.8 times forward earnings, close to the chipmaker median of 17.7, and a trailing 31.6 times against its own median of 62.0 since late 2024. It is down 18.8% over the past month, a slide that began with a flat first-quarter forecast on 24 November ([our recap](/news/2026-11-24/analog-devices-adi-beats-q4-estimates-but-a-flat-q1-forecast-sends-shares-down-8/)).
 **What would change our mind:** its return on capital, 11.4% against a 17.8% median, is its weak spot. First-quarter revenue below $4.25 billion, the bottom of its range, would suggest the industrial cycle has peaked.
 
 ### 3. Eaton ($ETN)
