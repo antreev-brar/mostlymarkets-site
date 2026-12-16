@@ -23,6 +23,6 @@ sources = [
 
 Rhode Island, Kentucky, New Mexico and New Hampshire sued Alphabet's ($GOOGL) Google, Meta ($META), OpenAI, Anthropic and SpaceX in federal court in Rhode Island on Wednesday, NPR and Nikkei Asia reported. The states ask a judge to halt the training and release of what they call **high-risk AI** until independent monitors confirm the models are safe; Chinese developers including Alibaba and DeepSeek are also named.
 
-Alphabet and Meta are the only listed US companies among the defendants, so an order would reach their model releases directly. Investors shrugged: Meta rose 2.9% and Alphabet 1.5% as of 2:15 p.m. ET, with tech stocks leading the market.
+An order would reach the model releases of Alphabet and Meta, two of the biggest spenders on AI, directly. Investors shrugged: Meta rose 2.9% and Alphabet 1.5% as of 2:15 p.m. ET, with tech stocks leading the market.
 
 The next step is the judge's response to the states' request for an injunction; no hearing date has been reported.
