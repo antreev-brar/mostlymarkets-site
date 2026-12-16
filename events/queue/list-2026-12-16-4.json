@@ -1,0 +1,340 @@
+{
+ "id": "list-2026-12-16-4",
+ "kind": "list",
+ "story_type": "list",
+ "priority": 48,
+ "created": "2026-12-16T16:30:16-05:00",
+ "expires": "2026-12-16T23:59:00-05:00",
+ "tickers": [],
+ "headline_hint": "3 Compounder Stocks We Like and 1 We'd Skip",
+ "instructions": "Theme: Compounder, screened on revenue growth among companies with an operating margin above 20%. Pick 3 to like and 1 to skip from pack.candidates (picks block: like: A, B, C / skip: E). Every reason must rest on a dated number from data/fundamentals or the latest results, and on what changed recently (the stock's latest news in data/news/<T>.json). The candidates leave out the stocks in our lists of the last 14 days. Follow the list template in docs/STYLE.md.",
+ "quotes_asof": "2026-12-16T16:30:11-05:00",
+ "pack": {
+  "theme": "compounders",
+  "screen": "revenue growth among companies with an operating margin above 20%",
+  "like": 3,
+  "skip": 1,
+  "candidates": [
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "industry": "Semiconductors",
+    "metric": 256.3,
+    "price": 801.79,
+    "pe": 10.8,
+    "ttm": {
+     "end": "2026-09-03",
+     "revenue": 133188000000,
+     "revenue_growth_yoy_pct": 256.3,
+     "gross_margin_pct": 80.7,
+     "operating_margin_pct": 74.6,
+     "net_margin_pct": 63.8,
+     "eps_diluted": 74.21,
+     "ocf": 89675000000,
+     "fcf": 58963000000,
+     "fcf_margin_pct": 44.3
+    }
+   },
+   {
+    "ticker": "EOG",
+    "name": "EOG Resources",
+    "industry": "Oil & Gas Exploration & Production",
+    "metric": 31.7,
+    "price": 134.25,
+    "pe": 8.67,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 29728000000,
+     "revenue_growth_yoy_pct": 31.7,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 35.8,
+     "net_margin_pct": 27.5,
+     "eps_diluted": 15.48,
+     "ocf": 14060000000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "industry": "Application Software",
+    "metric": 27.5,
+    "price": 112.42,
+    "pe": 19.22,
+    "ttm": {
+     "end": "2026-11-30",
+     "revenue": 77808000000,
+     "revenue_growth_yoy_pct": 27.5,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 33.1,
+     "net_margin_pct": 22.8,
+     "eps_diluted": 5.86,
+     "ocf": 51281000000,
+     "fcf": -43171000000,
+     "fcf_margin_pct": -55.5
+    }
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "industry": "Interactive Media & Services",
+    "metric": 22.2,
+    "price": 266.0,
+    "pe": 13.89,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 471098000000,
+     "revenue_growth_yoy_pct": 22.2,
+     "gross_margin_pct": 60.9,
+     "operating_margin_pct": 33.3,
+     "net_margin_pct": 50.0,
+     "eps_diluted": 19.16,
+     "ocf": 179551000000,
+     "fcf": 19747000000,
+     "fcf_margin_pct": 4.2
+    }
+   },
+   {
+    "ticker": "HWM",
+    "name": "Howmet Aerospace",
+    "industry": "Aerospace & Defense",
+    "metric": 22.0,
+    "price": 234.94,
+    "pe": 46.05,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 9731000000,
+     "revenue_growth_yoy_pct": 22.0,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 28.1,
+     "net_margin_pct": 21.1,
+     "eps_diluted": 5.11,
+     "ocf": 2399000000,
+     "fcf": 1930000000,
+     "fcf_margin_pct": 19.8
+    }
+   },
+   {
+    "ticker": "SPGI",
+    "name": "S&P Global",
+    "industry": "Financial Exchanges & Data",
+    "metric": 18.2,
+    "price": 448.22,
+    "pe": 26.35,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 17214000000,
+     "revenue_growth_yoy_pct": 18.2,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 45.1,
+     "net_margin_pct": 29.0,
+     "eps_diluted": 16.81,
+     "ocf": 5409000000,
+     "fcf": 5254000000,
+     "fcf_margin_pct": 30.5
+    }
+   },
+   {
+    "ticker": "CF",
+    "name": "CF Industries",
+    "industry": "Fertilizers & Agricultural Chemicals",
+    "metric": 17.9,
+    "price": 105.42,
+    "pe": 7.44,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 7940000000,
+     "revenue_growth_yoy_pct": 17.9,
+     "gross_margin_pct": 42.5,
+     "operating_margin_pct": 41.6,
+     "net_margin_pct": 32.2,
+     "eps_diluted": 14.17,
+     "ocf": 3083000000,
+     "fcf": 2081000000,
+     "fcf_margin_pct": 26.2
+    }
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "industry": "Systems Software",
+    "metric": 17.9,
+    "price": 422.29,
+    "pe": 22.05,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 346445000000,
+     "revenue_growth_yoy_pct": 17.9,
+     "gross_margin_pct": 67.7,
+     "operating_margin_pct": 47.1,
+     "net_margin_pct": 41.2,
+     "eps_diluted": 19.16,
+     "ocf": 195878000000,
+     "fcf": 59957000000,
+     "fcf_margin_pct": 17.3
+    }
+   },
+   {
+    "ticker": "CDNS",
+    "name": "Cadence Design Systems",
+    "industry": "Application Software",
+    "metric": 17.6,
+    "price": 307.23,
+    "pe": 61.08,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 6132096000,
+     "revenue_growth_yoy_pct": 17.6,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 28.9,
+     "net_margin_pct": 22.5,
+     "eps_diluted": 5.03,
+     "ocf": 1967931000,
+     "fcf": 1763636000,
+     "fcf_margin_pct": 28.8
+    }
+   },
+   {
+    "ticker": "D",
+    "name": "Dominion Energy",
+    "industry": "Multi-Utilities",
+    "metric": 17.4,
+    "price": 63.41,
+    "pe": 20.93,
+    "ttm": {
+     "end": "2026-03-31",
+     "revenue": 17504000000,
+     "revenue_growth_yoy_pct": 17.4,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 26.2,
+     "net_margin_pct": 16.9,
+     "eps_diluted": 3.38,
+     "ocf": 5060000000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "SPG",
+    "name": "Simon Property Group",
+    "industry": "Retail REITs",
+    "metric": 16.2,
+    "price": 218.79,
+    "pe": 15.79,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 7153709000,
+     "revenue_growth_yoy_pct": 16.2,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 45.9,
+     "net_margin_pct": 73.4,
+     "eps_diluted": 13.86,
+     "ocf": 4304359000,
+     "fcf": 3354497000,
+     "fcf_margin_pct": 46.9
+    }
+   },
+   {
+    "ticker": "HUBB",
+    "name": "Hubbell",
+    "industry": "Industrial Machinery & Supplies & Components",
+    "metric": 16.0,
+    "price": 420.43,
+    "pe": 24.63,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 6593700000,
+     "revenue_growth_yoy_pct": 16.0,
+     "gross_margin_pct": 35.4,
+     "operating_margin_pct": 20.2,
+     "net_margin_pct": 13.8,
+     "eps_diluted": 17.06,
+     "ocf": 1106500000,
+     "fcf": 928000000,
+     "fcf_margin_pct": 14.1
+    }
+   },
+   {
+    "ticker": "EVRG",
+    "name": "Evergy",
+    "industry": "Electric Utilities",
+    "metric": 2.4,
+    "price": 80.64,
+    "pe": 17.93,
+    "ttm": {
+     "end": "2026-03-31",
+     "revenue": 6030800000,
+     "revenue_growth_yoy_pct": 2.4,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 25.9,
+     "net_margin_pct": 14.6,
+     "eps_diluted": 3.77,
+     "ocf": 1958100000,
+     "fcf": -1097900000,
+     "fcf_margin_pct": -18.2
+    }
+   },
+   {
+    "ticker": "FCX",
+    "name": "Freeport-McMoRan",
+    "industry": "Copper",
+    "metric": 1.8,
+    "price": 48.11,
+    "pe": 20.29,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 26462000000,
+     "revenue_growth_yoy_pct": 1.8,
+     "gross_margin_pct": 28.1,
+     "operating_margin_pct": 27.6,
+     "net_margin_pct": 22.3,
+     "eps_diluted": 2.38,
+     "ocf": 6217000000,
+     "fcf": null,
+     "fcf_margin_pct": null
+    }
+   },
+   {
+    "ticker": "CPRT",
+    "name": "Copart",
+    "industry": "Diversified Support Services",
+    "metric": 1.4,
+    "price": 32.84,
+    "pe": 22.05,
+    "ttm": {
+     "end": "2026-10-31",
+     "revenue": 4722123000,
+     "revenue_growth_yoy_pct": 1.4,
+     "gross_margin_pct": null,
+     "operating_margin_pct": 33.6,
+     "net_margin_pct": 29.8,
+     "eps_diluted": 1.49,
+     "ocf": 1497294000,
+     "fcf": 1178497000,
+     "fcf_margin_pct": 25.0
+    }
+   },
+   {
+    "ticker": "PTC",
+    "name": "PTC",
+    "industry": "Application Software",
+    "metric": -0.2,
+    "price": 196.49,
+    "pe": 22.22,
+    "ttm": {
+     "end": "2026-09-30",
+     "revenue": 2733431000,
+     "revenue_growth_yoy_pct": -0.2,
+     "gross_margin_pct": 83.3,
+     "operating_margin_pct": 32.8,
+     "net_margin_pct": 37.8,
+     "eps_diluted": 8.84,
+     "ocf": 898609000,
+     "fcf": 872661000,
+     "fcf_margin_pct": 31.9
+    }
+   }
+  ]
+ }
+}
