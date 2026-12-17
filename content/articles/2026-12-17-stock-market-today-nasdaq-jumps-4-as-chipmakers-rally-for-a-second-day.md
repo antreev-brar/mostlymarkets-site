@@ -2,7 +2,7 @@
 title = "Stock Market Today: Nasdaq Jumps 4% as Chipmakers Rally for a Second Day"
 dek = "The S&P 500 rose 3.2% to 7,196.60 on Thursday as Nvidia jumped 11.8% after Lutnick's Senate testimony. Micron beat estimates after the bell but slipped after hours."
 type = "market-wrap"
-published = 2026-12-17T16:50:00-05:00
+published = 2026-12-17T16:30:00-05:00
 author = "nora-whitfield"
 tickers = ["NVDA", "MU", "ARM", "AMD", "AAPL", "LEN", "ACN"]
 themes = ["chip-selloff", "nvidia-leadership"]

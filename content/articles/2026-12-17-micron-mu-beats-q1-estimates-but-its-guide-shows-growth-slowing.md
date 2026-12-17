@@ -2,7 +2,7 @@
 title = "Micron (MU) Beats Q1 Estimates, but Its Guide Shows Growth Slowing"
 dek = "Micron's revenue of $63.6 billion beat forecasts and it guided to $68 billion, yet the shares fell 4.2% after hours as sales growth and margins look set to flatten."
 type = "earnings-recap"
-published = 2026-12-17T16:45:00-05:00
+published = 2026-12-17T16:28:00-05:00
 author = "dev-malhotra"
 tickers = ["MU"]
 themes = ["memory-cycle"]
