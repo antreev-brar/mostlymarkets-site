@@ -23,9 +23,9 @@ sources = [
   "https://medicalxpress.com/news/2026-10-melanoma-vaccine-death-cancer-recurrence.html",
   "https://www.targetedonc.com/view/phase-3-interpath-cancer-vaccines-knudsen",
 ]
-cover_brief = "A busy maximalist cartoon of a crowded old ice-skating rink in a city park on a winter morning, packed edge to edge with cheering grey-haired skaters and middle-aged doctors in white coats: in the centre a giant plain glass medicine vial rides a wide sled across the ice, spraying ice chips, and mounted upright on the front of the sled, wider than the vial and facing the viewer, is one huge flat white billboard half the frame wide reading in plain black block capitals 'MODERNA', while directly above the vial, hung from two tall lamp posts, is one big flat orange banner reading in plain white block capitals 'UP 19%', while a balding scientist chases it holding a blank clipboard, a grey-haired doctor in a scarf claps, a banker in a suit slips and falls, a cautious official studies a plain rulebook at the rail, a hot chocolate stand spills its cups, a news crew films from the boards and a pigeon slides on the ice; every other surface is plain and unmarked, with no signature"
-cover_alt = "A cartoon of a giant vial on a sled with a MODERNA billboard racing across an ice rink under an UP 19% banner"
-cover_text = ["MODERNA", "UP 19%"]
+cover_brief = "A busy maximalist cartoon of a crowded old ice-skating rink in a city park on a winter morning, packed edge to edge with cheering grey-haired skaters and middle-aged doctors in white coats: in the centre a giant flat-sided plain white medical cooler box on skis races across the ice, spraying ice chips and spilling small plain glass vials, and fixed straight across its flat front, facing the viewer, is one huge flat white board half the frame wide reading in plain black block capitals 'MODERNA', while directly above the box, hung from two tall lamp posts, is one big flat orange banner reading in plain white block capitals 'VACCINE', while a balding scientist chases it holding a blank clipboard, a grey-haired doctor in a scarf claps, a banker in a suit slips and falls, a cautious official studies a plain rulebook at the rail, a hot chocolate stand spills its cups, a news crew films from the boards and a pigeon slides on the ice; every other surface is plain and unmarked, with no signature, no copyright mark and no corner text"
+cover_alt = "A cartoon of a cooler box on skis marked MODERNA racing across an ice rink under a VACCINE banner"
+cover_text = ["MODERNA", "VACCINE"]
 +++
 
 ## What happened
