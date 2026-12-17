@@ -27,7 +27,7 @@ Louisiana's Public Service Commission voted 4-1 on Wednesday to let Entergy Loui
 
 The plants come on top of three gas plants approved in August 2025; together the projects equal more than half of Entergy Louisiana's current generating capacity, WWNO reported. Meta's units signed a 20-year service agreement and will put more than $331 million toward construction, and Entergy says other customers will save more than $2 billion. Commissioner Davante Lewis voted no, and consumer and environmental groups argued the eight-month review skipped protections in a new federal law on data-center costs.
 
-For Meta, which Bloomberg called the power source for its biggest data center, the vote secures supply years ahead; for Entergy ($ETR), it adds a large, contracted build-out to its rate base. What's next is whether opponents challenge the order, and Meta's 2027 spending plan when it reports fourth-quarter results early next year.
+For Meta, which Bloomberg called the power source for its biggest data center, the vote secures supply years ahead; for Entergy ($ETR), it adds a large build-out backed by a 20-year contract. What's next is whether opponents challenge the order, and Meta's 2027 spending plan when it reports fourth-quarter results early next year.
 
 ```stat
 [{"value": "5,278 MW", "label": "New gas capacity approved", "note": "Seven units for Meta's Hyperion campus, due 2030-31"},
