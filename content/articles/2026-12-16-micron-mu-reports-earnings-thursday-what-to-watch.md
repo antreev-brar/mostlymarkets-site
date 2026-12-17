@@ -2,7 +2,7 @@
 title = "Micron (MU) Reports Earnings Thursday: What to Watch"
 dek = "Analysts expect about $38.3 a share on roughly $62 billion of revenue, more than four times a year ago. The February-quarter margin guide is the test."
 type = "earnings-preview"
-published = 2026-12-16T22:52:00-05:00
+published = 2026-12-16T22:39:00-05:00
 author = "dev-malhotra"
 tickers = ["MU"]
 themes = ["memory-cycle"]

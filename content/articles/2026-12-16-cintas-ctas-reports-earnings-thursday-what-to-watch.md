@@ -2,7 +2,7 @@
 title = "Cintas (CTAS) Reports Earnings Thursday: What to Watch"
 dek = "Analysts expect $1.36 a share on about $3.02 billion of revenue, up 8% from a year ago. At 38 times earnings, the guide and the UniFirst fight matter more."
 type = "earnings-preview"
-published = 2026-12-16T23:30:00-05:00
+published = 2026-12-16T22:42:00-05:00
 author = "theo-park"
 tickers = ["CTAS"]
 event = "preview-CTAS-2026-12-17"

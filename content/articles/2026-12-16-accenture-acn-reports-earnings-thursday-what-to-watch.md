@@ -2,7 +2,7 @@
 title = "Accenture (ACN) Reports Earnings Thursday: What to Watch"
 dek = "Analysts expect about $3.90 to $3.94 a share on roughly $19.3 billion of revenue. The stock fell 3% on Wednesday; new bookings, $22.2 billion last quarter, are the test."
 type = "earnings-preview"
-published = 2026-12-16T23:18:00-05:00
+published = 2026-12-16T22:41:00-05:00
 author = "dev-malhotra"
 tickers = ["ACN"]
 themes = ["software-ai"]

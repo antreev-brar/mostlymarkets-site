@@ -2,7 +2,7 @@
 title = "Nike (NKE) Reports Earnings Thursday: What to Watch"
 dek = "Analysts expect revenue to fall about 10% to $11.1 billion and earnings of $0.34 to $0.37 a share. China, down 26% last quarter, is the test."
 type = "earnings-preview"
-published = 2026-12-16T23:05:00-05:00
+published = 2026-12-16T22:40:00-05:00
 author = "claire-okafor"
 tickers = ["NKE"]
 event = "preview-NKE-2026-12-17"
