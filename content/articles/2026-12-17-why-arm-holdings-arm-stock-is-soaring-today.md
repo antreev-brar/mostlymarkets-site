@@ -2,7 +2,7 @@
 title = "Why Arm Holdings (ARM) Stock Is Soaring Today"
 dek = "Arm was up 10.4% at 10:15 a.m. ET on Thursday, a second day of gains after it joined Anthropic's standard for AI agents that run robots, as chip stocks kept rallying."
 type = "why-it-moved"
-published = 2026-12-17T10:31:00-05:00
+published = 2026-12-17T10:29:30-05:00
 author = "dev-malhotra"
 tickers = ["ARM", "NVDA"]
 reason = "Product"

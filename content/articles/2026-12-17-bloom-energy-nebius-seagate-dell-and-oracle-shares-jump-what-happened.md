@@ -2,7 +2,7 @@
 title = "Bloom Energy, Nebius, Seagate, Dell and Oracle Shares Jump: What Happened"
 dek = "Bloom Energy rose 12.3% and Nebius 11.0% by 10:15 a.m. ET on Thursday as the AI trade's rebound ran into a second day before Micron's results after the close."
 type = "why-it-moved"
-published = 2026-12-17T10:42:00-05:00
+published = 2026-12-17T10:30:40-05:00
 author = "dev-malhotra"
 tickers = ["BE", "NBIS", "STX", "DELL", "ORCL", "MU"]
 reason = "Sector move"
