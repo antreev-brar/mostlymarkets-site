@@ -2,7 +2,7 @@
 title = "Accenture (ACN) Tops Q1 Estimates as Bookings Reach $21.5 Billion"
 dek = "Accenture earned $4.06 a share on $19.44 billion of revenue, ahead of forecasts, and kept its year outlook. The stock was up 6.4% before the open after a 3% drop on Wednesday."
 type = "earnings-recap"
-published = 2026-12-17T07:40:00-05:00
+published = 2026-12-17T07:28:11-05:00
 author = "dev-malhotra"
 tickers = ["ACN"]
 themes = ["software-ai"]
