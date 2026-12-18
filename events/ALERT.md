@@ -18,3 +18,12 @@
 - Covers: the Daily's cover is fine. The 17 December Moderna why-it-moved cover still lacks its 'MODERNA' sign after
   two rewordings, so it is left as is. Four briefs reworded at 06:30 ET (Nvidia hearing, Thursday wrap, Jabil movers,
   UPS) have not been redrawn yet.
+
+## Update, writer run at 09:30 ET
+
+- Still stale: the `data` branch's last commit is still `data 2026-12-18 05:31 ET`, now about four hours old, and no
+  data-job `events:` commit has landed on main since 05:02 ET. The market opens with no live quotes, no 17 December price
+  bars and no new events (Darden reported before the bell and was never queued).
+- Published this run: a brief on Darden's fiscal Q2 results (written from the release and press coverage, without a
+  live price), and second rewordings of the Thursday-wrap and Jabil-movers cover briefs. The UPS cover still lacks its
+  'UPS' sign after two rewordings and is left as is; the Nvidia-hearing brief reworded at 06:30 ET has not been redrawn.
