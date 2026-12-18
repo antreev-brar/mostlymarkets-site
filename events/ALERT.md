@@ -37,3 +37,13 @@
   November 8-for-1 split (52-week high shown as $2,335), so its `facts.py` year-to-date and 52-week figures are wrong.
 - Published this run: memory/chip basket (Micron guide), quantum basket, cybersecurity basket, Carnival and Darden
   recaps, the memory-cycle narrative, an Uber-Darden brief, a cash-machine list and a Palo Alto bulls-vs-bears.
+
+## Update, writer run at 12:25 ET
+
+- Quotes are fresh (`data/quotes/latest.json` as of 12:00 ET).
+- Still broken: `data/prices/` still ends on Wednesday 16 December for every ticker checked (PLTR, APP, RDDT, CIEN,
+  CLS, KDP, NKE), so `facts.py` figures stop at Wednesday's close. This run's stories took Thursday's close from the
+  quote feed's `prev_close` and labelled `facts.py` sentences "as of Wednesday's close".
+- Published this run: Palantir, AppLovin and Reddit why-it-moved stories, a fast-grower list (Ciena, Celestica,
+  Keurig Dr Pepper), and briefs on Nike's hiring freeze and the New York Fed's Williams. The breakdown slot was skipped
+  (both remaining candidates had breakdowns a month ago). Covers: Uber and Darden brief covers reworded once.
