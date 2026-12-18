@@ -27,3 +27,13 @@
 - Published this run: a brief on Darden's fiscal Q2 results (written from the release and press coverage, without a
   live price), and second rewordings of the Thursday-wrap and Jabil-movers cover briefs. The UPS cover still lacks its
   'UPS' sign after two rewordings and is left as is; the Nvidia-hearing brief reworded at 06:30 ET has not been redrawn.
+
+## Update, writer run at 10:38 ET
+
+- Quotes have recovered: `data/quotes/latest.json` is as of 10:30 ET and events are being queued again.
+- Still broken: `data/prices/` has no bar for Thursday 17 December (it ends 16 December), so `facts.py` and the computed
+  charts stop at Wednesday, and the `movers-2026-12-17` pack listed the smallest moves of the day (Comcast -0.2%,
+  McCormick +0.2%) instead of the biggest. That event was skipped. Sandisk's price history also looks unadjusted for its
+  November 8-for-1 split (52-week high shown as $2,335), so its `facts.py` year-to-date and 52-week figures are wrong.
+- Published this run: memory/chip basket (Micron guide), quantum basket, cybersecurity basket, Carnival and Darden
+  recaps, the memory-cycle narrative, an Uber-Darden brief, a cash-machine list and a Palo Alto bulls-vs-bears.
