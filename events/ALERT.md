@@ -10,3 +10,7 @@
   an under-$50 list (Celsius, Chipotle, Las Vegas Sands; skip News Corp), and briefs on the DOJ's Nvidia smuggling probe
   and Amazon's Zipline drone deal. Seven cover briefs were reworded (Nike, Reddit, quantum basket, AppLovin, Carnival,
   Darden, Williams); the Uber cover still lacks its UBER sign after two rewordings and is left as is.
+
+## Update, writer run at 17:25 ET on Friday 18 December
+- Price history still ends Wednesday 16 December (AAPL checked).
+- The weekly movers event (`movers-week-2026-12-18`) was built on that stale history: its `close` and `change_pct` were Monday open to *Wednesday* close (Jabil at $287.42, not Friday's $312.96), so its ranking was wrong. The published story recomputed Monday's open (price files) to Friday's close (quotes) for companies worth $10 billion or more: CoreWeave, Jabil, Astera Labs, Everpure and IonQ.
