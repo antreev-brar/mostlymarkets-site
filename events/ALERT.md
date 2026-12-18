@@ -47,3 +47,12 @@
 - Published this run: Palantir, AppLovin and Reddit why-it-moved stories, a fast-grower list (Ciena, Celestica,
   Keurig Dr Pepper), and briefs on Nike's hiring freeze and the New York Fed's Williams. The breakdown slot was skipped
   (both remaining candidates had breakdowns a month ago). Covers: Uber and Darden brief covers reworded once.
+
+## Update, writer run at 14:25 ET
+
+- Quotes are fresh (`data/quotes/latest.json` as of 14:15 ET).
+- Still broken: `data/prices/` still ends on Wednesday 16 December (DECK, RIVN, TEM, IFF checked), so `facts.py` and the
+  computed charts stop at Wednesday's close.
+- Published this run: an under-the-radar list (skip Rivian, Tempus AI and IFF; like Deckers), and second-try or first
+  rewordings of five cover briefs that lacked their company sign (Nike, Reddit, quantum basket, Palantir, and Uber's
+  second and last try). No other material uncovered news could be confirmed in two outlets.
