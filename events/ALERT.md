@@ -32,3 +32,11 @@
 - This run: wrote the weekend Daily, the narrative, viewpoints, two lists, a breakdown and one brief; reworded one
   cover brief (Oracle pipeline). Three covers still fail after two rewordings and were left alone: the fast-grower list
   (FAST GROWERS missing), Friday's market wrap ('3DAYS UP') and the weekly movers ('COREWEVE', 'UP 38' without %).
+
+## Update, writer run at 15:35 ET Saturday 19 December
+
+- Price history is still broken: `data/prices/` (TPL, GOOGL, HUBB, LITE, NVDA checked) still ends on Wednesday 16 December.
+  Quotes are fresh (15:00 ET). Computed charts in this run's list stop at 16 December and say so in their subtitle.
+- This run: wrote the compounder list (Alphabet, Cadence, Hubbell; skip Lumentum) and a brief on Progressive buying Fetch.
+  Skipped the breakdown slot: Berkshire, the only eligible candidate, was broken down on 15 November. Reworded five cover
+  briefs (Oracle pipeline for the second and last time; Anthropic narrative, weekend Daily, Berkshire-Delta, Emirates-Boeing).
