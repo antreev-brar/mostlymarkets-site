@@ -19,3 +19,16 @@
   runs at 02:31 and 07:48 UTC were cancelled.
 - This run: the queue was empty; wrote one brief from Friday-evening headlines (Berkshire's Delta stake). Price history
   still ends 16 December.
+
+## Update, writer run at 12:35 ET Saturday 19 December
+
+- The data branch is fresh again (last commit "data 2026-12-19 12:28 ET"), and today's Daily, analysis and list events
+  were queued at 12:28 ET.
+- Price history is still broken: `data/prices/` (AAPL, NVDA, JPM checked) still ends on Wednesday 16 December, so
+  `facts.py` and the computed charts stop there.
+- Knock-on: the Daily pack's `week_moves` runs from 11 December to the 16 December close, not to Friday's close
+  (it lists CoreWeave +15.7%; the 11 to 18 December move from quotes is +36.2%). The weekend Daily used hand-built
+  charts from price files (11 December) and quotes (18 December) instead.
+- This run: wrote the weekend Daily, the narrative, viewpoints, two lists, a breakdown and one brief; reworded one
+  cover brief (Oracle pipeline). Three covers still fail after two rewordings and were left alone: the fast-grower list
+  (FAST GROWERS missing), Friday's market wrap ('3DAYS UP') and the weekly movers ('COREWEVE', 'UP 38' without %).
