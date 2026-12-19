@@ -7,3 +7,15 @@
   `contrib`) stop at Wednesday's close. `refresh_marks.json` says history ran on 2026-12-18 but the files lack the bars.
 - Quotes are fine: `data/quotes/latest.json` as of 05:30 ET Saturday.
 - This run: queue empty, no stories written; reworded six cover briefs.
+
+## Update, writer run at 09:40 ET Saturday 19 December
+
+- The data branch is now stale too: its last commit is "data 2026-12-19 05:48 ET", nearly four hours old (the limit off
+  market hours is three).
+- No events have been queued since 00:18 ET, so Saturday's Daily, analysis slots and list events are missing from the
+  queue.
+- In GitHub Actions, the scheduled `data` run created at 08:26 UTC waited about five hours for a runner and only started
+  its job at 13:44 UTC (still in progress at "Watch the market"); a newer scheduled run is pending behind it. Earlier
+  runs at 02:31 and 07:48 UTC were cancelled.
+- This run: the queue was empty; wrote one brief from Friday-evening headlines (Berkshire's Delta stake). Price history
+  still ends 16 December.
