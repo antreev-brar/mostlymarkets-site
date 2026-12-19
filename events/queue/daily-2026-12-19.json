@@ -1,0 +1,662 @@
+{
+ "id": "daily-2026-12-19",
+ "kind": "daily",
+ "story_type": "daily",
+ "priority": 96,
+ "created": "2026-12-19T12:28:14-05:00",
+ "expires": "2026-12-19T23:59:00-05:00",
+ "tickers": [],
+ "headline_hint": "Mostly Markets Daily, weekend edition: <the week in eight charts>",
+ "instructions": "The Saturday edition (set edition = \"weekend\"): the week's story in a narrative lede, then a thread of 7 or 8 takes (one chart or stat block each; moves charts from the Friday before to this Friday), What's next for next week, and The numbers. Follow the daily template in docs/STYLE.md.",
+ "quotes_asof": "2026-12-19T08:44:41-05:00",
+ "pack": {
+  "markets": {
+   ".SPX": {
+    "price": 7301.33,
+    "change": 104.73,
+    "change_pct": 1.46,
+    "prev_close": 7196.6,
+    "open": 7199.26,
+    "high": 7317.13,
+    "low": 7181.06,
+    "volume": 0,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 7844.52,
+    "yr_low": 6316.91,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "S&P 500"
+   },
+   ".IXIC": {
+    "price": 24888.179,
+    "change": 468.004,
+    "change_pct": 1.92,
+    "prev_close": 24420.175,
+    "open": 24399.769,
+    "high": 24897.026,
+    "low": 24312.744,
+    "volume": 4615842996,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 27722.75,
+    "yr_low": 20690.25,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Nasdaq Composite"
+   },
+   ".DJI": {
+    "price": 49574.63,
+    "change": 600.84,
+    "change_pct": 1.23,
+    "prev_close": 48973.79,
+    "open": 49158.93,
+    "high": 49850.11,
+    "low": 49019.63,
+    "volume": 1240573574,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 54744.33,
+    "yr_low": 45057.28,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Dow Jones Industrial Average"
+   },
+   ".RUT": {
+    "price": 2687.168,
+    "change": 19.305,
+    "change_pct": 0.72,
+    "prev_close": 2687.168,
+    "open": 2659.117,
+    "high": 2702.074,
+    "low": 2654.669,
+    "volume": 0,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 3069.71,
+    "yr_low": 2404.99,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Russell 2000"
+   },
+   ".VIX": {
+    "price": 17.39,
+    "change": -2.99,
+    "change_pct": -14.67,
+    "prev_close": 20.38,
+    "open": 21.19,
+    "high": 21.19,
+    "low": 17.15,
+    "volume": 0,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 40.03,
+    "yr_low": 13.38,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "VIX"
+   },
+   "US10Y": {
+    "price": 4.985,
+    "change": 0.014,
+    "change_pct": 0.2816,
+    "prev_close": 4.971,
+    "open": 4.983,
+    "high": 4.993,
+    "low": 4.969,
+    "volume": 0,
+    "time": "2026-12-18T17:05:00.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.37,
+    "yr_low": 3.93,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "10-year Treasury yield"
+   },
+   "US2Y": {
+    "price": 4.822,
+    "change": 0.031,
+    "change_pct": -0.0586,
+    "prev_close": 4.791,
+    "open": 4.807,
+    "high": 4.828,
+    "low": 4.79,
+    "volume": 0,
+    "time": "2026-12-18T17:05:00.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.03,
+    "yr_low": 3.37,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "2-year Treasury yield"
+   },
+   "@CL.1": {
+    "price": 81.6,
+    "change": 0.09,
+    "change_pct": 0.11,
+    "prev_close": 81.51,
+    "open": 81.15,
+    "high": 82.15,
+    "low": 80.33,
+    "volume": 24736,
+    "time": "2026-12-19T18:43:24.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 119.48,
+    "yr_low": 55.76,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "WTI crude oil"
+   },
+   "@LCO.1": {
+    "price": 90.02,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "prev_close": 90.02,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
+    "volume": 0,
+    "time": "2026-12-19T06:00:00.000+0100",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 126.41,
+    "yr_low": 59.4,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Brent crude oil"
+   },
+   "@GC.1": {
+    "price": 3675.1,
+    "change": -59.5,
+    "change_pct": -1.59,
+    "prev_close": 3734.6,
+    "open": 3717.5,
+    "high": 3731.8,
+    "low": 3644.2,
+    "volume": 102037,
+    "time": "2026-12-19T18:43:24.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5586.2,
+    "yr_low": 3425.2,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Gold"
+   },
+   "BTC.CM=": {
+    "price": 47191.12,
+    "change": 1630.61,
+    "change_pct": 3.58,
+    "prev_close": 45560.51,
+    "open": 45628.88,
+    "high": 47427.6,
+    "low": 45475.15,
+    "volume": 0,
+    "time": "2026-12-19T08:44:41.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 97915.9,
+    "yr_low": 40906.74,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Bitcoin"
+   },
+   ".DXY": {
+    "price": 106.441,
+    "change": 0.396,
+    "change_pct": 0.37,
+    "prev_close": 106.045,
+    "open": 106.048,
+    "high": 106.474,
+    "low": 105.812,
+    "volume": 0,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 106.65,
+    "yr_low": 95.55,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "US dollar index"
+   }
+  },
+  "session": "2026-12-18",
+  "moves": [
+   {
+    "ticker": "CMCSA",
+    "name": "Comcast",
+    "close": 26.62,
+    "change_pct": 4.03,
+    "our_stories": []
+   },
+   {
+    "ticker": "BBY",
+    "name": "Best Buy",
+    "close": 95.92,
+    "change_pct": 2.73,
+    "our_stories": []
+   },
+   {
+    "ticker": "RTX",
+    "name": "RTX",
+    "close": 201.7,
+    "change_pct": 2.59,
+    "our_stories": []
+   },
+   {
+    "ticker": "UHS",
+    "name": "Universal Health Services",
+    "close": 187.34,
+    "change_pct": 2.51,
+    "our_stories": []
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "close": 367.42,
+    "change_pct": 2.35,
+    "our_stories": []
+   },
+   {
+    "ticker": "DIS",
+    "name": "Walt Disney",
+    "close": 129.12,
+    "change_pct": 2.28,
+    "our_stories": []
+   },
+   {
+    "ticker": "SBAC",
+    "name": "SBA Communications",
+    "close": 188.2,
+    "change_pct": 2.27,
+    "our_stories": []
+   },
+   {
+    "ticker": "ROP",
+    "name": "Roper Technologies",
+    "close": 455.39,
+    "change_pct": 2.25,
+    "our_stories": []
+   },
+   {
+    "ticker": "KR",
+    "name": "Kroger",
+    "close": 68.76,
+    "change_pct": 2.09,
+    "our_stories": []
+   },
+   {
+    "ticker": "CBOE",
+    "name": "Cboe Global Markets",
+    "close": 370.69,
+    "change_pct": 1.96,
+    "our_stories": [
+     "/news/2026-12-18/3-cash-machine-stocks-we-like-and-1-wed-skip-intercontinental-exchange-cboe-booking-and-duolingo/"
+    ]
+   },
+   {
+    "ticker": "AJG",
+    "name": "Arthur J. Gallagher",
+    "close": 280.49,
+    "change_pct": 1.94,
+    "our_stories": []
+   },
+   {
+    "ticker": "TM",
+    "name": "Toyota",
+    "close": 206.25,
+    "change_pct": 1.81,
+    "our_stories": []
+   }
+  ],
+  "stories_since": [
+   {
+    "title": "Emirates Drops Boeing's (BA) 777-9 From Its 2027 Plans After the Engine-Seal Setback",
+    "path": "/news/2026-12-19/emirates-drops-boeings-ba-777-9-from-its-2027-plans-after-the-engine-seal-setback/",
+    "type": "brief",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "The Gas Pipeline for Oracle's (ORCL) OpenAI Data Center Slips Three Months to May 2027",
+    "path": "/news/2026-12-19/the-gas-pipeline-for-oracles-orcl-openai-data-center-slips-three-months-to-may-2027/",
+    "type": "brief",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "2 Fast-Grower Stocks We Like and 1 We'd Skip: Ciena, Celestica and Keurig Dr Pepper",
+    "path": "/news/2026-12-18/2-fast-grower-stocks-we-like-and-1-wed-skip-ciena-celestica-and-keurig-dr-pepper/",
+    "type": "list",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "3 Cash Machine Stocks We Like and 1 We'd Skip: ICE, Cboe, Booking and Duolingo",
+    "path": "/news/2026-12-18/3-cash-machine-stocks-we-like-and-1-wed-skip-intercontinental-exchange-cboe-booking-and-duolingo/",
+    "type": "list",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "3 Under $50 Stocks We Like and 1 We'd Skip: Celsius, Chipotle, Las Vegas Sands and News Corp",
+    "path": "/news/2026-12-18/3-under-50-stocks-we-like-and-1-wed-skip-celsius-chipotle-las-vegas-sands-and-news-corp/",
+    "type": "list",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "3 Under-the-Radar Stocks We'd Skip and 1 We Like: Rivian, Tempus AI, IFF and Deckers",
+    "path": "/news/2026-12-18/3-under-the-radar-stocks-wed-skip-and-1-we-like-rivian-tempus-ai-iff-and-deckers/",
+    "type": "list",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Amazon (AMZN) Hires Rival Zipline to Fly 30-Minute Drone Deliveries From 2027",
+    "path": "/news/2026-12-18/amazon-amzn-hires-rival-zipline-to-fly-30-minute-drone-deliveries-from-2027/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Amazon (AMZN) Plans to Back 12 Small Reactors at Vistra's (VST) Beaver Valley Plant, Bloomberg Says",
+    "path": "/news/2026-12-18/amazon-amzn-plans-to-back-12-small-reactors-at-vistras-vst-beaver-valley-plant-bloomberg-says/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "AppLovin (APP) Shares Jump After Evercore Lifts Its Target to $600",
+    "path": "/news/2026-12-18/applovin-app-shares-jump-after-evercore-lifts-its-target-to-600/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Bulls vs Bears on Palo Alto Networks (PANW) at a Record: Is the Security Rally Priced for Too Much?",
+    "path": "/news/2026-12-18/bulls-vs-bears-on-palo-alto-networks-panw-at-a-record-is-the-security-rally-priced-for-too-much/",
+    "type": "viewpoints",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Carnival (CCL) Q4: Profit Tops Forecasts, 2027 Yield Guide Lifts the Stock",
+    "path": "/news/2026-12-18/carnival-ccl-q4-tops-forecasts-and-guides-yields-up-2-8-for-2027/",
+    "type": "earnings-recap",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Darden (DRI) Q2: Olive Garden Beats, and the Stock Jumps Despite an EPS Miss",
+    "path": "/news/2026-12-18/darden-dri-q2-olive-garden-beats-and-the-stock-jumps-despite-an-eps-miss/",
+    "type": "earnings-recap",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Darden Restaurants (DRI) Earns $2.21 a Share, Short of Estimates, as Olive Garden Sales Rise",
+    "path": "/news/2026-12-18/darden-restaurants-dri-earns-2-21-a-share-short-of-estimates-as-olive-garden-sales-rise/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "DOJ Sought to Question a Commerce Official in the Nvidia (NVDA) Smuggling Probe",
+    "path": "/news/2026-12-18/doj-sought-to-question-a-commerce-official-in-the-nvidia-nvda-smuggling-probe/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Micron, Sandisk, Western Digital and Lam Research Shares Slide: What Happened",
+    "path": "/news/2026-12-18/micron-sandisk-western-digital-and-lam-research-shares-slide-what-happened/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "New York Fed's Williams Says AI-Driven Demand Means Somewhat Higher Rates",
+    "path": "/news/2026-12-18/new-york-feds-williams-says-ai-driven-demand-means-somewhat-higher-rates/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Nike (NKE) Plans a Hiring Freeze and Travel Cuts, Bloomberg Says",
+    "path": "/news/2026-12-18/nike-nke-plans-a-hiring-freeze-and-travel-cuts-bloomberg-says/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Nvidia Carried Thursday's 3.2% Rally, and Micron's Forecast Is Already Taking Some of It Back",
+    "path": "/daily/2026-12-18/",
+    "type": "daily",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Palo Alto, CrowdStrike, Fortinet and Rubrik Shares Jump: What Happened",
+    "path": "/news/2026-12-18/palo-alto-crowdstrike-fortinet-and-rubrik-shares-jump-what-happened/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Quest Diagnostics (DGX) Says Its October Breach Exposed Data on 2.45 Million People",
+    "path": "/news/2026-12-18/quest-diagnostics-dgx-says-its-october-breach-exposed-data-on-2-45-million-people/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Reddit (RDDT) Shares Jump After Citi Backs Its Google Data Deal Extension",
+    "path": "/news/2026-12-18/reddit-rddt-shares-jump-after-citi-backs-its-google-data-deal-extension/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Rigetti, D-Wave and IonQ Shares Jump: What Happened",
+    "path": "/news/2026-12-18/rigetti-d-wave-and-ionq-shares-jump-what-happened/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Stock Market Today: S&P 500 Caps Its Best Three Days Since April 2025 as Micron Lags",
+    "path": "/news/2026-12-18/stock-market-today-sp-500-caps-its-best-three-days-since-april-2025-as-micron-lags/",
+    "type": "market-wrap",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Stocks Making the Biggest Moves This Week: CoreWeave, Jabil, Astera Labs, Everpure and IonQ",
+    "path": "/news/2026-12-18/stocks-making-the-biggest-moves-this-week-coreweave-jabil-astera-labs-everpure-and-ionq/",
+    "type": "movers",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "The Memory Boom After Micron's Guide: Is the Peak Story Now True?",
+    "path": "/news/2026-12-18/the-memory-boom-after-microns-guide-is-the-peak-story-now-true/",
+    "type": "narrative",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Uber (UBER) Becomes Olive Garden's Only Delivery App From Early 2027",
+    "path": "/news/2026-12-18/uber-uber-becomes-olive-gardens-only-delivery-app-from-early-2027/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "US Prosecutors Say Citigroup (C) Staff Hid a Sanctioned Russian Bank Behind a $1 Billion Client",
+    "path": "/news/2026-12-18/us-prosecutors-say-citigroup-c-staff-hid-a-sanctioned-russian-bank-behind-a-1-billion-client/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Why Palantir Technologies (PLTR) Stock Is Up Today",
+    "path": "/news/2026-12-18/why-palantir-technologies-pltr-stock-is-up-today/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "2 Under $50 Stocks We Like and 1 We'd Skip: Copart, CSX and Chewy",
+    "path": "/news/2026-12-17/2-under-50-stocks-we-like-and-1-wed-skip-copart-csx-and-chewy/",
+    "type": "list",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "3 AI Infrastructure Stocks We Like and 1 We'd Skip: Micron, Western Digital, Astera Labs and Cloudflare",
+    "path": "/news/2026-12-17/3-ai-infrastructure-stocks-we-like-and-1-wed-skip-micron-western-digital-astera-labs-and-cloudflare/",
+    "type": "list",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "3 Beaten-Down Quality Stocks We Like and 1 We'd Skip: Credo, Intuit, Comfort Systems and Lululemon",
+    "path": "/news/2026-12-17/3-beaten-down-quality-stocks-we-like-and-1-wed-skip-credo-intuit-comfort-systems-and-lululemon/",
+    "type": "list",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "3 Value Stocks We'd Skip and 1 We Like: Strategy, Global Payments, Snap and CF Industries",
+    "path": "/news/2026-12-17/3-value-stocks-wed-skip-and-1-we-like-strategy-global-payments-snap-and-cf-industries/",
+    "type": "list",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Accenture (ACN) Tops Q1 Estimates as Bookings Reach $21.5 Billion",
+    "path": "/news/2026-12-17/accenture-acn-tops-q1-estimates-as-bookings-reach-21-5-billion/",
+    "type": "earnings-recap",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Allstate (ALL) Authorizes a New $5 Billion Buyback Running Through 2028",
+    "path": "/news/2026-12-17/allstate-all-authorizes-a-new-5-billion-buyback-running-through-2028/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Astera Labs, Credo, Lam Research and ASML Shares Jump: What Happened",
+    "path": "/news/2026-12-17/astera-labs-credo-lam-research-and-asml-shares-jump-what-happened/",
+    "type": "why-it-moved",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Block (XYZ) Agrees to a $964 Million DOJ Deal Over Cash App Money-Laundering Controls",
+    "path": "/news/2026-12-17/block-xyz-agrees-to-a-964-million-doj-deal-over-cash-app-money-laundering-controls/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Bloom Energy, Nebius, Seagate, Dell and Oracle Shares Jump: What Happened",
+    "path": "/news/2026-12-17/bloom-energy-nebius-seagate-dell-and-oracle-shares-jump-what-happened/",
+    "type": "why-it-moved",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Chipmakers Lifted the Market Two Days Running, and Micron Now Has to Prove Them Right",
+    "path": "/daily/2026-12-17/",
+    "type": "daily",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Cintas (CTAS) Tops Q2 Estimates and Raises Its Full-Year Guide Again",
+    "path": "/news/2026-12-17/cintas-ctas-tops-q2-estimates-and-raises-its-full-year-guide-again/",
+    "type": "earnings-recap",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "ECB Raises Rates to 2.75%, Its Third Hike of 2026, and Lifts Its Inflation Forecast",
+    "path": "/news/2026-12-17/ecb-raises-rates-to-2-75-its-third-hike-of-2026-and-lifts-its-inflation-forecast/",
+    "type": "brief",
+    "date": "2026-12-17"
+   }
+  ],
+  "reporting_today": [],
+  "week_moves": [
+   {
+    "ticker": "JBL",
+    "name": "Jabil",
+    "close": 287.42,
+    "change_pct": 23.35
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 47.16,
+    "change_pct": 15.73
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 112.42,
+    "change_pct": 15.68
+   },
+   {
+    "ticker": "P",
+    "name": "Everpure",
+    "close": 121.16,
+    "change_pct": 15.14
+   },
+   {
+    "ticker": "CIEN",
+    "name": "Ciena",
+    "close": 279.42,
+    "change_pct": 14.98
+   },
+   {
+    "ticker": "FLEX",
+    "name": "Flex",
+    "close": 81.51,
+    "change_pct": 14.95
+   },
+   {
+    "ticker": "WDC",
+    "name": "Western Digital",
+    "close": 347.8,
+    "change_pct": 14.45
+   },
+   {
+    "ticker": "CLS",
+    "name": "Celestica",
+    "close": 230.11,
+    "change_pct": 13.73
+   },
+   {
+    "ticker": "ILMN",
+    "name": "Illumina",
+    "close": 224.83,
+    "change_pct": 13.18
+   },
+   {
+    "ticker": "TTWO",
+    "name": "Take-Two Interactive",
+    "close": 201.58,
+    "change_pct": -13.1
+   },
+   {
+    "ticker": "DDOG",
+    "name": "Datadog",
+    "close": 186.3,
+    "change_pct": 12.67
+   },
+   {
+    "ticker": "NET",
+    "name": "Cloudflare",
+    "close": 348.51,
+    "change_pct": 12.63
+   }
+  ]
+ }
+}
