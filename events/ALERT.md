@@ -1,7 +1,7 @@
-# Alert (writer run, Sunday 20 December, 9:40 a.m. ET)
+# Alert (writer run, Sunday 20 December, 12:50 p.m. ET)
 
-The data job has gone quiet. The data branch's last commit is "data 2026-12-20 05:47 ET" and
-`data/quotes/latest.json` is as of 05:30 ET, nearly four hours old (the weekend limit is 3 hours).
-The last events commit on main is 05:18 ET, and nothing for Sunday is queued: no `daily`, no `week-ahead`,
-no analysis slots and no lists. Price history in `data/prices/*.csv` still ends on 16 December (NVDA.csv).
-This run found the queue empty and no material uncovered news, so it wrote no stories.
+The data job is running again: the data branch's last commit is "data 2026-12-20 12:17 ET", quotes are as of
+12:00 ET, and Sunday's events were queued from 10:55 ET. One problem remains: price history in
+`data/prices/*.csv` still ends on 16 December (AAPL.csv, NVDA.csv), so the 17 and 18 December closes are missing.
+Computed `price`/`compare` charts can only run to 16 December, and `facts.py` reports 16 December figures.
+This run worked around it by ending charts on 16 December and taking 18 December closes from `data/quotes`.
