@@ -1,0 +1,1837 @@
+{
+ "id": "viewpoints-2026-12-20",
+ "kind": "viewpoints",
+ "story_type": "viewpoints",
+ "priority": 52,
+ "created": "2026-12-20T10:55:34-05:00",
+ "expires": "2026-12-20T23:59:00-05:00",
+ "tickers": [],
+ "headline_hint": "Bulls vs Bears on <the debate>",
+ "instructions": "The market's loudest debate this week, as 3 to 6 named, documented viewpoints (analysts, fund managers, economists, finance voices on X with real analysis), each with its argument and evidence, then our read. Follow the viewpoints template in docs/STYLE.md.",
+ "quotes_asof": "2026-12-20T07:13:21-05:00",
+ "pack": {
+  "markets": {
+   ".SPX": {
+    "price": 7301.33,
+    "change": 104.73,
+    "change_pct": 1.46,
+    "prev_close": 7196.6,
+    "open": 7199.26,
+    "high": 7317.13,
+    "low": 7181.06,
+    "volume": 0,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 7844.52,
+    "yr_low": 6316.91,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "S&P 500"
+   },
+   ".IXIC": {
+    "price": 24888.179,
+    "change": 468.004,
+    "change_pct": 1.92,
+    "prev_close": 24420.175,
+    "open": 24399.769,
+    "high": 24897.026,
+    "low": 24312.744,
+    "volume": 4615842996,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 27722.75,
+    "yr_low": 20690.25,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Nasdaq Composite"
+   },
+   ".DJI": {
+    "price": 49574.63,
+    "change": 600.84,
+    "change_pct": 1.23,
+    "prev_close": 48973.79,
+    "open": 49158.93,
+    "high": 49850.11,
+    "low": 49019.63,
+    "volume": 1240573574,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 54744.33,
+    "yr_low": 45057.28,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Dow Jones Industrial Average"
+   },
+   ".RUT": {
+    "price": 2687.168,
+    "change": 19.305,
+    "change_pct": 0.72,
+    "prev_close": 2687.168,
+    "open": 2659.117,
+    "high": 2702.074,
+    "low": 2654.669,
+    "volume": 0,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 3069.71,
+    "yr_low": 2404.99,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Russell 2000"
+   },
+   ".VIX": {
+    "price": 17.39,
+    "change": -2.99,
+    "change_pct": -14.67,
+    "prev_close": 20.38,
+    "open": 21.19,
+    "high": 21.19,
+    "low": 17.15,
+    "volume": 0,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 40.03,
+    "yr_low": 13.38,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "VIX"
+   },
+   "US10Y": {
+    "price": 4.985,
+    "change": 0.014,
+    "change_pct": 0.2816,
+    "prev_close": 4.971,
+    "open": 4.983,
+    "high": 4.993,
+    "low": 4.969,
+    "volume": 0,
+    "time": "2026-12-18T17:05:00.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.37,
+    "yr_low": 3.93,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "10-year Treasury yield"
+   },
+   "US2Y": {
+    "price": 4.822,
+    "change": 0.031,
+    "change_pct": -0.0586,
+    "prev_close": 4.791,
+    "open": 4.807,
+    "high": 4.828,
+    "low": 4.79,
+    "volume": 0,
+    "time": "2026-12-18T17:05:00.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.03,
+    "yr_low": 3.37,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "2-year Treasury yield"
+   },
+   "@CL.1": {
+    "price": 81.6,
+    "change": 0.09,
+    "change_pct": 0.11,
+    "prev_close": 81.51,
+    "open": 81.15,
+    "high": 82.15,
+    "low": 80.33,
+    "volume": 24736,
+    "time": "2026-12-19",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 119.48,
+    "yr_low": 55.76,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "WTI crude oil"
+   },
+   "@LCO.1": {
+    "price": 90.02,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "prev_close": 90.02,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
+    "volume": 0,
+    "time": "2026-12-19",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 126.41,
+    "yr_low": 59.4,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Brent crude oil"
+   },
+   "@GC.1": {
+    "price": 3675.1,
+    "change": -59.5,
+    "change_pct": -1.59,
+    "prev_close": 3734.6,
+    "open": 3717.5,
+    "high": 3731.8,
+    "low": 3644.2,
+    "volume": 102037,
+    "time": "2026-12-19",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5586.2,
+    "yr_low": 3425.2,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Gold"
+   },
+   "BTC.CM=": {
+    "price": 46407.77,
+    "change": -564.37,
+    "change_pct": -1.2,
+    "prev_close": 46972.14,
+    "open": 46956.5,
+    "high": 47283.75,
+    "low": 46185.58,
+    "volume": 0,
+    "time": "2026-12-20T07:13:21.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 97915.9,
+    "yr_low": 40906.74,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Bitcoin"
+   },
+   ".DXY": {
+    "price": 106.441,
+    "change": 0.396,
+    "change_pct": 0.37,
+    "prev_close": 106.045,
+    "open": 106.048,
+    "high": 106.474,
+    "low": 105.812,
+    "volume": 0,
+    "time": "2026-12-18",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 106.65,
+    "yr_low": 95.55,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "US dollar index"
+   }
+  },
+  "headlines": [
+   {
+    "title": "Can stocks pull off the sort of Christmas miracle we haven\u2019t seen in 18 years?",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74",
+    "published": "2026-12-20T09:59:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47V01Y:0-alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales/",
+    "published": "2026-12-20T09:13:19-05:00",
+    "also": []
+   },
+   {
+    "title": "A Crypto Billionaire\u2019s Sudden Death Has Left His Fortune and Company in Limbo",
+    "source": "WSJ",
+    "url": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229",
+    "published": "2026-12-20T09:00:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T16U:0-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/",
+    "published": "2026-12-20T09:00:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+    "published": "2026-12-20T08:08:38-05:00",
+    "also": []
+   },
+   {
+    "title": "Running shoes are booming. Wall Street isn't sold",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+    "published": "2026-12-20T08:00:01-05:00",
+    "also": []
+   },
+   {
+    "title": "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4",
+    "published": "2026-12-20T08:00:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+    "published": "2026-12-20T07:45:45-05:00",
+    "also": []
+   },
+   {
+    "title": "New Berkshire buys push its Delta stake above 10%",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+    "published": "2026-12-20T07:30:21-05:00",
+    "also": []
+   },
+   {
+    "title": "Trump\u2019s Peace Gambit Raises Fears of a New Russian Sphere of Influence",
+    "source": "WSJ",
+    "url": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4",
+    "published": "2026-12-20T07:02:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Nike\u2019s Comeback Remains a Shot in the Dark",
+    "source": "WSJ",
+    "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb",
+    "published": "2026-12-20T05:30:00-05:00",
+    "also": []
+   },
+   {
+    "title": "I Let AI Agents Manage My Portfolio. Here\u2019s How They Did.",
+    "source": "WSJ",
+    "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd",
+    "published": "2026-12-19T19:00:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Brazil\u2019s Raizen to tap Moelis, Citigroup to run sale of fuel distribution unit, sources say",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47U068:0-brazil-s-raizen-to-tap-moelis-citigroup-to-run-sale-of-fuel-distribution-unit-sources-say/",
+    "published": "2026-12-19T15:14:59-05:00",
+    "also": []
+   },
+   {
+    "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+    "published": "2026-12-19T13:19:58-05:00",
+    "also": []
+   },
+   {
+    "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+    "published": "2026-12-19T09:17:14-05:00",
+    "also": []
+   },
+   {
+    "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276",
+    "published": "2026-12-19T09:00:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Why this bond-market indicator suggests the stock market\u2019s selloff has further to go",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022",
+    "published": "2026-12-19T08:31:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Wall Street\u2019s new \u2018chipdollar\u2019 theory \u2014 that AI is fueling the dollar \u2014 has one fatal flaw",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744",
+    "published": "2026-12-19T08:20:00-05:00",
+    "also": []
+   },
+   {
+    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+    "published": "2026-12-19T07:00:01-05:00",
+    "also": []
+   },
+   {
+    "title": "Amazon plans to back Vistra nuclear project in Pennsylvania - Bloomberg News",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47U006:0-amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania-bloomberg-news/",
+    "published": "2026-12-18T19:56:06-05:00",
+    "also": []
+   },
+   {
+    "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
+    "published": "2026-12-18T19:10:18-05:00",
+    "also": []
+   },
+   {
+    "title": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
+    "source": "WSJ",
+    "url": "https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21",
+    "published": "2026-12-18T19:00:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed For Three Months - Bloomberg News",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1IN:0-oracle-openai-data-center-gas-pipeline-delayed-for-three-months-bloomberg-news/",
+    "published": "2026-12-18T18:27:44-05:00",
+    "also": []
+   },
+   {
+    "title": "Copart Announces $500 Million Upsize Of Revolving Credit Facility And New $1.75 Billion Term Loan A",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA47VDXL:0-copart-announces-500-million-upsize-of-revolving-credit-facility-and-new-1-75-billion-term-loan-a/",
+    "published": "2026-12-18T18:24:26-05:00",
+    "also": []
+   },
+   {
+    "title": "Hims & Hers Adds Novo's Glemway\u00ae To Weight Loss Offering Following FDA Approval",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA5F5RJV:0-hims-hers-adds-novo-s-glemway-to-weight-loss-offering-following-fda-approval/",
+    "published": "2026-12-18T18:23:59-05:00",
+    "also": []
+   },
+   {
+    "title": "Token Cat Limited Announces Receipt Of Nasdaq Minimum Bid Price Deficiency Notice",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA9C4CHT:0-token-cat-limited-announces-receipt-of-nasdaq-minimum-bid-price-deficiency-notice/",
+    "published": "2026-12-18T18:19:40-05:00",
+    "also": []
+   },
+   {
+    "title": "FF Robotics (Ffr) Receives Nasdaq Minimum Bid Price Notification With 180-Day Compliance Period Company Believes Continued Business Execution Can Support Regaining Compliance",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA2LXNYJ:0-ff-robotics-ffr-receives-nasdaq-minimum-bid-price-notification-with-180-day-compliance-period-company-believes-continued-business-execution-can-support-regaining-compliance/",
+    "published": "2026-12-18T18:16:35-05:00",
+    "also": []
+   },
+   {
+    "title": "Diamondback Energy, Inc. Announces Closing Of Double Eagle Acquisition",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA2FLM7M:0-diamondback-energy-inc-announces-closing-of-double-eagle-acquisition/",
+    "published": "2026-12-18T18:14:56-05:00",
+    "also": []
+   },
+   {
+    "title": "L3Harris Breaks Ground On $1 Billion Virginia Expansion",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA5KRVGR:0-l3harris-breaks-ground-on-1-billion-virginia-expansion/",
+    "published": "2026-12-18T18:14:11-05:00",
+    "also": []
+   },
+   {
+    "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda",
+    "published": "2026-12-18T18:12:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Luigi Mangione Sentenced in CEO Killing",
+    "source": "WSJ",
+    "url": "https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479",
+    "published": "2026-12-18T17:52:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Housing Looks Awful. These Housing-Related Stocks Don\u2019t.",
+    "source": "WSJ",
+    "url": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211",
+    "published": "2026-12-18T17:39:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+    "published": "2026-12-18T17:22:48-05:00",
+    "also": []
+   },
+   {
+    "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T14P:0-stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/",
+    "published": "2026-12-18T17:06:05-05:00",
+    "also": []
+   },
+   {
+    "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee",
+    "published": "2026-12-18T17:01:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Quest Diagnostics says over 2 million people hit by October data breach",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T1J4:0-quest-diagnostics-says-over-2-million-people-hit-by-october-data-breach/",
+    "published": "2026-12-18T16:54:03-05:00",
+    "also": []
+   },
+   {
+    "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34",
+    "published": "2026-12-18T16:47:00-05:00",
+    "also": []
+   },
+   {
+    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+    "published": "2026-12-18T16:44:21-05:00",
+    "also": []
+   },
+   {
+    "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+    "source": "Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T14E:0-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/",
+    "published": "2026-12-18T16:43:23-05:00",
+    "also": []
+   },
+   {
+    "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+    "published": "2026-12-18T16:39:48-05:00",
+    "also": []
+   }
+  ],
+  "in_the_news": [
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "headlines": [
+     {
+      "title": "Apple and 4 More Stocks Get Analyst Attention",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXdxanFFUXpleDlfRzVWWHo0bFBFeTNGdXhOd3JFdjN2OUQ1a3I3dElyQW1kTjhHaTBtWC1xMkRjaDRUV0JJYjhBZXdFOElFdS1FOUs3RXBlNmRJbzduRzUxdGtDelFyc3ZiVnBmb2NOZFJ0Mmo5WTVOSmh4emF5VVU1Mk5ocHlHVWluR3ZLZFM?oc=5",
+      "published": "2026-12-18T17:34:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Apple Inc. (AAPL) Stock Price and Data",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5INHR3cW1odm1qQ05LYWh2NUU4Wmd1Y1RLWktsVTlNTnFLR1BsVF9JY3hSekh4VWROa1o5M3pVdEFFRDhCSnp6NEl0bUpQdWlQaUVBYTdHODZYUUpGYzhJdGNxWmkzenRR?oc=5",
+      "published": "2026-12-18T16:39:11-05:00",
+      "also": [
+       "Yahoo Finance"
+      ]
+     },
+     {
+      "title": "Why is Apple stock rallying today?",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSHpmeE5qUDJhZnExWDEtNzhEdGgtS3czTTRvNFdock9fZGFWOG1DZW9rN2NKdWJYd3B3OW5nUDVLM1QtZ0wzemE1bEdoWWlRcWNDMlNkeVJCUlNiZEN5V014VS15VElkaERCdmdjZGdRVjBIMnpROHJDZEJ3TmVfU0trUTcxZlVrSzRRZnFLeTFya01od2V6Z1hXUQ?oc=5",
+      "published": "2026-12-18T14:07:46-05:00",
+      "also": []
+     },
+     {
+      "title": "What's Going On With Apple Stock Friday?",
+      "source": "Benzinga",
+      "url": "https://www.tradingview.com/news/benzinga:4a459aba5094b:0-what-s-going-on-with-apple-stock-friday/",
+      "published": "2026-12-18T11:10:54-05:00",
+      "also": []
+     },
+     {
+      "title": "Apple convinces US judge to cut $110.7 million patent verdict to $2",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0WB:0-apple-convinces-us-judge-to-cut-110-7-million-patent-verdict-to-2/",
+      "published": "2026-12-18T10:25:55-05:00",
+      "also": []
+     },
+     {
+      "title": "Apple: A Safe Haven At An Unsafe Valuation (Rating Downgrade)",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkk2ajU5SkVhaTBxR3J4eWljUjlEU0Y5RzVrbXg4TWZHM0xfOHhjSEFIbUxLQldweVdxRF82N3FMblV4TjdWR1J6WWluNXRhdlVuanpMUDBIcFBWUWtvT0xKTm1DX0xDVUhIZWZEdVRJOUp3dE9UR21PV1BnbnVoOTFKR1lVanROT25ielJ0ZG9Gc1N0RTU1Yk9ZUllqZ2tn?oc=5",
+      "published": "2026-12-18T04:03:46-05:00",
+      "also": []
+     },
+     {
+      "title": "Apple principal accounting officer sells $37,236 in stock",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNblJJZlhpZVhmNWk1TXM4aUJXamFmeG1kaENOREdiRFJUMURMUkdlWno0NWRtaFd3RFFjckJkQk5PVlVFWldwX2tuVktSc05lS05KUk1yYUlYbmFEQnBrb3JXc0lIRzVzV0RBWXg2OGxPc09FOVEyTFhrR0hjNjZZU25kc0I0Nkt4UlFvZzNDbTJod1Ezckl6U3NkRTlPamhoRE8xTGZlQVNQSlVKaVJNdUFBRkoxSGpmbGpqdg?oc=5",
+      "published": "2026-12-18T01:33:20-05:00",
+      "also": []
+     },
+     {
+      "title": "Apple: The Reasons Why It Is Worth Holding For 2027",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0JqejgweldQU2VQNGlPZUh4QW5fUjZmLVRPbjQwbFhYeWJOQzA5SzVaelROVkJOc2RhX1hqdmdBNGZVN1lqNUVKem5xYklaTWVUaFF5bGhVZU1MY0dLTUxwbW41MDJONGF1MlhhN2hQUUc3TWx6THJab2ctai1nNUw5RWhJRjJablhIa3pzek5GeGhHV202LQ?oc=5",
+      "published": "2026-12-17T23:12:25-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "headlines": [
+     {
+      "title": "Taiwan to investigate companies named in new US tech blacklist",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47U00G:0-taiwan-to-investigate-companies-named-in-new-us-tech-blacklist/",
+      "published": "2026-12-19T08:25:11-05:00",
+      "also": []
+     },
+     {
+      "title": "Wall Street's new 'chipdollar' theory - that AI is fueling the dollar - has one fatal flaw",
+      "source": "MarketWatch",
+      "url": "https://www.tradingview.com/news/DJN_SN20261219000984:0-wall-street-s-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw/",
+      "published": "2026-12-19T08:21:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Nvidia Stock\u2019s Recovery Is an Uphill Battle",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX3FmZHJHYjd1OVBLNzlFYTJsa2txWHFjclNKMld2NXlWRHV5LVRydG9waWx4TDFaczh2QzRiTDE5cEJnX29XODhoRGdrWnYzLWJybEVXLWFFSnpqUzlWSVNFd1FNNl85bkVHN3NBeW96dUoyYUo2QWF3SElWZnM2QWVsMA?oc=5",
+      "published": "2026-12-18T19:49:00-05:00",
+      "also": []
+     },
+     {
+      "title": "U.S. Blacklists Megaspeed Unit as Chip Crackdown Expands. What It Means for Nvidia.",
+      "source": "Barron's",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218007556:0-u-s-blacklists-megaspeed-unit-as-chip-crackdown-expands-what-it-means-for-nvidia-barrons-com/",
+      "published": "2026-12-18T16:52:00-05:00",
+      "also": []
+     },
+     {
+      "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY3ZWbXgya0VaV0hkOTRCYVNpMGxmZFdwdno4c1kxM2xxMG5HSHNtbF9QU0ZqTktCa1pwUlZ0MWw1NU1vN2g5alY5VGdONnhNUVBob3hkM1F5aWhZOEowLTNsWGt3QUctdjVtZWJMcFJkVWZXMlNRSG1CYjNRaHVvVEFvdk1hMEdiWlhYWTNwN1FQdGxxa3JpS3g2cmxReFhkTEhHeS1nbENvTDJESnF1M0lybVNsbF80QTFJVENmTTJIRGV2dGZZNTNNVQ?oc=5",
+      "published": "2026-12-18T16:47:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Lutnick Testimony",
+      "source": "WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218007474:0-commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-wsj/",
+      "published": "2026-12-18T16:41:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Trump says he speaks with Nvidia's Huang through representatives",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_SPN47S00Y:0-trump-says-he-speaks-with-nvidia-s-huang-through-representatives/",
+      "published": "2026-12-18T16:36:09-05:00",
+      "also": []
+     },
+     {
+      "title": "What Is Going on With NVIDIA Stock on Friday?",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5",
+      "published": "2026-12-18T13:21:24-05:00",
+      "also": [
+       "GuruFocus",
+       "TradingView",
+       "Yahoo Finance"
+      ]
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "headlines": [
+     {
+      "title": "Google CEO Sundar Pichai Once Made a Surprising Prediction About Elon Musk \u2014 Here\u2019s What He Said",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMHBWNzJXdmFyWWtzYlhSLVMzLXJHaWJXT2VNMnNUMkxsRHdzTzB5STFKZVNuUFZUNDZNa1V1SWdvbTEwWUk3NDFMTEJiRFJVaEVQOWdDaWxyOC1zTEJsWlp5TVZ6MXc0NTI5a3htQUFhdjhKR3NhZWdua3ZqcllsN0RJenVKaFpBQ1RiTUNhUmcwRW1OYS1TUUtCcHVEdngxOFozQWFzSVB4V0J4TXZhS0ZyUjFtV0Z4UVVLZEdfQ0E?oc=5",
+      "published": "2026-12-19T09:00:07-05:00",
+      "also": []
+     },
+     {
+      "title": "Alphabet: Misconstrued, Unloved, And On Sale For Christmas",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHo5YmROVG9MWC1MOXlmdnQ2VVc2bnRRc293U3ZpSjJmMkJPaThLcGx2cEVyRENxb19vV0JVMk1HaTlxWnNuMEJxQ2FTb0FVQ0ZlejBxMHdiTEJXMTNsQTBhZGNJYnhtTTZ0WktsRHo1Z2pIRzFUb29xS3VNOVBYR19pYm1Ibnp0MXdaaE1VS2o1WllNaFRBVU5aSDM?oc=5",
+      "published": "2026-12-19T02:01:42-05:00",
+      "also": []
+     },
+     {
+      "title": "Kurv Yield Premium Strategy Google (GOOGL) ETF (GOOP) ETF Price and Holdings",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LTXROVXRUeFJ1eHZFZFZmZHJxWGlXdHFLVmp1RTRkeVU4VEdQX1ZKT3cxRGNQd1dOelVTZF8xNUx4ZUl5cm1Mc2JmbDFEaFZPV2xPTmJjVDFQNWtZc0E?oc=5",
+      "published": "2026-12-18T20:15:03-05:00",
+      "also": []
+     },
+     {
+      "title": "Google Awarded $395.9 Million Modification to Army Contract",
+      "source": "Dow Jones",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218008027:0-google-awarded-395-9-million-modification-to-army-contract/",
+      "published": "2026-12-18T18:08:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Waymo Renews Push For Legalization Of Robotaxis In New York - NYT",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1Q5:0-waymo-renews-push-for-legalization-of-robotaxis-in-new-york-nyt/",
+      "published": "2026-12-18T17:56:10-05:00",
+      "also": []
+     },
+     {
+      "title": "Reddit extends Google data licensing agreement by 120 days as talks continue (GOOG)",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFpHemtfRHJzTFUybmZ2cGhCZVNaTjN0ZjRfOHpXN3ZoNlJrWi1FY1ZVN3ZLbFpfSFUzclRlZGQ4OVNnTFM0UTNFbXYxZWI1NGhNcWtqcm90bm5CREp3cDF4ek5IMFp6WkdvUk5ZYUtiTHc5WGl3ZnBfaWRsdXJNLTM4TG1iS2FFZzJPbEJKWWwwSk5EODZyYXdTTm12WnI2ZF9CcEdJRGNnSWQxdU5CRlQyWXI?oc=5",
+      "published": "2026-12-18T12:34:14-05:00",
+      "also": []
+     },
+     {
+      "title": "Google Introduces Gemini Helium",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1MW:0-google-introduces-gemini-helium/",
+      "published": "2026-12-18T11:36:01-05:00",
+      "also": []
+     },
+     {
+      "title": "Google Launches Gemini Helium AI Model That Can Cut Coding Costs- CNBC",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1MU:0-google-launches-gemini-helium-ai-model-that-can-cut-coding-costs-cnbc/",
+      "published": "2026-12-18T11:15:08-05:00",
+      "also": [
+       "Seeking Alpha",
+       "Dow Jones"
+      ]
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "headlines": [
+     {
+      "title": "Microsoft Corp (MSFT) Stock Price and Data",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54MkttT3BmSDdpamVRcmRQSjJyWGdfYUZzaFBKdG0xRXJ5VGRDSXhKam9ySHJpam5lSEx3YXJaREM2cXJxVV8xQklNZDdrSVM4XzRwY09sMXd4QWh4Y0o3anE5bFFlTzJD?oc=5",
+      "published": "2026-12-18T16:15:01-05:00",
+      "also": []
+     },
+     {
+      "title": "Microsoft Stock Named Top Large-Cap Pick For 2027",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUzJUaXhsTXZpOFZISk50T2tELWRlZmp0UmhiRklzNUY3SzMzb3BjOW1iSnRvOWtkMUVwbndvNlpsbHlQYzRZY3JMdEw1aTVzQzVGYXdoUElyTlJ6M3lhS3hsUHlkZ01rTDZvQzJ2N2dTVXl6dnJhNjNVblJCV0FPSXAzTXdFajBMajJVd0NMQ21UbTVzOXJB?oc=5",
+      "published": "2026-12-18T12:30:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Microsoft sued over technology used in AI processing chips",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T10D:0-microsoft-sued-over-technology-used-in-ai-processing-chips/",
+      "published": "2026-12-18T12:09:04-05:00",
+      "also": []
+     },
+     {
+      "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Z8:0-microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats/",
+      "published": "2026-12-18T12:00:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Microsoft faces near-term risk on M365 growth, but well-positioned for long term: Citi",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684433-microsoft-faces-near-term-risk-on-m365-growth-but-well-positioned-for-long-term-citi",
+      "published": "2026-12-18T10:42:47-05:00",
+      "also": []
+     },
+     {
+      "title": "Microsoft: A Strong Buy With A Particularly Attractive Risk-Reward Profile (Rating Upgrade)",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3NyejRJMnZFWnBnWm1PdDd0dGRRN19TdTB6U1JlMHczVklmME1DcE93SUVaSm96MXJ3UUZhQm1SVDF5WjhRWVJsRmJ2eDRtMlJEMTFnZFdmTUZQeDUzRkQ5ckxEcnkyYWdsOW5IeTliTVRKRThzZFlQYndGU3h0QktvaVZJak1uVWFFSERlMUIzVEtGaHdmTGpJOVh3MDNWQlI1eDdIMHoweWFpWldkVmtFM0o?oc=5",
+      "published": "2026-12-18T10:26:08-05:00",
+      "also": []
+     },
+     {
+      "title": "Microsoft: Buy The 24% Price Dip",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdhSGRrX1U2RXFrcWhFVllLRDdKVUpHY1U2cldlRWdpUlFXQzZnd2M5ZF9IWU1Eem5fX3paMmN3YmFCVlphLWdBb2VDYzlManF4RFVOblIyaUtOa0JHZjJSb2RIMmtFbkY4QXMtdlBSUzFNVmI0V3poLWVPZ3dYVVpkVktEdw?oc=5",
+      "published": "2026-12-18T09:59:40-05:00",
+      "also": []
+     },
+     {
+      "title": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmM4MGNYSDkwaGtxLVlfb0RrMkVDQjF4RzhUN2N4ZVk0aXdtOHpqUVZ3OUoyWEgyc2Z6ZWlFUEthaUlROFZuNXhQUWF1Rm5nMVpxNzVfZnV6eEI4cWY1aXlyWVNNWEZKaUJJRlNpOFU3WWQ0Rm1wa2dWYjJ6YnFKdkRxTjl4eko2R3RFNHRLbHA5WEI0?oc=5",
+      "published": "2026-12-18T07:01:00-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "headlines": [
+     {
+      "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+      "source": "TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUXhJVjA3WmdzLVh0OVhZeWEyMEpyUVgtdlNXMFZnRUlEX0djdkZKUncxdGZnM1d4LVhpZkhIMGJ1RVU3VlJKTUVVNUN1OHpDN0o4dUp0SWZyWTJneFQ4d19iZjAtU2ItNDdQWm54SFBrYnhycUpVWkctanZkMlRjc0pLZHpjRFh6WGVqTk1aS1VwVlV6OUVwNnNCLW0wSUU?oc=5",
+      "published": "2026-12-19T18:03:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684733-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-for-2027-jpm",
+      "published": "2026-12-19T08:00:29-05:00",
+      "also": []
+     },
+     {
+      "title": "Broadcom: Why Wall Street Is Still Too Cautious (Rating Upgrade)",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNC1BU0luLTZLMnlpc2JOd252Y1JlR1VQUUFNM254YzV2R1JtSGJESkdSellGUU9vdjFOaGltQzlJZFcxeW1SUUlHalFkWUNiYWg4TVQybmFxQXQ5SlRSTnJuQV9MZDJ5MDR6UGM2MkJnOTNhdUtnSG5vVFNmQk0zYWpOcG90aWs?oc=5",
+      "published": "2026-12-18T10:09:54-05:00",
+      "also": []
+     },
+     {
+      "title": "Dividend Roundup: Oracle, Caterpillar, AT&T, Broadcom, and more",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684262-dividend-roundup-oracle-caterpillar-att-broadcom-and-more",
+      "published": "2026-12-18T08:00:57-05:00",
+      "also": []
+     },
+     {
+      "title": "Why Is Broadcom Stock Trading Lower Friday?",
+      "source": "Benzinga",
+      "url": "https://www.tradingview.com/news/benzinga:d8c7ce29b094b:0-why-is-broadcom-stock-trading-lower-friday/",
+      "published": "2026-12-18T07:23:07-05:00",
+      "also": []
+     },
+     {
+      "title": "Elon Musk\u2019s 2-word answer changes the SpaceX and Broadcom story",
+      "source": "TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0I4amZIZmdER0ctT21HQUhwV2s0VnlZZ1l4NTdyeDBoNVFoblRXZnBveXlVQjdERGctRVUxREdsbEFNNzFua1BIVjM5eFk5MWNINk45eGl5TVc2cXV0eUFQYTloVVgwSzNPY3NvUW9jNk1FVjg2U3dhVGhBRU1pZ3hlYllQWGJ0c3RjLWVFeGZXZlNHMGE5QlZCQmltLXFmam5aaGlzNA?oc=5",
+      "published": "2026-12-17T20:33:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Broadcom Stock Could Extend Rebound Into 2027",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUGdLQU9mMi1iUEsxVXp0TS1ucU9reUJ6YmRnR2d6UVh2SEM0SnlpeTRpRmlNaFJ1VnJnNGJ6SncteUFFTGFKY1VKbTFTZDNCVUV2WHhYU21sZ0oyTlYtcm9xSXlKWDFrTGVtbndmMTNObGYtSGRheVhWVUJObWJzQWwwOWZGZldOWkc3YVpjdE84RGdnNDFzN0xCWFdXZjgydmdTWkpoSQ?oc=5",
+      "published": "2026-12-17T15:14:18-05:00",
+      "also": []
+     },
+     {
+      "title": "Why AMD and Broadcom are among Wells Fargo\u2019s top chip stocks for next year \u2014 but Micron isn\u2019t",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjFyRWl5OG5LOEt3RVBrM3JQOVc4eE5UeXRXVmp1LUV0NmVid0R5clZZT3pOaWlUZVBLNTVQRTNzYXF2RlQtTnBHSnhZRXFQUUVmMnkwcGZoTkJUbTNjM05JUEl6RDhJTHlvOGR3ZDJWcE8xLUhmRFZ0ZDVxWVBKUEc5S1dubnhoZjBmSXhKR081MXlHWU1pdkZENWowd1lQNVZMZ0tCUncwaFNSNVIxWFpnNmJBMWI1OHgza05Ob0lycUZUaG03MjdsRnA?oc=5",
+      "published": "2026-12-17T11:28:00-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "headlines": [
+     {
+      "title": "Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSDlJMms0bWY0UU5fa3VJSjZyNmFZWHhsTDFJYTd4UERlaVJVZE95clcweWt4a1ozc080TkFKdmtyeEZ6bTh4Z3FMb0NCN1RLMzNzN1JyM294TVBfRTBKTk5pYnlfV2E5LWFvNDlxZWhFWmdGUTktU3hENzFmRWdnZFJPXzV5NzdYY20zRFM2ZXFGNVhHaVd1WVlnUU10TERQdHdBVUpQeUxqOHhCVlM4?oc=5",
+      "published": "2026-12-19T12:37:15-05:00",
+      "also": []
+     },
+     {
+      "title": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684846-battle-of-the-bots-spacexs-grok-bot-wins-early-ai-agent-ranking-over-metas-muse",
+      "published": "2026-12-19T10:49:36-05:00",
+      "also": []
+     },
+     {
+      "title": "Meta\u2019s new AI video tool sends a signal to Meta stock investors",
+      "source": "TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHdTWU5FeVplZGdsRHZHUURreVY2d09KN0IzNGU5SzdjUWNKSGNkNkNTTTB5QmZlSmpvdlVQNDBSejVHaFc0eWVrYTEtVFUySTk5S2VXaDVoRlQ2VGc3MEZnaVp1ZktwMmdmSldhOXZ6X1VSR3YxY0R4VVk0SWpuZDI1NEJnbzMxUTNpUXduSjQwdEU0eEFxZ2d4b3JjcGQ2U21ZZnVKUS0?oc=5",
+      "published": "2026-12-19T09:33:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Meta legal challenge against UK media regulator fails",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S8N46E03N:0-meta-legal-challenge-against-uk-media-regulator-fails/",
+      "published": "2026-12-18T05:16:15-05:00",
+      "also": []
+     },
+     {
+      "title": "Meta's 2027 strategy includes push into enterprise AI services",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684066-metas-2027-strategy-includes-push-into-enterprise-ai-services",
+      "published": "2026-12-17T15:14:15-05:00",
+      "also": []
+     },
+     {
+      "title": "Meta Plans Enterprise Version Of Its Muse Assistant In First Half Of 2027 - The Information",
+      "source": "Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47S14F:0-meta-plans-enterprise-version-of-its-muse-assistant-in-first-half-of-2027-the-information/",
+      "published": "2026-12-17T14:32:15-05:00",
+      "also": [
+       "Stocktwits",
+       "TradingView",
+       "dpa-AFX",
+       "Nasdaq",
+       "Yahoo Finance"
+      ]
+     },
+     {
+      "title": "Meta Holds 94% AI Glasses Market Share as Apple, Google, OpenAI Chase",
+      "source": "Benzinga",
+      "url": "https://www.tradingview.com/news/benzinga:f0aa56c8c094b:0-meta-holds-94-ai-glasses-market-share-as-apple-google-openai-chase/",
+      "published": "2026-12-17T13:21:10-05:00",
+      "also": []
+     },
+     {
+      "title": "Louisiana regulator approves Entergy's $15B plan to power Meta\u2019s data center",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4683943-louisiana-regulator-approves-entergys-15b-plan-to-power-meta-s-data-center",
+      "published": "2026-12-17T11:11:49-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "headlines": [
+     {
+      "title": "Elon Musk Says Used Tesla Prices Are 'Rising Fast,' Predicts Model S, X Could Top Original Price, While Calling China 'Toughest Market'",
+      "source": "Benzinga",
+      "url": "https://www.tradingview.com/news/benzinga:20605d9d9094b:0-elon-musk-says-used-tesla-prices-are-rising-fast-predicts-model-s-x-could-top-original-price-while-calling-china-toughest-market/",
+      "published": "2026-12-19T03:53:16-05:00",
+      "also": []
+     },
+     {
+      "title": "Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
+      "published": "2026-12-18T19:51:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today\u2019s Market",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5",
+      "published": "2026-12-18T18:34:09-05:00",
+      "also": []
+     },
+     {
+      "title": "Tesla And TSLL: Gravity Doesn't Apply Here",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ1dINVBHaV9Ra3dKRERiQnN5cVdySmJCa252cFRTX0Q3UkxuYnZPWkU3aURUYlhTLUtWY0ZFR1RTV1N1d19zRkpCR0htd1dPeDl0cU9KVnljSExFd0NUbXA0eWxVYXlGR0gyaVNSUC0tU05DRHpSeU5tMHF3LTE0UmdxemRWeHVa?oc=5",
+      "published": "2026-12-18T17:02:29-05:00",
+      "also": []
+     },
+     {
+      "title": "Tesla, Inc. Common Stock (TSLA) Stock Price and Data",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSmlqZDUxTnozb05CWXAzbTE3WDZGQTJta0VEU05ZUXRzcUo1a0w3b0xpVkE4aExsamk2RDRHelVVNjBlYnZXN0dUSi1NS09WLWV2ekozOWMyZWhuT2tFMjk1WUtSOVR0?oc=5",
+      "published": "2026-12-18T16:15:01-05:00",
+      "also": []
+     },
+     {
+      "title": "Tesla awarded $40M semiconductor grant for Gigafactory, Texas Gov. Abbott says",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684736-tesla-awarded-40m-semiconductor-grant-for-gigafactory-texas-gov-abbott-says",
+      "published": "2026-12-18T15:45:10-05:00",
+      "also": []
+     },
+     {
+      "title": "Tesla and Crowdstrike among market cap stock movers on Friday",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWHpoU0MwUk84SVE3Zk95MzhtNzNFcmpVWDVISUNuWDJfanBkMF9ZSTc3T1BLa3NlQTZnVEw5TVlOc2M3M0FXSW00eFk0WXdYRUN2R0lYU1VnTGUtUUJkdWxUbmFJWWFROEVmTmNQaW1uQ0lpVFBXSjItNnFMTnhqX1V4MERTQ2FUem1wVHJfQTZrUG1MemxLVk5mLUFWRFVtZ3otYkZiaE52LTN6MGM5LXlNSVZuSjMtQUVkX3MtOGk?oc=5",
+      "published": "2026-12-18T14:07:25-05:00",
+      "also": []
+     },
+     {
+      "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54R0VMT1AzVktxbU5TYmdkbU5qMEp5TGtfUXZCX0w5ZnRGRzd4VFZRWWxDeHByakVGZHAxa3Y4ekhXcU0xMWF1dFNURF8yUTRmOGllMnZJTmFhd3JDX2xnZ214UEk?oc=5",
+      "published": "2026-12-18T12:59:00-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "BRK.B",
+    "name": "Berkshire Hathaway",
+    "headlines": [
+     {
+      "title": "Bending Spoons: Berkshire Hathaway Bought In, But I Prefer These 3 Software Compounders",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbk03UXJuZzd6VjFPQ3V6eXlDZEs1OWRXSTRtT0pieU83d3c3WUZpaFFKcE1ZbzFHRnVSSmpkWXplbDJqdm5kdk1pR1gwcFFIZjdXSURZSjhRbFZvYzVwSzloUm9DVU5XemZVMVUyVWJ6MEhUb3FoUUNOY3Q3QjZhTklIMTMxUXpnNng3a0FmWU5meDdqdTJqV0dDRzliTHBtb09LbkwyUkpaUVF5UXVwUzNRcjV0VEE?oc=5",
+      "published": "2026-12-19T05:50:47-05:00",
+      "also": []
+     },
+     {
+      "title": "Berkshire Hathaway buys $308.4M in Delta Air Lines stock",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGZPcWJkcjVibTJHMUJPTlFWNnpkRDRpdHlLa05TRXNJUUJ2MS02V1JoWVFQQWQ4YXljb2g4R1N5Nk44X1JaN1AzTU1GYnI5YUh6U0Ezbm1CMGExQ1Z6Wjd0d2l0UW54STZxY0E5Q0U2ZVI0bE9kVmtPTGtMZVZpRTNRaGpKV1cxd0FKLXZaRFlXQ0RUUTZKTXVtaDZOdk9OWW45V0RrbXVrREN2SmdtR3Y2dmFaclFUTlh3?oc=5",
+      "published": "2026-12-18T21:04:46-05:00",
+      "also": []
+     },
+     {
+      "title": "Berkshire Hathaway has been collecting Coke checks since 1988, and it has never sold a share. Berkshire owns about 9.3% of Coca-Cola, a stake worth roughly $37 billion. Warren Buffett said in 2008 that \"we get the profit on one out of 12 cans.\" With a bigge",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFNmWWVmM0g5WkdSOV9MNW9pbDgtN210dTRuci1iMWRXXzlmcHZQb1JIRnNxY0c1SXVDd1FLV01lUHc1TzAxUm83c0NrWGxuZ055NUh2M0xlQmdZd1dSSnRZeVVVQU1wRVZBZFJETWVCT3YyVHNxZGpEZHhTWXo0LTI0aDJJR196MXJHSy1n?oc=5",
+      "published": "2026-12-18T20:04:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzdWpqbGlDQm1RNHFzekpKZHZVdzFCM29SN215Y1labS1NdE1mcUFFSDh3TEJzQXBYWjVZdE10V3hKOXJySmhoaHR0OEE4Zmx4QkZQX3IzZ2FXN1F5NjNYdEY2aVdzTWh5cEVGUWpwNC1McWRBLTZWejZSZ0x4QQ?oc=5",
+      "published": "2026-12-18T17:24:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenhqUHJwaWhFYmw4YkhJVUVRYXlUdV9aN2VqZU85cWw4amhCZ1BQd3p4aURCeFJPMXdqS2thcjg2Yi1vNDcxalh6U3dCa0N4TDFERXZLSjUwN0Nkb3h6VURXRi1RR0M4RXpHcHRMaGhKRHhBVHVvWDlPbzltUm9sak9Xa3RtLUF6dGp4ZFNfazB3Z3dlRmVUdTdSeExpaFNVTVE?oc=5",
+      "published": "2026-12-18T15:15:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Berkshire Hathaway Vs. The S&P 500: Five Years Later",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjhXR1hEUF94TUNNX1FQZjV0bEVNMWtIMkxrNWVpZS1aMU9XM0t6bkw4LXBxZDd0ZVV0VkZ6RzFCcERFVnpBSlZMSFNxQ3VlUVVlTG1LcmoxWS1IbHVsdThFLS1RYmNqaE1fS0dJRFcyaGVMWFItb0ZkY1FlYUhZMzlVenpRZWROclN2TXo1OA?oc=5",
+      "published": "2026-12-18T10:35:43-05:00",
+      "also": []
+     },
+     {
+      "title": "Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlBYQUNQYmNJc3Rpa3RSNkVaSGkxVlRhVG1UUmVVRDl1TU5IMzJ2YThSd0xfY3AwMGRVN3hvc1ZwSkxManRsSUVscmN2aW1jMVNvLTBIQUJBUTZwTjlpVkhRNzlaTFEyMjRyd0QxOEoxR1g4RlFkbThJS0pvWWlKb3JCcFBtQlk1NVBEUUQ0VUxyU0ZUekxIR0FicUY3RDNRdk0zUkhtdlE5VXVZeG01SkRMTkdVTk14OHRqeW1EZnlSdVl6?oc=5",
+      "published": "2026-12-18T09:59:14-05:00",
+      "also": []
+     },
+     {
+      "title": "Buffett\u2019s Death Brings Change to Berkshire\u2019s Board. Tim Cook Would Be Good Addition.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RUU90ZnB4VThRanlEUldOUFhOSm5WLUl6dlloTk1iaGQzRmpIWDJGaDdtWGF5UEd5NUQ3Zi1QQm5mRkRKSFhja2dTN19YOUNza0V0TzVMcDVuMmNua2JmOTY4VFB6TWR0cTNGd2ozRXJxMnR4eWMzUXJR?oc=5",
+      "published": "2026-12-17T17:57:00-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "LLY",
+    "name": "Eli Lilly",
+    "headlines": [
+     {
+      "title": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGpMalVNeE1IM3Z3UnFhMFk4Q1dvaTFWWmZaVTdub2hOa25UeWs4eWV6ZlFaM3NFWXo4RURnUzN3WWJKbFRTX18wbk9zVjNVQXc4ejJTUXZSUzJnVVQyQU5jcmJ0UVZ1bFM5Qmowb0UxQktyNGQ3TmJFd3BfVURDM05rQjl2bUMwQzlyWTlTWHhyd094SnBOVDhDSHczRFFDc3NrdFJSYlZENkwxamNrOXBOYlBMYUxaTDdCejZrUjhoYkt5cE9jZXpCSTQ3eTZyUzFOQmdqZHFYZmRJcUpzUnMyMkZqZ2wwRWJYY0h5QWU?oc=5",
+      "published": "2026-12-19T18:10:14-05:00",
+      "also": []
+     },
+     {
+      "title": "Novo\u2019s newest weapon could shake up its fight with Lilly",
+      "source": "TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUm5uazB1ay1MX0Q2R0NMdmhpYmJ6SFZSVWxMN2Q0ZUZvVE12Q3lNeFY4ajREUENHdGRzMG1IOEMyV3NQMHRtYkxfYVVVejZYa3g0TXptYVIzaTktQjRVbjkzdC1GWTF3WTdDeUMyREdKUzdmTmRaam1ONHE2cEhBOUY4N05WbTlMZzhCV1dIM2dhUUxETHg3aHJKT2pxMHc?oc=5",
+      "published": "2026-12-19T14:33:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Eli Lilly Is Up 24% in a Year. Wells Fargo Sees Another 29%",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdnNEUHVmeEpDR2ZFUEZ3c1JlQkowMEhFQ25iSHAzcVVDMEdNNkFMRldJMUN0T0FOWTNYbHNaZHl6OFNwZUd1dnZuMmFlcEZYaGhlTUdDTXUxQXNhRldCN1RVeVZPczdmOUh4S3ZabjA3R0RYRXVsNjNZbGdFVTQtRFlNalo5Rzd1cy1HYmpNU05QTlk?oc=5",
+      "published": "2026-12-19T07:20:26-05:00",
+      "also": []
+     },
+     {
+      "title": "Key facts: Lilly revenue rose 39%; Foundayo cleared in EU; French prices set",
+      "source": "TradingView",
+      "url": "https://www.tradingview.com/news/tradingview:9d38275e4c151:0-key-facts-lilly-revenue-rose-39-foundayo-cleared-in-eu-french-prices-set/",
+      "published": "2026-12-19T03:00:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is \u2018Just Getting Started\u2019 as Morgan Stanley Sees 35% Upside",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDJEUmp4S2ltRENuaTdodzlBQllBNDhxTDNSbHFaRVJLbGtwai1MSl9mcmN6VmNlckhfUTRZMXEtSExfYXY2NGpkcFluVWE0b0JTU0kyNjRoTGxPdy1pei0yXzZzWjRaMlNVRU9mdVZXQ3BKdW0wX2ZNVkYtQS0xOGNlcFM3ZEN3OTVCbjhvUHAtdzBy?oc=5",
+      "published": "2026-12-18T18:00:04-05:00",
+      "also": []
+     },
+     {
+      "title": "Eli Lilly's Zepbound to 'Reign Supreme' Over Novo Nordisk Despite New Weight Loss Drug Approval: Analyst",
+      "source": "Benzinga",
+      "url": "https://www.tradingview.com/news/benzinga:a267f0b91094b:0-eli-lilly-s-zepbound-to-reign-supreme-over-novo-nordisk-despite-new-weight-loss-drug-approval-analyst/",
+      "published": "2026-12-18T11:50:30-05:00",
+      "also": []
+     },
+     {
+      "title": "Lilly Made Nearly Half Of XLV's Gain Since 2021",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa2drT3cydGxBSVowaWp1VEQ5LVBkUW5XRmFOc1hYdklNZTZDYTl1RW9yZjFnV2JUcEQwZ0hKY3hjd0s3a3c3WWNZbVAwcFlYaEVMQUZieFpTWUx0bUtMa1YzeWlQczY2bVZNRGdfRnZCRk1GZXAyLVdrWEdTalJObFh0Z3drTUJCRWRIb0Z0QW5xZw?oc=5",
+      "published": "2026-12-18T08:21:06-05:00",
+      "also": []
+     },
+     {
+      "title": "Lilly to beat Novo in obesity pill rollout in some EU markets",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684383-lilly-to-beat-novo-obesity-pill-rollout-eu-states",
+      "published": "2026-12-18T08:17:20-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "headlines": [
+     {
+      "title": "Stocks rise for third day but Micron stalls chip rally",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15WVdWZWZuUnFDeFhRbWF2eFNuQUNSWXczODlwYkNFMkxOU2gteEpHdXVzbnE4VldqakN2a1BkOENrNEtyMFo1MWNuVnIycG4wV3EtNGp2dEE3VTJ0QTIxTlBJQ1BIMU0?oc=5",
+      "published": "2026-12-18T18:36:21-05:00",
+      "also": []
+     },
+     {
+      "title": "Major Indexes Extend Gains Even as Micron Shares Slide",
+      "source": "WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218005604:0-major-indexes-extend-gains-even-as-micron-shares-slide-wsj/",
+      "published": "2026-12-18T12:24:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Why Micron Stock\u2019s Post-Earnings Tumble Is a Good Sign for AI",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlRTbTBPaUZramZKZjRJS2ZBVlFWS3A4QVU0OWdkWEZndU5vT0o4N25RcWdDblR4bk1KTTZUWDNWOFNlUFVpNm5CbnhaZEtPZWFCS2kxalpwWFdmSTVLWHJUX2d2bGVUT1ctRUZWdW8tSnR0MHE2MUNPWGZXWFJ5S21xQUxjU28?oc=5",
+      "published": "2026-12-18T12:16:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Why Micron Stock Is Tumbling After Its Big Earnings Beat",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10VGVId2gwdFRLTlpUNGUzYmtoSkh1NXNVYVdhWVdfREFzNE82VDVqSF9fdVV1OWxybHFSVlJRNVYwTVhiczdyWERzeUl1dmQ5ckludVRTQ0ZUWjFWQmFlbXdmM1ZRbnJ1Mm9WVVgwV2xVUUZqMTNBODdYdEFPZ00?oc=5",
+      "published": "2026-12-18T11:51:00-05:00",
+      "also": [
+       "Invezz"
+      ]
+     },
+     {
+      "title": "Micron\u2019s Big Stock Buyback Plan Comes With a Catch",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xY0c0VW9OOW5BMjFNTFRKYXBZaHVrNmtUQkxXTFRXcmxXTHhzNjhkMWZxR0RQV2dIV2EwUndremxOdG02LUhtV24tUzJUcnE4eERrVHZ1Nmo1aHpaWTFvX0JRTU5qNGl1RHQ4TGFKNjg?oc=5",
+      "published": "2026-12-18T11:43:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Melius' Ben Reitzes on Micron buybacks: If company continues, the stock will even out and appreciate",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZEs4ZG5fdkNhamk3RTdfT2NnbVFuamphRlhjVGcyUVpqbHFwV1lxd0ZQVy1iYkhkOXBpNVdjY1A3Q0p4WUNxSWpmUmJMM1RlQXdzT055WWFfYWlERVhvSVNGLTlWVWk2V1VPY1E0U3FjQVFndEw0VTdEUENGWElScXdvckIzMC1HODFJa1pvMjg3VTBvQWtiWDNuV0N0NmRLWnk5ZnVpRW5mb29HbjRCZk1ydGRLd2tjZlVnX2VQZWt6X0tEYXZMN1VRVzVoa3phY0Q0SUhzQQ?oc=5",
+      "published": "2026-12-18T11:32:38-05:00",
+      "also": []
+     },
+     {
+      "title": "Micron Stock Falls After Earnings. Even Big Buybacks Aren\u2019t Reassuring Wall Street.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5",
+      "published": "2026-12-18T10:17:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Micron Guidance Disappoints, Denting Tech Momentum, But Dow Opens Higher",
+      "source": "WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218004246:0-micron-guidance-disappoints-denting-tech-momentum-but-dow-opens-higher-wsj/",
+      "published": "2026-12-18T09:49:00-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "WMT",
+    "name": "Walmart",
+    "headlines": [
+     {
+      "title": "Americans have moved on from hating Walmart. Here\u2019s why",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
+      "published": "2026-12-19T05:00:23-05:00",
+      "also": []
+     },
+     {
+      "title": "Walmart executive sells $343,853 in company stock",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHF2X0x2a0NIUUtlWDR0emJ3dmE0bHZMTkVaUVlNQ25IMXhuUVVILVVEOUFvZjB4VzB4TkZlSjZkNnFRcDRRc3FQRy1TRDd3Z1RoNklJZmRjVGFLcEozQlNUOHFlNzRDUTJZVjJnZ2tvX21PN0NlQS13Zy04QmRUQ1o1T0JaVHZReExqNVA5Rk9XaFJBcGtIeFRmaTR1MTZnMHlsNzE3a3JkYUtFYTdJYkl3?oc=5",
+      "published": "2026-12-18T23:33:42-05:00",
+      "also": []
+     },
+     {
+      "title": "Walmart CEO John Furner sells $1.56 million in company stock",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWE1HZlBMNWVsZzZLcTZBeWNyWGlWdjBUVGxkUlJSX3dzTDVjS0JnVm1VaHRZN2pyUkdHTi11Zl84dU5BeGJOUUJBbXFiWHZHTFhZaC1TazI4M25QcW9ldzl3ZWgxTEhPdEtENm9odUdIeHBfcEhmb2tGN1BxOVQ2Z0tNMWM2TjlqcGFmcXZJQlFWQ2FHYVdYZHNXLUJCZHIzUUpNeDJKb2JKVnZ3a1FDaEpXLXl0T19xYWtQc3lRZFc?oc=5",
+      "published": "2026-12-18T23:19:36-05:00",
+      "also": []
+     },
+     {
+      "title": "Is Symbotic's Walmart Exposure a Concern for Investors?",
+      "source": "Zacks",
+      "url": "https://www.zacks.com/stock/news/3047838/is-symbotic-s-walmart-exposure-a-concern-for-investors?cid=CS-TRADINGVIEW-FT-analyst_blog%7Cquick_take-3047838",
+      "published": "2026-12-18T09:36:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Walmart Stock Is Down Over the Last Month, But Shorting WMT Puts Is Working",
+      "source": "Barchart",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbGE0UWYwM3dHdmprR1p2dWhkbnZjRTUyVUNmLVozS3QyRHRiNTdFT3kxN0hReHp4ZDA3eFdPczlhUkpZemJCY0ROWVRyaEp1ZGNfU3ZOd3VzOXhPOUxmYVF5NjM4WTl6ZzBCcXhtTUtrNjk2bll2M3RaQl9FcHRmYmdZTFdxWXFDOUhEajF3dUJ2N2RfWktQS1pneWNhQWF4Z3ZnMjRBeE1TQ1EwTGdPc3dYc01tTTlQOVE?oc=5",
+      "published": "2026-12-18T08:30:04-05:00",
+      "also": []
+     },
+     {
+      "title": "Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027",
+      "source": "Zacks",
+      "url": "https://www.zacks.com/stock/news/3047623/walmart-target-and-costco-bet-on-ai-to-drive-retail-growth-in-2027?cid=CS-TRADINGVIEW-FT-analyst_blog%7Cindustry_focus-3047623",
+      "published": "2026-12-18T08:04:00-05:00",
+      "also": []
+     },
+     {
+      "title": "Symbotic: Walmart's $6 Billion Expansion Is Impressive, But Upside Is Limited",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnVfTDN2NHJwdENxeFFETFVWN1M4UnVkaDhhM3dFWWZBNjgyTHM4cmNvVnBtempsMlR1NnZzcXZwQncwZ0d5cXdxRTZldXdoWEZYUGxjUG5yeDRySWpiRWlaVGg5cmh0T0VUcUdYYlNEejFPWC03VWQ1V3IweDFCVkRZY0dFZ2VHR2gxR0p4WkJaQkJWdkw0OWtZTTNhRGZxaWFtVGJCTnp3MXlHc3JYYUtsbFg?oc=5",
+      "published": "2026-12-18T05:21:54-05:00",
+      "also": []
+     },
+     {
+      "title": "Amazon versus Walmart \u2013 the race for faster delivery",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDVJMFhlT1hTZWhiR1ludHhOZVBUYy1WVVdYYklSZjNlWWpFb0hkcFVNQ29wbEdGOWl0MlowYVFiUjJfNkllTjFWQkdHdXVwa2JIa2tTVHRzcXFzUnNIOEFYUjZJaXV5VTQzSDZBcmU5WW1jNnNtSjBBdDV2WVczX2tFMkY3NVZKc3VkUnZVNmdsZ2xGd204ZEYtUHoxaHM?oc=5",
+      "published": "2026-12-17T19:02:00-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "headlines": [
+     {
+      "title": "OpenAI\u2019s IPO Plans Are Good News for AMD. Here\u2019s the Number That Matters",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVNkamJZZ1VpeVRXQVZLcTV6ejZGeVYwYkg0QXhZYkVzQ1gxWUxfSVFLSFFRMzFpcm8wWUMtRWhsWFR3RXhrR1BweHNKQlNlT0JZeS1JM1FMM0phbTFxSkxLOVh5OEcwbVI4eUk0T0V6aENqT1lrN0k5cDVNbEl5UWYxNEFBY3JkX0E4Tm82VjVUQUx3SEE?oc=5",
+      "published": "2026-12-19T04:59:35-05:00",
+      "also": []
+     },
+     {
+      "title": "Wells Fargo rethinks AMD, Micron stocks ahead of 2027",
+      "source": "TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSnFhM3g0WTlnYXVFY0RNcXFKeV9EaXZCRTd1amlPLW00X3gyQU9SaWJraHRva1BISlpET2ZrYnVHb2c4NHV1dFp4U3lUaTIyaERNOGtkRWt6WVNONEpiQ01icnlBREgxWmdWZllaajNfQ2RYczA5V3lOMjZyLU9yLVk3d0NPTy1DeWIzeHlaZw?oc=5",
+      "published": "2026-12-18T20:33:00-05:00",
+      "also": []
+     },
+     {
+      "title": "AMD Could Be Headed for a Different Kind of Rally. Here\u2019s What Investors Should Watch",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWXU1R2l2c2lLQXM0R2Jvc2NvVVN2YTA1dl9CRG5NX3BObDd3dmlYYkxDbXVpX2NNUGhudk9COTE4VzJ5TThJMjFlR05rYzRLdUFLZG5MOFBvR3hKY2JtMzNrNEtpWlRJNWNZcmRDUlF5QTlhdC1zY01rOU9aMzg2RjF2NUQzSWN3X2xtYjdjR1kta2RsLWRCd1RyTUg?oc=5",
+      "published": "2026-12-18T11:47:05-05:00",
+      "also": []
+     },
+     {
+      "title": "AMD: A $300 Billion AI Reckoning Is Coming",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGZ1WWs2SjFNUjAwUkY3OHkySWVFQTRsQUdja1F1RS1aZ3JIR0VtdnQtdFZ2MHczSllzbHgwSkJ5b05FMjhRNHZCajM3V2tmWGhSNWpwUnJxT0NUTWY0VnU2cTMyRVBXWnR2a1hzN3hWYTYwLTJoSlp1RW9Oclg5amFJNG5OUnhN?oc=5",
+      "published": "2026-12-18T11:12:43-05:00",
+      "also": []
+     },
+     {
+      "title": "AMD Stock Pulls Back After 22% Two-Day Surge: What's Going On?",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQnFkX2VkdEUtTkxKRXZ5c28wTTZtYnpMZ0dvNlJIdzJDWXk0ZWlqSHdGdE1uZHBVOEl6NWVmeHNFVmlFU2plSEo2Q3c5UloydlV6bmlWY0N3dTdaTHJfTkJiekxlWlJOQ1RZR3dNOGlwdHRUWm5nOU1QUTVhVHktaU9iRlhBQ2dxLUIwVHNsVkhSMFlCM3lPQV9OZi13bUNyUnhmN2hzcnNYcEZiajR6eUNGbnJlSk5xcERN?oc=5",
+      "published": "2026-12-18T10:53:22-05:00",
+      "also": []
+     },
+     {
+      "title": "What Moved AMD Stock?",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMU85SXJDWUJ6cUNablJBS2hBd0NhQVNuNlYxQlU1Y3d1b2ZsYkpRVDExdEZST3l1RWUxdjNLazFmMkVxQWU2dk96eVRuY3JpOWxrWkMzRFpKa2x0X191SXRjZTUzbUtkaUVuNnNNaFJiVlFDXzI4Y3dYNDlKSHVwaFREdEZCTlE?oc=5",
+      "published": "2026-12-18T10:30:48-05:00",
+      "also": []
+     },
+     {
+      "title": "Wells Fargo Sees AMD Stock at $650, Names It a Top 2027 Pick",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUm1Da1JrTTgzbUJGZnhfc0pMd0VVWmt4MFA0MzgtSUVmSzhLd0pPQlN4dUF0VWNQSHltdGV5LWVXNGw3WEo1Mmk5aGxzUGV4am5zZDRTMkoyT3hxellqMkJ3SWZmQ2h0T2xjVkZGRXdBWUNHeXl2cG53M2QwYWlGR3E0YmNpWjMtNy1YSzR4a195MlYxQ2c?oc=5",
+      "published": "2026-12-18T08:03:12-05:00",
+      "also": []
+     },
+     {
+      "title": "What Lutnick\u2019s Chip Location Rule Could Mean for Nvidia and AMD Stock",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVQ3YldmU1pkbnp0T2ozbjZjYzExaEVLem96SGx5UjlVZDJFVWdFNW1pLVdwWDk4VDNYcHYxWUtVVXhLV1RXTmFpa19zRXNMZ0x0TzFOZEJfN0tMaUQwblV3bm9KRzRIOHVCWHFsNzRnRUZyQkY4OGJPeWhIY0tGMERWQnFKRkdHT0NvM19mUWFMeWtUR3EtcHVTbHNsQQ?oc=5",
+      "published": "2026-12-18T07:32:00-05:00",
+      "also": []
+     }
+    ],
+    "n": 8
+   }
+  ],
+  "moves": [
+   {
+    "ticker": "CMCSA",
+    "name": "Comcast",
+    "close": 26.62,
+    "change_pct": 4.03,
+    "our_stories": []
+   },
+   {
+    "ticker": "BBY",
+    "name": "Best Buy",
+    "close": 95.92,
+    "change_pct": 2.73,
+    "our_stories": []
+   },
+   {
+    "ticker": "RTX",
+    "name": "RTX",
+    "close": 201.7,
+    "change_pct": 2.59,
+    "our_stories": []
+   },
+   {
+    "ticker": "UHS",
+    "name": "Universal Health Services",
+    "close": 187.34,
+    "change_pct": 2.51,
+    "our_stories": []
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "close": 367.42,
+    "change_pct": 2.35,
+    "our_stories": []
+   },
+   {
+    "ticker": "DIS",
+    "name": "Walt Disney",
+    "close": 129.12,
+    "change_pct": 2.28,
+    "our_stories": []
+   },
+   {
+    "ticker": "SBAC",
+    "name": "SBA Communications",
+    "close": 188.2,
+    "change_pct": 2.27,
+    "our_stories": []
+   },
+   {
+    "ticker": "ROP",
+    "name": "Roper Technologies",
+    "close": 455.39,
+    "change_pct": 2.25,
+    "our_stories": []
+   },
+   {
+    "ticker": "KR",
+    "name": "Kroger",
+    "close": 68.76,
+    "change_pct": 2.09,
+    "our_stories": []
+   },
+   {
+    "ticker": "CBOE",
+    "name": "Cboe Global Markets",
+    "close": 370.69,
+    "change_pct": 1.96,
+    "our_stories": [
+     "/news/2026-12-18/3-cash-machine-stocks-we-like-and-1-wed-skip-intercontinental-exchange-cboe-booking-and-duolingo/"
+    ]
+   },
+   {
+    "ticker": "AJG",
+    "name": "Arthur J. Gallagher",
+    "close": 280.49,
+    "change_pct": 1.94,
+    "our_stories": []
+   },
+   {
+    "ticker": "TM",
+    "name": "Toyota",
+    "close": 206.25,
+    "change_pct": 1.81,
+    "our_stories": []
+   }
+  ],
+  "week_moves": [
+   {
+    "ticker": "JBL",
+    "name": "Jabil",
+    "close": 287.42,
+    "change_pct": 23.35
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 47.16,
+    "change_pct": 15.73
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 112.42,
+    "change_pct": 15.68
+   },
+   {
+    "ticker": "P",
+    "name": "Everpure",
+    "close": 121.16,
+    "change_pct": 15.14
+   },
+   {
+    "ticker": "CIEN",
+    "name": "Ciena",
+    "close": 279.42,
+    "change_pct": 14.98
+   },
+   {
+    "ticker": "FLEX",
+    "name": "Flex",
+    "close": 81.51,
+    "change_pct": 14.95
+   },
+   {
+    "ticker": "WDC",
+    "name": "Western Digital",
+    "close": 347.8,
+    "change_pct": 14.45
+   },
+   {
+    "ticker": "CLS",
+    "name": "Celestica",
+    "close": 230.11,
+    "change_pct": 13.73
+   },
+   {
+    "ticker": "ILMN",
+    "name": "Illumina",
+    "close": 224.83,
+    "change_pct": 13.18
+   },
+   {
+    "ticker": "TTWO",
+    "name": "Take-Two Interactive",
+    "close": 201.58,
+    "change_pct": -13.1
+   },
+   {
+    "ticker": "DDOG",
+    "name": "Datadog",
+    "close": 186.3,
+    "change_pct": 12.67
+   },
+   {
+    "ticker": "NET",
+    "name": "Cloudflare",
+    "close": 348.51,
+    "change_pct": 12.63
+   }
+  ],
+  "our_recent": [
+   {
+    "title": "FDA Approves Novo Nordisk's (NVO) Glemway, Its Next Obesity Drug, After the Close",
+    "path": "/news/2026-12-17/fda-approves-novo-nordisks-nvo-glemway-its-next-obesity-drug-after-the-close/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Imperial Brands Rejects Altria's (MO) Third Offer, at \u00a338 a Share",
+    "path": "/news/2026-12-17/imperial-brands-rejects-altrias-mo-third-offer-at-38-a-share/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Micron (MU) Beats Q1 Estimates, but Its Guide Shows Growth Slowing",
+    "path": "/news/2026-12-17/micron-mu-beats-q1-estimates-but-its-guide-shows-growth-slowing/",
+    "type": "earnings-recap",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Micron (MU) Will Spend $25 Billion on a New York Plant to Package AI Memory",
+    "path": "/news/2026-12-17/micron-mu-will-spend-25-billion-on-a-new-york-plant-to-package-ai-memory/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Microsoft (MSFT) Held Back a Copilot Seat Count After Growth Slowed to 15%, Report Says",
+    "path": "/news/2026-12-17/microsoft-msft-held-back-a-copilot-seat-count-after-growth-slowed-to-15-report-says/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Nike (NKE) Q2: Sales Fall 11% as China Drops 29%, and It Holds Its Outlook",
+    "path": "/news/2026-12-17/nike-nke-q2-sales-fall-11-as-china-drops-29-and-it-holds-its-outlook/",
+    "type": "earnings-recap",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Nucor (NUE) Guides Q4 Profit to $6.70 to $6.80 a Share, Above Estimates",
+    "path": "/news/2026-12-17/nucor-nue-guides-q4-profit-to-6-70-to-6-80-a-share-above-estimates/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Nvidia (NVDA) Pitches Cloud Providers a Rental Revenue Share That Pays It First, Bloomberg Says",
+    "path": "/news/2026-12-17/nvidia-nvda-pitches-cloud-providers-a-rental-revenue-share-that-pays-it-first-bloomberg-says/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Schwab (SCHW) Keeps Thinkorswim Desktop Offline for a Second Day After a Security Review",
+    "path": "/news/2026-12-17/schwab-schw-keeps-thinkorswim-desktop-offline-for-a-second-day-after-a-security-review/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Senate Banking Leaders Will Seek Testimony From Nvidia's (NVDA) Board Chair",
+    "path": "/news/2026-12-17/senate-banking-leaders-will-seek-testimony-from-nvidias-nvda-board-chair/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Stock Market Today: Nasdaq Jumps 4% as Chipmakers Rally for a Second Day",
+    "path": "/news/2026-12-17/stock-market-today-nasdaq-jumps-4-as-chipmakers-rally-for-a-second-day/",
+    "type": "market-wrap",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Stocks Making the Biggest Moves Yesterday: Jabil, CoreWeave, Ciena, Celestica and Sandisk",
+    "path": "/news/2026-12-17/stocks-making-the-biggest-moves-yesterday-jabil-coreweave-ciena-celestica-and-sandisk/",
+    "type": "movers",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "TSMC (TSM) Lays Out a $22.6 Billion Plan for a 2-Nanometer Plant in Texas",
+    "path": "/news/2026-12-17/tsmc-tsm-lays-out-a-22-6-billion-plan-for-a-2-nanometer-plant-in-texas/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "UBS (UBS) Wins a \u00a370 Billion Scottish Widows Pension Mandate",
+    "path": "/news/2026-12-17/ubs-ubs-wins-a-70-billion-pound-scottish-widows-pension-mandate/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "UPS (UPS) Orders 20 Boeing 777 Freighters, Two Weeks After FedEx",
+    "path": "/news/2026-12-17/ups-ups-orders-20-boeing-777-freighters-two-weeks-after-fedex/",
+    "type": "brief",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Wall Street Is Betting Moderna's (MRNA) Cancer Vaccine Works Beyond Melanoma",
+    "path": "/news/2026-12-17/wall-street-is-betting-modernas-mrna-cancer-vaccine-works-beyond-melanoma/",
+    "type": "narrative",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Walmart (WMT) Is Down 10% in Three Weeks After Raising Its Outlook. Is the Business Broken?",
+    "path": "/news/2026-12-17/walmart-wmt-is-down-10-in-three-weeks-after-raising-its-outlook-is-the-business-broken/",
+    "type": "breakdown",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Why Arm Holdings (ARM) Stock Is Soaring Today",
+    "path": "/news/2026-12-17/why-arm-holdings-arm-stock-is-soaring-today/",
+    "type": "why-it-moved",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Why Moderna (MRNA) Stock Is Soaring Today",
+    "path": "/news/2026-12-17/why-moderna-mrna-stock-is-soaring-today/",
+    "type": "why-it-moved",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Why Nvidia (NVDA) Stock Is Soaring Today",
+    "path": "/news/2026-12-17/why-nvidia-nvda-stock-is-soaring-today/",
+    "type": "why-it-moved",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Why Tesla (TSLA) Stock Is Up Today as the Tech Rally Rolls On",
+    "path": "/news/2026-12-17/why-tesla-tsla-stock-is-up-today-as-the-tech-rally-rolls-on/",
+    "type": "why-it-moved",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "2 Fast-Grower Stocks We Like and 1 We'd Skip: Ciena, Celestica and Keurig Dr Pepper",
+    "path": "/news/2026-12-18/2-fast-grower-stocks-we-like-and-1-wed-skip-ciena-celestica-and-keurig-dr-pepper/",
+    "type": "list",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "3 Cash Machine Stocks We Like and 1 We'd Skip: ICE, Cboe, Booking and Duolingo",
+    "path": "/news/2026-12-18/3-cash-machine-stocks-we-like-and-1-wed-skip-intercontinental-exchange-cboe-booking-and-duolingo/",
+    "type": "list",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "3 Under $50 Stocks We Like and 1 We'd Skip: Celsius, Chipotle, Las Vegas Sands and News Corp",
+    "path": "/news/2026-12-18/3-under-50-stocks-we-like-and-1-wed-skip-celsius-chipotle-las-vegas-sands-and-news-corp/",
+    "type": "list",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "3 Under-the-Radar Stocks We'd Skip and 1 We Like: Rivian, Tempus AI, IFF and Deckers",
+    "path": "/news/2026-12-18/3-under-the-radar-stocks-wed-skip-and-1-we-like-rivian-tempus-ai-iff-and-deckers/",
+    "type": "list",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Amazon (AMZN) Hires Rival Zipline to Fly 30-Minute Drone Deliveries From 2027",
+    "path": "/news/2026-12-18/amazon-amzn-hires-rival-zipline-to-fly-30-minute-drone-deliveries-from-2027/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Amazon (AMZN) Plans to Back 12 Small Reactors at Vistra's (VST) Beaver Valley Plant, Bloomberg Says",
+    "path": "/news/2026-12-18/amazon-amzn-plans-to-back-12-small-reactors-at-vistras-vst-beaver-valley-plant-bloomberg-says/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "AppLovin (APP) Shares Jump After Evercore Lifts Its Target to $600",
+    "path": "/news/2026-12-18/applovin-app-shares-jump-after-evercore-lifts-its-target-to-600/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Bulls vs Bears on Palo Alto Networks (PANW) at a Record: Is the Security Rally Priced for Too Much?",
+    "path": "/news/2026-12-18/bulls-vs-bears-on-palo-alto-networks-panw-at-a-record-is-the-security-rally-priced-for-too-much/",
+    "type": "viewpoints",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Carnival (CCL) Q4: Profit Tops Forecasts, 2027 Yield Guide Lifts the Stock",
+    "path": "/news/2026-12-18/carnival-ccl-q4-tops-forecasts-and-guides-yields-up-2-8-for-2027/",
+    "type": "earnings-recap",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Darden (DRI) Q2: Olive Garden Beats, and the Stock Jumps Despite an EPS Miss",
+    "path": "/news/2026-12-18/darden-dri-q2-olive-garden-beats-and-the-stock-jumps-despite-an-eps-miss/",
+    "type": "earnings-recap",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Darden Restaurants (DRI) Earns $2.21 a Share, Short of Estimates, as Olive Garden Sales Rise",
+    "path": "/news/2026-12-18/darden-restaurants-dri-earns-2-21-a-share-short-of-estimates-as-olive-garden-sales-rise/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "DOJ Sought to Question a Commerce Official in the Nvidia (NVDA) Smuggling Probe",
+    "path": "/news/2026-12-18/doj-sought-to-question-a-commerce-official-in-the-nvidia-nvda-smuggling-probe/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Micron, Sandisk, Western Digital and Lam Research Shares Slide: What Happened",
+    "path": "/news/2026-12-18/micron-sandisk-western-digital-and-lam-research-shares-slide-what-happened/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "New York Fed's Williams Says AI-Driven Demand Means Somewhat Higher Rates",
+    "path": "/news/2026-12-18/new-york-feds-williams-says-ai-driven-demand-means-somewhat-higher-rates/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Nike (NKE) Plans a Hiring Freeze and Travel Cuts, Bloomberg Says",
+    "path": "/news/2026-12-18/nike-nke-plans-a-hiring-freeze-and-travel-cuts-bloomberg-says/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Nvidia Carried Thursday's 3.2% Rally, and Micron's Forecast Is Already Taking Some of It Back",
+    "path": "/daily/2026-12-18/",
+    "type": "daily",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Palo Alto, CrowdStrike, Fortinet and Rubrik Shares Jump: What Happened",
+    "path": "/news/2026-12-18/palo-alto-crowdstrike-fortinet-and-rubrik-shares-jump-what-happened/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Quest Diagnostics (DGX) Says Its October Breach Exposed Data on 2.45 Million People",
+    "path": "/news/2026-12-18/quest-diagnostics-dgx-says-its-october-breach-exposed-data-on-2-45-million-people/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Reddit (RDDT) Shares Jump After Citi Backs Its Google Data Deal Extension",
+    "path": "/news/2026-12-18/reddit-rddt-shares-jump-after-citi-backs-its-google-data-deal-extension/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Rigetti, D-Wave and IonQ Shares Jump: What Happened",
+    "path": "/news/2026-12-18/rigetti-d-wave-and-ionq-shares-jump-what-happened/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Stock Market Today: S&P 500 Caps Its Best Three Days Since April 2025 as Micron Lags",
+    "path": "/news/2026-12-18/stock-market-today-sp-500-caps-its-best-three-days-since-april-2025-as-micron-lags/",
+    "type": "market-wrap",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Stocks Making the Biggest Moves This Week: CoreWeave, Jabil, Astera Labs, Everpure and IonQ",
+    "path": "/news/2026-12-18/stocks-making-the-biggest-moves-this-week-coreweave-jabil-astera-labs-everpure-and-ionq/",
+    "type": "movers",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "The Memory Boom After Micron's Guide: Is the Peak Story Now True?",
+    "path": "/news/2026-12-18/the-memory-boom-after-microns-guide-is-the-peak-story-now-true/",
+    "type": "narrative",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Uber (UBER) Becomes Olive Garden's Only Delivery App From Early 2027",
+    "path": "/news/2026-12-18/uber-uber-becomes-olive-gardens-only-delivery-app-from-early-2027/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "US Prosecutors Say Citigroup (C) Staff Hid a Sanctioned Russian Bank Behind a $1 Billion Client",
+    "path": "/news/2026-12-18/us-prosecutors-say-citigroup-c-staff-hid-a-sanctioned-russian-bank-behind-a-1-billion-client/",
+    "type": "brief",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Why Palantir Technologies (PLTR) Stock Is Up Today",
+    "path": "/news/2026-12-18/why-palantir-technologies-pltr-stock-is-up-today/",
+    "type": "why-it-moved",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "2 Momentum Stocks We Like and 1 We'd Skip: Hasbro, Agilent and Charles River",
+    "path": "/news/2026-12-19/2-momentum-stocks-we-like-and-1-wed-skip-hasbro-agilent-and-charles-river/",
+    "type": "list",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "3 Compounder Stocks We Like and 1 We'd Skip: Alphabet, Cadence, Hubbell and Lumentum",
+    "path": "/news/2026-12-19/3-compounder-stocks-we-like-and-1-wed-skip-alphabet-cadence-hubbell-and-lumentum/",
+    "type": "list",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "3 High-Margin Stocks We'd Skip and 1 We Like: Arm, Figma, Edwards and Tapestry",
+    "path": "/news/2026-12-19/3-high-margin-stocks-wed-skip-and-1-we-like-arm-figma-edwards-and-tapestry/",
+    "type": "list",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "AI's Losers Became Its Winners as the S&P 500 Rose 3.3% in a Week That Turned on Tuesday",
+    "path": "/daily/2026-12-19/",
+    "type": "daily",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Berkshire (BRK.B) Lifts Its Delta (DAL) Stake Past 10% With a $308 Million Purchase",
+    "path": "/news/2026-12-19/berkshire-brk-b-lifts-its-delta-dal-stake-past-10-with-a-308-million-purchase/",
+    "type": "brief",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Bulls vs Bears on Nvidia (NVDA) After Its Rebound: Cheap Stock or Shrinking Earnings?",
+    "path": "/news/2026-12-19/bulls-vs-bears-on-nvidia-nvda-after-its-rebound-cheap-stock-or-shrinking-earnings/",
+    "type": "viewpoints",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Emirates Drops Boeing's (BA) 777-9 From Its 2027 Plans After the Engine-Seal Setback",
+    "path": "/news/2026-12-19/emirates-drops-boeings-ba-777-9-from-its-2027-plans-after-the-engine-seal-setback/",
+    "type": "brief",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "JPMorgan (JPM) Guided Costs to $117 Billion and Fell 12%. Is the Business Broken?",
+    "path": "/news/2026-12-19/jpmorgan-jpm-guided-costs-to-117-billion-and-fell-12-is-the-business-broken/",
+    "type": "breakdown",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Progressive (PGR) Agrees to Buy Fetch Pet Insurance for $1.2 Billion",
+    "path": "/news/2026-12-19/progressive-pgr-agrees-to-buy-fetch-pet-insurance-for-1-2-billion/",
+    "type": "brief",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "The Gas Pipeline for Oracle's (ORCL) OpenAI Data Center Slips Three Months to May 2027",
+    "path": "/news/2026-12-19/the-gas-pipeline-for-oracles-orcl-openai-data-center-slips-three-months-to-may-2027/",
+    "type": "brief",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Trump Says He Wants Fed Governor Lisa Cook Out as a White House Report Nears",
+    "path": "/news/2026-12-19/trump-says-he-wants-fed-governor-lisa-cook-out-as-a-white-house-report-nears/",
+    "type": "brief",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "US Blacklists 47 More Firms Over AI Chip Diversion, and Taiwan Opens a Probe",
+    "path": "/news/2026-12-19/us-blacklists-47-more-firms-over-ai-chip-diversion-and-taiwan-opens-a-probe/",
+    "type": "brief",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Wall Street Is Betting Anthropic, Not Nvidia, Leads AI Now. 3 Numbers Will Decide It",
+    "path": "/news/2026-12-19/wall-street-is-betting-anthropic-not-nvidia-leads-ai-now-3-numbers-will-decide-it/",
+    "type": "narrative",
+    "date": "2026-12-19"
+   }
+  ]
+ }
+}
