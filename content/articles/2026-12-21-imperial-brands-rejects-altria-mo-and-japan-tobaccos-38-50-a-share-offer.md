@@ -23,6 +23,6 @@ cover_text = ["ALTRIA", "NO THANKS"]
 
 Imperial Brands' board on Monday unanimously rejected a **£38.50-a-share** cash proposal from Altria ($MO) and Japan Tobacco, Reuters and Democrata reported, hours after the pair raised it from £38 ([our story](/news/2026-12-21/altria-mo-and-japan-tobacco-raise-their-imperial-brands-offer-to-38-50-a-share/)). Chairman John Rishton said the proposal "does not reflect the value of Imperial Brands," Democrata and Aktiencheck reported, though the board signaled it would keep talking.
 
-It was the fourth approach in nine days to be turned down. The bidders have offered about £29 billion, roughly $38 billion, and each rise has been small, so the gap is now about how much more they will pay, not whether Imperial will engage. Imperial's shares fell about 6% in London on Monday afternoon, Aktiencheck reported, a sign some investors doubt a higher bid is coming. Altria was down 0.9% at $75.67 by noon ET.
+It was the fourth approach in nine days to be turned down. The bidders have offered about £29 billion, roughly $38 billion, and each rise has been small, so the gap is now about how much more they will pay, not whether Imperial will engage. Altria was down 0.9% at $75.67 by noon ET.
 
 Under UK takeover rules, Altria and Japan Tobacco must make a firm offer or walk away by 5 p.m. London time, noon ET, on Thursday 24 December.
