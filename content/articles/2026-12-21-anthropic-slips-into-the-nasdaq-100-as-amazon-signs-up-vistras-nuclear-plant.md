@@ -51,6 +51,8 @@ sources = [
   "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
   "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc",
   "https://finance.yahoo.com/energy/articles/vistra-vst-tied-plan-12-051437498.html",
+  "https://www.stocktitan.net/news/VST/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-19y5zn0xocyc.html",
+  "https://www.securities.io/amazon-backs-vistras-proposed-960-mw-nuclear-project-at-beaver-valley/",
   "https://www.nyse.com/trade/hours-calendars",
 ]
 +++
@@ -87,11 +89,11 @@ J.P. Morgan expects index funds to need about **$12.8 billion** of Anthropic sto
 
 ```stat
 [{"value": "+5.2%", "label": "Vistra before the bell", "note": "$147.10 at 6 a.m. ET, after Monday's announcement", "tone": "up"},
- {"value": "1,872 MW", "label": "Beaver Valley power sold to Amazon", "note": "20 years, from 1 January 2027, fully from 2029"},
+ {"value": "~1,900 MW", "label": "Beaver Valley power sold to Amazon", "note": "20 years, from the plant's two existing reactors"},
  {"value": "960 MW", "label": "New small reactors planned", "note": "12 X-energy Xe-100 units, development funded by Amazon"}]
 ```
 
-Amazon will buy about **1,872 megawatts** from Beaver Valley's two existing reactors for 20 years and fund development of 12 X-energy reactors at the site, Vistra said in an 8-K filing on Monday, as CTV and Investing.com reported. If the new plant proves feasible, Amazon would sign a long-term contract for its output too. It confirms what [Bloomberg reported on Friday](/news/2026-12-18/amazon-amzn-plans-to-back-12-small-reactors-at-vistras-vst-beaver-valley-plant-bloomberg-says/), and makes Amazon the second big tech buyer at Beaver Valley after Meta.
+Amazon will buy nearly **1,900 megawatts** from Beaver Valley's existing reactors for 20 years and fund development of 12 X-energy reactors at the site, Vistra said in a release filed with the SEC on Monday, as CTV and Investing.com reported. If the new plant proves feasible, Amazon would sign a long-term contract for its output too. It confirms what [Bloomberg reported on Friday](/news/2026-12-18/amazon-amzn-plans-to-back-12-small-reactors-at-vistras-vst-beaver-valley-plant-bloomberg-says/), and makes Amazon the second big tech buyer at Beaver Valley after Meta.
 
 ### The House votes today on three chip-export bills
 

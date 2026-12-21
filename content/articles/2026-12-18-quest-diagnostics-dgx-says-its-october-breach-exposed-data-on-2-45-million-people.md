@@ -24,7 +24,7 @@ cover_alt = "A cartoon of technicians holding a QUEST board before a burst filin
 cover_text = ["QUEST", "2 MILLION"]
 +++
 
-Quest Diagnostics () is mailing notices to about 2.45 million people whose data may have been exposed when an intruder got into its Quanum Lab Services Manager, a system some clients use to order tests and see results, the company said in a filing on Friday after the close, Reuters reported. The exposed data may include names, Social Security numbers, test results and health-insurance details; card and bank account numbers were not involved, Quest said. It found the intrusion on October 21.
+Quest Diagnostics ($DGX) is mailing notices to about 2.45 million people whose data may have been exposed when an intruder got into its Quanum Lab Services Manager, a system some clients use to order tests and see results, the company said in a filing on Friday after the close, Reuters reported. The exposed data may include names, Social Security numbers, test results and health-insurance details; card and bank account numbers were not involved, Quest said. It found the intrusion on October 21.
 
 The size is the news: in October Quest confirmed the hack but not how many patients it touched, TechCrunch and BleepingComputer reported. Quest said the incident has not materially disrupted its operations and is offering free identity monitoring. Its last big exposure, the 2019 breach at its billing vendor AMCA, involved about 11.9 million Quest patients. Quest's shares are up 55% this year to Wednesday's close.
 

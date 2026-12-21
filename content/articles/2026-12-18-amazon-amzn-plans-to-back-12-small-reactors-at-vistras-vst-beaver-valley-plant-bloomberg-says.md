@@ -24,7 +24,7 @@ cover_alt = "A cartoon of engineers holding a VISTRA board as a crane lowers rea
 cover_text = ["VISTRA", "12 REACTORS"]
 +++
 
-Amazon () plans to back 12 X-energy Xe-100 small modular reactors, with up to 960 megawatts of combined capacity, at Vistra's () Beaver Valley nuclear plant near Pittsburgh, Bloomberg reported on Friday evening, citing a document; Reuters carried the report. Amazon also wants a 20-year agreement to buy power from the plant's two existing reactors, the report said. No signed agreement has been made public.
+Amazon ($AMZN) plans to back 12 X-energy Xe-100 small modular reactors, with up to 960 megawatts of combined capacity, at Vistra's ($VST) Beaver Valley nuclear plant near Pittsburgh, Bloomberg reported on Friday evening, citing a document; Reuters carried the report. Amazon also wants a 20-year agreement to buy power from the plant's two existing reactors, the report said. No signed agreement has been made public.
 
 It would be Vistra's second nuclear deal with Amazon: a 20-year contract for 1,200 megawatts from Vistra's Comanche Peak plant in Texas went to Amazon Web Services, World Nuclear News reported. In January, Meta signed 20-year contracts for power from Vistra's two Ohio plants and for added output at Beaver Valley, Vistra said. Amazon has backed X-energy since 2024 and already plans four of its reactors, about 320 megawatts, with Energy Northwest in Washington state, according to Utility Dive and TechCrunch. For Vistra, which is down 19% this year to Wednesday's close, a second hyperscaler at Beaver Valley would put more of its nuclear fleet under long contracts.
 

@@ -20,7 +20,7 @@ cover_alt = "A cartoon of a big drone lowering a parcel with an AMAZON board han
 cover_text = ["AMAZON", "30 MINUTES"]
 +++
 
-Amazon () agreed on Friday to use Zipline's drones to deliver orders for Amazon Now, its 30-minute delivery service, from small Amazon Now sites and some same-day sites starting in 2027, the company said. Zipline runs its own drone delivery business, so Amazon is paying a competitor to fly for it; financial terms and launch cities were not disclosed, GeekWire and The Next Web reported.
+Amazon ($AMZN) agreed on Friday to use Zipline's drones to deliver orders for Amazon Now, its 30-minute delivery service, from small Amazon Now sites and some same-day sites starting in 2027, the company said. Zipline runs its own drone delivery business, so Amazon is paying a competitor to fly for it; financial terms and launch cities were not disclosed, GeekWire and The Next Web reported.
 
 The deal adds capacity to Amazon's own Prime Air drones, which fly from its larger warehouses, while Zipline keeps its own Federal Aviation Administration certification, Amazon said. Speed is the point: Amazon Now competes on orders that arrive within half an hour, where the cost of the last mile decides whether each delivery makes money.
 

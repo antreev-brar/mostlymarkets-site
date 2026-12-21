@@ -20,7 +20,7 @@ cover_alt = "A cartoon of lawyers questioning an official over an NVIDIA chip cr
 cover_text = ["NVIDIA", "PROBE"]
 +++
 
-Justice Department lawyers tried to question Jeffrey Kessler, the Commerce Department official who runs export controls, about his part in a Nvidia () chip-smuggling investigation, and he declined to answer, Reuters reported on Friday, citing people familiar with the matter. The case concerns Megaspeed, a Singapore cloud company; Nvidia's general counsel, Tim Teter, emailed Commerce investigators about it, citing Kessler's permission, Reuters and HuffPost reported.
+Justice Department lawyers tried to question Jeffrey Kessler, the Commerce Department official who runs export controls, about his part in a Nvidia ($NVDA) chip-smuggling investigation, and he declined to answer, Reuters reported on Friday, citing people familiar with the matter. The case concerns Megaspeed, a Singapore cloud company; Nvidia's general counsel, Tim Teter, emailed Commerce investigators about it, citing Kessler's permission, Reuters and HuffPost reported.
 
 The story adds a government-conduct question to a probe that already made Nvidia a witness ([our story](/news/2026-12-01/justice-department-subpoenas-nvidia-nvda-as-a-witness-in-chip-smuggling-probes/)) and came a day after Commerce Secretary Howard Lutnick's Senate testimony lifted the stock **11.8%** ([our story](/news/2026-12-17/why-nvidia-nvda-stock-is-soaring-today/)). Commerce said leadership "routinely engages with a wide range of businesses", and that Kessler told staff to proceed by the book; the Justice Department did not comment on the interview attempt.
 
