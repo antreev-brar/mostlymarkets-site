@@ -111,7 +111,7 @@ The House is expected to vote today on the AI OVERWATCH Act, the Chip Security A
  {"value": "24 Dec", "label": "Deadline to bid or walk away", "note": "5 p.m. London time, noon ET"}]
 ```
 
-Altria and Japan Tobacco raised their proposal to **£38.50 a share** in cash, about $37 billion, Euronews and StockAnalysis reported, and Imperial said it is considering it. The pair warned their alliance "is unlikely to endure" without agreement soon, so Thursday's deadline is a real one ([the third offer](/news/2026-12-17/imperial-brands-rejects-altrias-mo-third-offer-at-38-a-share/)). Altria was little changed before the bell at $76.30, by our quotes.
+Altria and Japan Tobacco raised their proposal to **£38.50 a share** in cash, about $37 billion, Euronews and StockAnalysis reported, after Imperial rejected £38 on Thursday. The pair warned their alliance "is unlikely to endure" without agreement soon, so Thursday's deadline is a real one ([our brief](/news/2026-12-21/altria-mo-and-japan-tobacco-raise-their-imperial-brands-offer-to-38-50-a-share/)). Altria was little changed before the bell at $76.30, by our quotes.
 
 ### The S&P 500 is chasing its first four-month year-end slide since 1941
 
