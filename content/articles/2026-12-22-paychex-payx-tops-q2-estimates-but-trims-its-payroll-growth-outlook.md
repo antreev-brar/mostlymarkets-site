@@ -2,7 +2,7 @@
 title = "Paychex (PAYX) Tops Q2 Estimates but Trims Its Payroll Growth Outlook"
 dek = "Paychex earned $1.30 a share on an adjusted basis against the $1.28 expected, and raised its PEO outlook while cutting payroll growth to 4% to 4.5%. The stock was up 2.8% at noon."
 type = "earnings-recap"
-published = 2026-12-22T13:05:00-05:00
+published = 2026-12-22T12:29:00-05:00
 author = "theo-park"
 tickers = ["PAYX"]
 event = "recap-PAYX-2026-12-22"

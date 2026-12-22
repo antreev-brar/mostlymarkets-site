@@ -2,7 +2,7 @@
 title = "Cadence (CDNS) and Synopsys (SNPS) Shares Sink as the Chip Export Bill Hits Design Software"
 dek = "Cadence fell 12.4% and Synopsys 10.7% by noon on Tuesday, worse than most chipmakers, after Congress sent a 331-0 chip-export bill to President Trump. Neither company had news of its own."
 type = "why-it-moved"
-published = 2026-12-22T12:40:00-05:00
+published = 2026-12-22T12:27:00-05:00
 author = "dev-malhotra"
 tickers = ["CDNS", "SNPS", "NVDA", "AMD"]
 reason = "Legal or regulatory"

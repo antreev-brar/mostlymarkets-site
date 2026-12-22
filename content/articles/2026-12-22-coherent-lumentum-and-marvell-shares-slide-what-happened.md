@@ -2,7 +2,7 @@
 title = "Coherent (COHR), Lumentum (LITE) and Marvell (MRVL) Shares Slide: What Happened"
 dek = "Coherent fell 14.1%, Lumentum 10.1% and Marvell 9.3% by noon on Tuesday, as the 331-0 chip-export bill hit the AI hardware makers harder than Nvidia, which was down 4.4%."
 type = "why-it-moved"
-published = 2026-12-22T12:52:00-05:00
+published = 2026-12-22T12:28:00-05:00
 author = "dev-malhotra"
 tickers = ["COHR", "LITE", "MRVL", "CIEN", "VRT", "CRDO", "ALAB", "SNDK"]
 reason = "Sector move"
