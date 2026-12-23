@@ -12,3 +12,9 @@ Update (6:31 a.m. ET): `data/quotes/latest.json` is also stale. After a fresh pu
 2026-12-23T05:30:10-05:00" (data branch "data 2026-12-23 05:30 ET"), more than 45 minutes old after 6 a.m. on a trading
 day, so the 6:00 a.m. data run seems not to have landed. This run's Daily and briefs used only Tuesday's closes and
 pre-market quotes stamped 5:30 a.m. ET or earlier, with the time stated.
+
+Update (7:30 a.m. ET, next writer run): still stale. `data/quotes/latest.json` is "asof 2026-12-23T05:30:10-05:00" after a
+fresh pull at 7:25 a.m. ET, about two hours old. The data workflow (`data.yml`) run started on schedule at 10:46 UTC (5:46 a.m.
+ET) is still "in_progress" after more than 1.5 hours, and the manual run from 06:01 UTC and the scheduled run from 03:33 UTC
+both ended "cancelled". No `events:` commits have landed since 05:01 ET, so the queue is empty. The data job looks hung and
+needs a cancel and rerun.
