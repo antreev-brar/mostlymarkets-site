@@ -25,4 +25,4 @@ The US Food and Drug Administration on Tuesday approved Kladglo, a fast-acting f
 
 The approval rests on two late-stage trials, after bunion surgery (410 patients) and hernia repair (579 patients), in which Kladglo beat a placebo on pain relief. It gives Viatris, whose revenue fell 0.3% in its latest quarter from a year earlier by our data, a branded non-opioid pill in a market where Vertex's ($VRTX) Journavx has been the new entrant since 2025, Reuters noted. Like other drugs of its class, the label carries a boxed warning for heart and stomach risks.
 
-Viatris expects Kladglo to reach US pharmacies in early 2027, and its fourth-quarter results in February are the first chance to hear how it plans to sell it.
+Viatris expects Kladglo to reach US pharmacies in early 2027, the company said in its release.
