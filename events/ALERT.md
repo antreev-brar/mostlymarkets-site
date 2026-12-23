@@ -18,3 +18,8 @@ fresh pull at 7:25 a.m. ET, about two hours old. The data workflow (`data.yml`) 
 ET) is still "in_progress" after more than 1.5 hours, and the manual run from 06:01 UTC and the scheduled run from 03:33 UTC
 both ended "cancelled". No `events:` commits have landed since 05:01 ET, so the queue is empty. The data job looks hung and
 needs a cancel and rerun.
+
+Update (9:30 a.m. ET, next writer run): still stale. After a fresh pull at 9:25 a.m. ET, `data/quotes/latest.json` is still
+"asof 2026-12-23T05:30:10-05:00" (data branch "data 2026-12-23 05:30 ET"), four hours old with the open minutes away. The
+`data.yml` run 51312938924 (scheduled 10:46 UTC) still shows "in_progress", last updated 11:57 UTC, and no later data run
+has started, so nothing has queued events since 05:01 ET. It needs a cancel and a rerun.
