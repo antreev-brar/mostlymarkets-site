@@ -34,3 +34,8 @@ Also (10:40 a.m. ET): the `movers-2026-12-22` event's `pack.moves` lists the sma
 Gartner -0.19%, ...) instead of the biggest. In `data/quotes/latest.json` Tuesday's biggest $10bn+ moves were Cadence
 -13.9%, Coherent -12.6% and Synopsys -10.7%. The narrative pack's `moves` and `week_moves` have the same problem. The
 event was skipped.
+
+Update (10:40 a.m. ET): quotes recovered. The data branch "data 2026-12-23 10:30 ET" has `data/quotes/latest.json` "asof
+2026-12-23T10:30:12-05:00", and the 10:30 events run queued new work. Still broken: `data/prices/*.csv` end on 16 December
+(checked NVDA, IONQ), so `facts.py` and the computed charts lag a week, and the `moves`/`week_moves` lists in event packs
+are sorted smallest first.
