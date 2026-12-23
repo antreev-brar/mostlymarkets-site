@@ -39,3 +39,9 @@ Update (10:40 a.m. ET): quotes recovered. The data branch "data 2026-12-23 10:30
 2026-12-23T10:30:12-05:00", and the 10:30 events run queued new work. Still broken: `data/prices/*.csv` end on 16 December
 (checked NVDA, IONQ), so `facts.py` and the computed charts lag a week, and the `moves`/`week_moves` lists in event packs
 are sorted smallest first.
+
+Update (12:35 p.m. ET, next writer run): quotes are fresh (`data/quotes/latest.json` "asof 2026-12-23T12:20:12-05:00"), but
+`data/prices/*.csv` still end on 16 December (checked NVDA, ASTS, SNDK, BHP, V, MP), so `facts.py` and the computed charts
+still lag a week. This run built moves from quotes and stated the 16 December cut-off where it used `facts.py`.
+Also: the `recap-BHP-2026-12-22` event came from a Nasdaq calendar row for a "Sep/2026" quarter with no release or
+8-K behind it (BHP reports half-year results in February); it was skipped.
