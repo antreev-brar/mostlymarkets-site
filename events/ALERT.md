@@ -45,3 +45,8 @@ Update (12:35 p.m. ET, next writer run): quotes are fresh (`data/quotes/latest.j
 still lag a week. This run built moves from quotes and stated the 16 December cut-off where it used `facts.py`.
 Also: the `recap-BHP-2026-12-22` event came from a Nasdaq calendar row for a "Sep/2026" quarter with no release or
 8-K behind it (BHP reports half-year results in February); it was skipped.
+
+Update (2:30 p.m. ET, next writer run): quotes are fresh (`data/quotes/latest.json` "asof 2026-12-23T14:15:12-05:00"),
+but `data/prices/*.csv` still end on 16 December (checked NVDA, CRWV, FICO, AMAT, TPL, MCHP, TSLA). This run took moves,
+year-to-date and distance-from-high figures from quotes against the 2025 closes in the price files, and dated the one
+`compare` chart to 16 December.
