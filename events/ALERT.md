@@ -29,3 +29,8 @@ data branch reads "data 2026-12-23 10:23 ET", but `data/quotes/latest.json` is "
 a half hours old an hour into the session, and `data/prices/*.csv` still end on 16 December. `data.yml` run 51312938924
 (scheduled 10:46 UTC) still shows "in_progress", last updated 11:57 UTC. This run writes only from Tuesday's closes and
 fundamentals, and leaves the `movers` event in the queue.
+
+Also (10:40 a.m. ET): the `movers-2026-12-22` event's `pack.moves` lists the smallest moves of the session (Labcorp -0.2%,
+Gartner -0.19%, ...) instead of the biggest. In `data/quotes/latest.json` Tuesday's biggest $10bn+ moves were Cadence
+-13.9%, Coherent -12.6% and Synopsys -10.7%. The narrative pack's `moves` and `week_moves` have the same problem. The
+event was skipped.
