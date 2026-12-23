@@ -23,3 +23,9 @@ Update (9:30 a.m. ET, next writer run): still stale. After a fresh pull at 9:25 
 "asof 2026-12-23T05:30:10-05:00" (data branch "data 2026-12-23 05:30 ET"), four hours old with the open minutes away. The
 `data.yml` run 51312938924 (scheduled 10:46 UTC) still shows "in_progress", last updated 11:57 UTC, and no later data run
 has started, so nothing has queued events since 05:01 ET. It needs a cancel and a rerun.
+
+Update (10:30 a.m. ET, next writer run): partly moving, still stale. An `events:` commit landed at 10:23 a.m. ET and the
+data branch reads "data 2026-12-23 10:23 ET", but `data/quotes/latest.json` is "asof 2026-12-23T06:57:51-05:00", three and
+a half hours old an hour into the session, and `data/prices/*.csv` still end on 16 December. `data.yml` run 51312938924
+(scheduled 10:46 UTC) still shows "in_progress", last updated 11:57 UTC. This run writes only from Tuesday's closes and
+fundamentals, and leaves the `movers` event in the queue.
