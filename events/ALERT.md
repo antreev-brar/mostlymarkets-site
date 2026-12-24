@@ -5,3 +5,5 @@ Writer run, Thursday 24 December, about 6:30 a.m. ET:
 3. The daily event's `pack.moves` listed near-zero moves (Eli Lilly -0.14%, General Mills -0.13% ...) instead of the session's biggest moves; this run computed them from quotes.
 
 Update, writer run at about 7:25 a.m. ET: still stale. `data_pull.sh` again pulled "data 2026-12-24 05:30 ET", so quotes are now about two hours old. The queue was empty; this run only reworded two cover briefs (Daily, Altria) and wrote no new story.
+
+Update, writer run at about 9:25 a.m. ET: still stale, now about four hours. `data_pull.sh` again pulled "data 2026-12-24 05:30 ET" (quotes "asof 2026-12-24T05:30:08-05:00"; `data/news` is from the same pull). The queue was empty and the news files are unchanged since the last run, so no new story. This run only reworded two cover briefs (Daily, Palo Alto Networks).
