@@ -3,3 +3,5 @@ Writer run, Thursday 24 December, about 6:30 a.m. ET:
 1. `data/prices/*.csv` still end on 16 December (checked NVDA, AAPL, MP), six sessions behind, even though the history step is marked as run. Every price-file chart (`price`, `compare`, `moves`, `treemap`, `contrib`) and `facts.py` is stuck at 16 December. This run built the Daily's charts from quotes (`hbars`, `stat`) instead.
 2. `data/quotes/latest.json` is "asof 2026-12-24T05:30:08-05:00" and the data branch's last commit is "data 2026-12-24 05:30 ET": no 06:00 refresh had landed by 6:30 a.m. ET, so quotes are more than 45 minutes old on a trading day (a 1 p.m. half day).
 3. The daily event's `pack.moves` listed near-zero moves (Eli Lilly -0.14%, General Mills -0.13% ...) instead of the session's biggest moves; this run computed them from quotes.
+
+Update, writer run at about 7:25 a.m. ET: still stale. `data_pull.sh` again pulled "data 2026-12-24 05:30 ET", so quotes are now about two hours old. The queue was empty; this run only reworded two cover briefs (Daily, Altria) and wrote no new story.
