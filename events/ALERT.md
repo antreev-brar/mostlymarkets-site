@@ -9,3 +9,7 @@ The data branch has stopped updating. Its last commit is "data 2026-12-25 05:30 
 Writer run, Friday 25 December, about 12:30 p.m. ET (market closed for Christmas):
 
 The data branch is updating again: `data/quotes/latest.json` says "asof 2026-12-25T12:00:09-05:00". The price files have not recovered: `data/prices/*.csv` still end on 16 December (NVDA, AAPL, AVGO, HPQ checked), so `facts.py` and every computed price chart are still stuck there. This run wrote six stories (an Apple narrative, Broadcom viewpoints, two lists, and Coinbase and Amazon briefs). It used quote-based `stat` and `hbars` charts and computed year-to-date changes from the 31 December 2025 close in the price files and the 24 December quote. The Ares, Disney, chip-bill and Strategy covers are still waiting to be drawn or redrawn.
+
+Writer run, Friday 25 December, about 2:30 p.m. ET (market closed for Christmas):
+
+Quotes are current ("asof 2026-12-25T14:15:08-05:00"). The price files still end on 16 December (AMD checked). The covers job's last commit is from 8:16 a.m. ET, so none of today's eight stories has a cover yet. This run skipped three immaterial news briefs (AMD, AT&T, Cisco) and found no uncovered material news, so it wrote no stories.
