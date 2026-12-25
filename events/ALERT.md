@@ -13,3 +13,7 @@ The data branch is updating again: `data/quotes/latest.json` says "asof 2026-12-
 Writer run, Friday 25 December, about 2:30 p.m. ET (market closed for Christmas):
 
 Quotes are current ("asof 2026-12-25T14:15:08-05:00"). The price files still end on 16 December (AMD checked). The covers job's last commit is from 8:16 a.m. ET, so none of today's eight stories has a cover yet. This run skipped three immaterial news briefs (AMD, AT&T, Cisco) and found no uncovered material news, so it wrote no stories.
+
+Writer run, Friday 25 December, about 4:30 p.m. ET (market closed for Christmas):
+
+Quotes are current ("asof 2026-12-25T16:15:09-05:00"). The price files still end on 16 December (NVDA, ALL, COF, USB, OMC checked), so this run's value list used a fundamentals `bars` chart and a year-to-date `hbars` chart from the 31 December 2025 close and the 24 December quote. Covers: five of today's covers failed the check and had their briefs reworded (Boston Scientific, XPLR, Broadcom, Disney, Apple). The Strategy (MSTR) cover still lacks its STRATEGY sign after three drawings and was left alone.
