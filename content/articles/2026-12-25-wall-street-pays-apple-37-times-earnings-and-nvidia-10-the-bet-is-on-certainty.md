@@ -2,7 +2,7 @@
 title = "Wall Street Pays Apple (AAPL) 37 Times Earnings and Nvidia 10. The Bet Is on Certainty"
 dek = "Apple closed Christmas Eve worth $5.02 trillion, more than Alphabet, Microsoft or Nvidia, at 37 times forward earnings to Nvidia's 9.8. Its 27 January report tests whether the gap holds."
 type = "narrative"
-published = 2026-12-25T12:45:00-05:00
+published = 2026-12-25T12:28:00-05:00
 author = "marcus-lindqvist"
 tickers = ["AAPL", "NVDA", "GOOGL", "MSFT", "AMZN"]
 event = "narrative-2026-12-25"
