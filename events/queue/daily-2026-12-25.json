@@ -1,0 +1,415 @@
+{
+ "id": "daily-2026-12-25",
+ "kind": "daily",
+ "story_type": "daily",
+ "priority": 96,
+ "created": "2026-12-25T11:22:44-05:00",
+ "expires": "2026-12-25T12:00:00-05:00",
+ "tickers": [],
+ "headline_hint": "Mostly Markets Daily: <the story while markets are shut>",
+ "instructions": "Markets are closed today (Friday 25 December). Tell the story Wall Street is chewing on and set up the next session: a narrative lede, then 6 to 8 takes, each one claim with one chart or stat block, What's next and The numbers. Follow the daily template in docs/STYLE.md.",
+ "quotes_asof": "2026-12-25T07:57:40-05:00",
+ "pack": {
+  "markets": {
+   ".SPX": {
+    "price": 7430.93,
+    "change": 52.49,
+    "change_pct": 0.71,
+    "prev_close": 7430.93,
+    "open": 7396.35,
+    "high": 7436.59,
+    "low": 7393.87,
+    "volume": 0,
+    "time": "2026-12-24",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 7844.52,
+    "yr_low": 6316.91,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "S&P 500"
+   },
+   ".IXIC": {
+    "price": 25187.151,
+    "change": 158.189,
+    "change_pct": 0.63,
+    "prev_close": 25187.151,
+    "open": 25111.048,
+    "high": 25258.413,
+    "low": 25108.72,
+    "volume": 776592188,
+    "time": "2026-12-24",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 27722.75,
+    "yr_low": 20690.25,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Nasdaq Composite"
+   },
+   ".DJI": {
+    "price": 50539.15,
+    "change": 432.69,
+    "change_pct": 0.86,
+    "prev_close": 50539.15,
+    "open": 50234.93,
+    "high": 50554.51,
+    "low": 50223.47,
+    "volume": 233653745,
+    "time": "2026-12-24",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 54744.33,
+    "yr_low": 45057.28,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Dow Jones Industrial Average"
+   },
+   ".RUT": {
+    "price": 2701.397,
+    "change": 12.617,
+    "change_pct": 0.47,
+    "prev_close": 2701.397,
+    "open": 2694.651,
+    "high": 2709.375,
+    "low": 2693.392,
+    "volume": 0,
+    "time": "2026-12-24",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 3069.71,
+    "yr_low": 2404.99,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Russell 2000"
+   },
+   ".VIX": {
+    "price": 14.82,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "prev_close": 14.82,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
+    "volume": 0,
+    "time": "2026-12-24",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 40.03,
+    "yr_low": 13.38,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "VIX"
+   },
+   "US10Y": {
+    "price": 5.028,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "prev_close": 5.028,
+    "open": 5.017,
+    "high": 5.044,
+    "low": 5.009,
+    "volume": 0,
+    "time": "2026-12-24T14:30:00.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.37,
+    "yr_low": 3.93,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "10-year Treasury yield"
+   },
+   "US2Y": {
+    "price": 4.855,
+    "change": -0.01,
+    "change_pct": 0.0234,
+    "prev_close": 4.865,
+    "open": 4.862,
+    "high": 4.873,
+    "low": 4.849,
+    "volume": 0,
+    "time": "2026-12-24T14:29:13.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5.03,
+    "yr_low": 3.37,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "2-year Treasury yield"
+   },
+   "@CL.1": {
+    "price": 80.63,
+    "change": -0.66,
+    "change_pct": -0.81,
+    "prev_close": 81.29,
+    "open": 81.18,
+    "high": 81.43,
+    "low": 80.24,
+    "volume": 81784,
+    "time": "2026-12-24",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 119.48,
+    "yr_low": 55.76,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "WTI crude oil"
+   },
+   "@LCO.1": {
+    "price": 90.59,
+    "change": -0.06,
+    "change_pct": -0.07,
+    "prev_close": 90.65,
+    "open": 90.35,
+    "high": 90.94,
+    "low": 89.45,
+    "volume": 0,
+    "time": "2026-12-26T00:55:03.000+0100",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 126.41,
+    "yr_low": 59.75,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Brent crude oil"
+   },
+   "@GC.1": {
+    "price": 3651.5,
+    "change": 32.9,
+    "change_pct": 0.91,
+    "prev_close": 3618.6,
+    "open": 3641.6,
+    "high": 3677.6,
+    "low": 3621.4,
+    "volume": 61849,
+    "time": "2026-12-24",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 5586.2,
+    "yr_low": 3425.2,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Gold"
+   },
+   "BTC.CM=": {
+    "price": 50254.5,
+    "change": 1860.68,
+    "change_pct": 3.84,
+    "prev_close": 48393.82,
+    "open": 48551.55,
+    "high": 50652.24,
+    "low": 48392.88,
+    "volume": 0,
+    "time": "2026-12-25T07:57:36.000-0500",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 97915.9,
+    "yr_low": 40906.74,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "Bitcoin"
+   },
+   ".DXY": {
+    "price": 106.064,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "prev_close": 106.064,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
+    "volume": 0,
+    "time": "2026-12-24",
+    "mktcap": null,
+    "pe": null,
+    "fpe": null,
+    "yr_high": 106.65,
+    "yr_low": 95.55,
+    "dividend_yield": null,
+    "ext": null,
+    "status": "REG_MKT",
+    "name": "US dollar index"
+   }
+  },
+  "session": "2026-12-24",
+  "moves": [
+   {
+    "ticker": "GIS",
+    "name": "General Mills",
+    "close": 30.93,
+    "change_pct": 2.11,
+    "our_stories": [
+     "/news/2026-12-24/3-dividend-stocks-wed-skip-and-1-we-like-general-mills-alexandria-maa-and-vici/"
+    ]
+   },
+   {
+    "ticker": "SPOT",
+    "name": "Spotify",
+    "close": 621.6,
+    "change_pct": 1.49,
+    "our_stories": []
+   },
+   {
+    "ticker": "LLY",
+    "name": "Eli Lilly",
+    "close": 1349.81,
+    "change_pct": 1.4,
+    "our_stories": []
+   },
+   {
+    "ticker": "PNW",
+    "name": "Pinnacle West Capital",
+    "close": 99.77,
+    "change_pct": 1.07,
+    "our_stories": []
+   },
+   {
+    "ticker": "MAS",
+    "name": "Masco",
+    "close": 77.62,
+    "change_pct": 0.65,
+    "our_stories": []
+   },
+   {
+    "ticker": "LH",
+    "name": "Labcorp",
+    "close": 381.27,
+    "change_pct": 0.41,
+    "our_stories": []
+   },
+   {
+    "ticker": "PTC",
+    "name": "PTC",
+    "close": 196.94,
+    "change_pct": 0.23,
+    "our_stories": []
+   }
+  ],
+  "stories_since": [
+   {
+    "title": "Ares (ARES) Agrees to Buy NextEra-Backed XPLR Infrastructure for $1.04 Billion",
+    "path": "/news/2026-12-25/ares-ares-agrees-to-buy-nextera-backed-xplr-infrastructure-for-104-billion/",
+    "type": "brief",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "Disney (DIS) Avengers Film Opens to $977 Million, Second-Best Ever",
+    "path": "/news/2026-12-25/disney-dis-avengers-doomsday-opens-to-977-million-second-best-ever/",
+    "type": "brief",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "2 AI Infrastructure Stocks We Like and 1 We'd Skip: Arista, Amphenol and Coherent",
+    "path": "/news/2026-12-24/2-ai-infrastructure-stocks-we-like-and-1-wed-skip-arista-amphenol-and-coherent/",
+    "type": "list",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "3 Beaten-Down Quality Stocks We Like and 1 We'd Skip: Reddit, Lam, Pentair and Boeing",
+    "path": "/news/2026-12-24/3-beaten-down-quality-stocks-we-like-and-1-wed-skip-reddit-lam-pentair-and-boeing/",
+    "type": "list",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "3 Dividend Stocks We'd Skip and 1 We Like: General Mills, Alexandria, MAA and Vici",
+    "path": "/news/2026-12-24/3-dividend-stocks-wed-skip-and-1-we-like-general-mills-alexandria-maa-and-vici/",
+    "type": "list",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "3 High-Margin Stocks We Like and 1 We'd Skip: Incyte, eBay, Etsy and Rubrik",
+    "path": "/news/2026-12-24/3-high-margin-stocks-we-like-and-1-wed-skip-incyte-ebay-etsy-and-rubrik/",
+    "type": "list",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Nvidia Won Back 90% of Its Chip-Bill Loss as Stocks Shrugged Off Hot Inflation",
+    "path": "/daily/2026-12-24/",
+    "type": "daily",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Dutch Court Orders Meta (META) to Halt Smart-Glasses Sales in the Netherlands",
+    "path": "/news/2026-12-24/dutch-court-orders-meta-meta-to-halt-smart-glasses-sales-in-the-netherlands/",
+    "type": "brief",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Imperial Brands Backs Altria (MO) and Japan Tobacco's \u00a340 Offer and Extends the Deadline",
+    "path": "/news/2026-12-24/imperial-brands-backs-altria-mo-and-japan-tobaccos-40-offer-and-extends-the-deadline/",
+    "type": "brief",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Moderna (MRNA) and Recordati's Rare-Disease mRNA Drug Cut Metabolic Crises by 54%",
+    "path": "/news/2026-12-24/moderna-mrna-and-recordatis-rare-disease-mrna-drug-cut-metabolic-crises-by-54/",
+    "type": "brief",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Palo Alto Networks (PANW) Agrees to Buy AI Attack-Testing Startup Terra Security",
+    "path": "/news/2026-12-24/palo-alto-networks-panw-agrees-to-buy-ai-attack-tester-terra-security/",
+    "type": "brief",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Stock Market Today: The Trade Truce Lifts Stocks Into Christmas as Chips Lag",
+    "path": "/news/2026-12-24/stock-market-today-the-trade-truce-lifts-stocks-into-christmas-as-chips-lag/",
+    "type": "market-wrap",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Trump Says He Will Sign the Chip Export Bill He Warned Could Start a Trade War",
+    "path": "/news/2026-12-24/trump-says-he-will-sign-the-chip-export-bill-he-warned-could-start-a-trade-war/",
+    "type": "brief",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Why Generac (GNRC) Stock Is Soaring Today",
+    "path": "/news/2026-12-24/why-generac-gnrc-stock-is-up-today/",
+    "type": "why-it-moved",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Why Strategy (MSTR) Stock Is Soaring Today",
+    "path": "/news/2026-12-24/why-strategy-mstr-stock-is-up-today/",
+    "type": "why-it-moved",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Why Tapestry (TPR) Stock Is Soaring Today",
+    "path": "/news/2026-12-24/why-tapestry-tpr-stock-is-up-today/",
+    "type": "why-it-moved",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "Why Wall Street Thinks the AI Boom Will Keep the Dollar Strong in 2027",
+    "path": "/news/2026-12-24/why-wall-street-thinks-the-ai-boom-will-keep-the-dollar-strong/",
+    "type": "narrative",
+    "date": "2026-12-24"
+   }
+  ],
+  "reporting_today": []
+ }
+}
