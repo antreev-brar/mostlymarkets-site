@@ -1,3 +1,7 @@
 Writer run, Friday 25 December, about 6:25 a.m. ET (market closed for Christmas):
 
 `data/prices/*.csv` still end on 16 December for 575 of 582 tickers (DIS, NVDA, AAPL checked), now seven sessions stale (17, 18, 21, 22, 23 and 24 December are missing). The previous ALERT.md was removed at 00:50 ET, but this part has not recovered. `facts.py` and every price-file chart (`price`, `compare`, `moves`, `treemap`, `contrib`) are stuck at 16 December. `data/quotes/latest.json` is current ("asof 2026-12-25T05:30:10-05:00"), so this run used quote-based `stat` blocks instead.
+
+Writer run, Friday 25 December, about 10:30 a.m. ET (market closed for Christmas):
+
+The data branch has stopped updating. Its last commit is "data 2026-12-25 05:30 ET" (10:30 UTC), and `data/quotes/latest.json` says "asof 2026-12-25T05:30:10-05:00", five hours old, past the 3-hour limit for a non-trading day. The data job should run every 30 minutes, so about ten runs are missing. The price files still end on 16 December (see above). The story queue was empty and no new news has arrived since 05:30 ET, so this run wrote no stories. The Ares (XPLR) and Disney (Avengers) stories pushed this morning still have no covers drawn.
