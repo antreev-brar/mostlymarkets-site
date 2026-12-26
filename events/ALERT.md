@@ -9,3 +9,7 @@ The queue was empty and no uncovered material news was found (the TSMC 2027 pric
 Writer run, Saturday 26 December, about 12:40 p.m. ET (market closed):
 
 The data job is running again: the data branch says "data 2026-12-26 12:18 ET" and the queue now holds today's Daily, narrative, viewpoints, two lists and a breakdown. The price files have still not recovered: `data/prices/*.csv` end on 16 December for 575 of 582 tickers, so `facts.py` and every computed price chart (`price`, `compare`, `moves`, `treemap`, `contrib`) are stuck there, and the daily pack's `week_moves` shows 0.0% for most stocks. The weekend Daily used quote-based `hbars` and `stat` blocks, with week changes taken from the 18 December closes in last Saturday's edition.
+
+Writer run, Saturday 26 December, about 3:45 p.m. ET:
+
+Still broken: `data/prices/*.csv` end on 16 December (checked DIS, REGN, AAPL), so `facts.py` and computed price charts stop there. Quotes are current (24 December close). This run's momentum list computed six-month returns to 24 December from the quote files and drew its `compare` chart to 16 December; the Disney breakdown's price chart also ends on 16 December.
