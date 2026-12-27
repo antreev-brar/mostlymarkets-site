@@ -2,7 +2,7 @@
 title = "3 High-Margin Stocks We Like and 1 We'd Skip: Fortinet, Veeva, Salesforce and Datadog"
 dek = "All four keep about four-fifths of each sales dollar after direct costs. Fortinet, Veeva and Salesforce turn it into real profit; Datadog keeps almost none of it at 65 times earnings."
 type = "list"
-published = 2026-12-27T16:05:00-05:00
+published = 2026-12-27T15:40:00-05:00
 author = "theo-park"
 tickers = ["FTNT", "VEEV", "CRM", "DDOG"]
 event = "list-2026-12-27-3"
