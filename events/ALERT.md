@@ -11,3 +11,7 @@ Still unresolved, and the data job is now behind as well. The last data commit i
 Writer run, Sunday 27 December, about 12:50 p.m. ET:
 
 Quotes have recovered (`data/quotes/latest.json` asof 12:30 p.m. ET, data commit "data 2026-12-27 12:47 ET") and the 12:25 p.m. ET data run queued today's events. The price files are still broken: `data/prices/*.csv` end on 16 December (checked AAPL, NVDA, UBER, VLO). This run published six stories (Sunday Daily, narrative, viewpoints, week-ahead, two lists) using quotes, filings and sourced figures only, with no computed price, compare, moves, treemap or contrib charts. The covers job has drawn nothing since 05:23 UTC, so the Disney breakdown cover brief reworded at 11:36 UTC and today's new covers are still waiting.
+
+Writer run, Sunday 27 December, about 3:45 p.m. ET:
+
+Price files still end on 16 December (checked FTNT, CRM, AAPL, NVDA, EQT after pulling "data 2026-12-27 15:17 ET"); quotes are fresh (asof 3:00 p.m. ET). The covers job has recovered (it drew covers at 18:33 UTC). This run published two stories (a high-margin list and a Salesforce breakdown); the breakdown's one price chart is labelled "to 16 December". Every breakdown candidate in the queue's pack had been broken down in the last 30 days, so this run chose Salesforce, which was not in the pack.
