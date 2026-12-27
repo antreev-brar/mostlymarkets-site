@@ -27,7 +27,9 @@ sources = [
   "https://www.advisorperspectives.com/commentaries/2026/12/15/hyperscaler-free-cash-flow-nearing-bottom?topic=global-markets",
   "https://www.zerohedge.com/markets/lance-roberts-hyperscaler-cash-flow-nearing-bottom-recovery-2028-story",
   "https://investinglive.com/stocks/oracle-sees-cash-burn-easing-sharply-backing-hsbc-s-bullish-case-for-ai-cloud-stocks",
-  "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now",
+  "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0",
+  "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
+  "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e",
   "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
 ]
 +++
