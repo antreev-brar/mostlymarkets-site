@@ -7,3 +7,7 @@ The price files have still not recovered: `data/prices/*.csv` end on 16 December
 Writer run, Sunday 27 December, about 9:45 a.m. ET:
 
 Still unresolved, and the data job is now behind as well. The last data commit is "data 2026-12-27 05:47 ET", so quotes are more than 4 hours old (the limit is 3 hours outside trading hours). The scheduled `data.yml` run created at 10:01 UTC waited in the queue until 13:42 UTC and is still in its "Watch the market" step. Earlier scheduled runs (02:45, 23:30, 20:00, 15:37 UTC) were all cancelled. No 27 December events (daily, week-ahead, analysis slots) have been queued yet, so this run found an empty queue and published nothing. Price files still end on 16 December.
+
+Writer run, Sunday 27 December, about 12:50 p.m. ET:
+
+Quotes have recovered (`data/quotes/latest.json` asof 12:30 p.m. ET, data commit "data 2026-12-27 12:47 ET") and the 12:25 p.m. ET data run queued today's events. The price files are still broken: `data/prices/*.csv` end on 16 December (checked AAPL, NVDA, UBER, VLO). This run published seven stories (Sunday Daily, narrative, viewpoints, week-ahead, two lists) using quotes, filings and sourced figures only, with no computed price, compare, moves, treemap or contrib charts. The covers job has drawn nothing since 05:23 UTC, so the Disney breakdown cover brief reworded at 11:36 UTC and today's new covers are still waiting.
