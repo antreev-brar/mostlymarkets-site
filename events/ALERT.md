@@ -1,0 +1,8 @@
+# Data alert
+
+Writer run, Monday 28 December, about 6:30 a.m. ET:
+
+1. **Price files still end on 16 December.** `data/prices/*.csv` (checked AAPL, NVDA, MU after pulling "data 2026-12-28 05:30 ET") have no rows for 17 to 24 December. The 5:30 a.m. ET data run deleted the previous alert while the problem persists, so the health check appears to clear it on quote freshness alone. Until the price files catch up, `facts.py` and every computed chart (`price`, `compare`, `moves`, `treemap`, `contrib`) stop on 16 December. Today's market wrap, movers and any why-it-moved story need them.
+2. **Quotes are late.** `data/quotes/latest.json` is as of 5:30 a.m. ET; at 6:27 a.m. ET no newer data run had landed (the 6:00 a.m. run is missing).
+
+This run writes the Monday Daily from the pack's markets table, pre-market quotes as of 5:30 a.m. ET (dated as such) and sourced facts, with no computed price charts.
