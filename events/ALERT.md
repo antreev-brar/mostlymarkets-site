@@ -6,3 +6,5 @@ Writer run, Monday 28 December, about 6:30 a.m. ET:
 2. **Quotes are late.** `data/quotes/latest.json` is as of 5:30 a.m. ET; at 6:27 a.m. ET no newer data run had landed (the 6:00 a.m. run is missing).
 
 This run writes the Monday Daily from the pack's markets table, pre-market quotes as of 5:30 a.m. ET (dated as such) and sourced facts, with no computed price charts.
+
+Update, writer run about 7:30 a.m. ET: still no newer data. `data_pull.sh` again pulled "data 2026-12-28 05:30 ET", so quotes are two hours old and the price files still end on 16 December. Also: every `daily` story shares the cover file `assets/covers/story/daily-*.webp` (the slug is "daily" for all editions), so the covers job redraws it each hour and today's Daily shows an older edition's cover ('ROUND TRIP' / 'NVIDIA').
