@@ -2,7 +2,7 @@
 title = "Why Wall Street Thinks Google's Chips Are Loosening Nvidia's (NVDA) Grip"
 dek = "Forecasts have Google's TPUs at 8 million units in 2027 against Nvidia's 9.9 million, and Meta is renting Google chips. But Nvidia's gross margin has held near 75% for four quarters."
 type = "narrative"
-published = 2026-12-29T15:20:00-05:00
+published = 2026-12-29T14:31:00-05:00
 author = "dev-malhotra"
 tickers = ["NVDA", "GOOGL", "AVGO", "META", "AMD", "TSM"]
 themes = ["nvidia-leadership", "ai-capex"]

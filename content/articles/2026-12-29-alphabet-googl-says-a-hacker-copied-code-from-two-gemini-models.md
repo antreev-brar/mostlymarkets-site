@@ -2,7 +2,7 @@
 title = "Alphabet (GOOGL) Says a Hacker Copied Code From Two Gemini Models"
 dek = "Alphabet said an attacker copied code from two Gemini AI models over Christmas. The shares were down 1.7% by early afternoon while cybersecurity stocks rose."
 type = "brief"
-published = 2026-12-29T14:40:00-05:00
+published = 2026-12-29T14:28:00-05:00
 author = "dev-malhotra"
 tickers = ["GOOGL", "CRWD", "PANW"]
 event = "news-GOOGL-2026-12-29-google-says-hacker-stole-code-of-two-gem"

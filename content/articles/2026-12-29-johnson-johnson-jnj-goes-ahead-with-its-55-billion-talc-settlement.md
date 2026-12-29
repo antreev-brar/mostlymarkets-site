@@ -2,7 +2,7 @@
 title = "Johnson & Johnson (JNJ) Goes Ahead With Its $5.5 Billion Talc Settlement"
 dek = "J&J said on Tuesday it is moving forward with its roughly $5.5 billion deal to settle ovarian cancer talc claims after enough plaintiffs signed on. Shares were flat at $259.12."
 type = "brief"
-published = 2026-12-29T14:45:00-05:00
+published = 2026-12-29T14:29:00-05:00
 author = "claire-okafor"
 tickers = ["JNJ"]
 event = "news-JNJ-2026-12-29-j-j-moves-ahead-with-5-5-billion-talc-se"
