@@ -27,3 +27,9 @@ Update, writer run at about 7:35 a.m. ET Wednesday 30 December: **data still sta
 Covers this run: the J&J cover now passes. The Coinbase cover drew garbled marquees on extra slot machines ('SUPRO', 'SUHER'), so its brief was reworded a second and final time, down to a single machine with no other signage. The Oracle, ASML and Meta stories pushed at about 6:30 a.m. ET have no covers yet (covers run 52741179785 has been in progress since 11:32 UTC).
 
 No story this run: the queue holds only the four blocked events, and the headlines (as of 5:30 a.m. ET) carry nothing material we haven't covered.
+
+Update, writer run at about 9:25 a.m. ET Wednesday 30 December: **still stale; the data job is stuck again.** The data branch's last commit is still "data 2026-12-30 05:30 ET", so quotes are about four hours old (past the 45-minute limit) going into the open. Data run 52699399913 was cancelled at 12:57 UTC; run 52699837617 has been "in progress" since then (about 1.5 hours) with nothing landed. `data/prices/MU.csv` still ends on 2026-12-16 although `refresh_marks.json` shows "history" at 2026-12-30. The four why-it-moved events (move-MU, move-MRNA, move-IONQ, move-ALAB) stay queued and expire at noon.
+
+Covers: covers run 52749751342 ended "success" at 14:10 UTC but committed nothing; the newest covers commit is still 929b88d (12:22 UTC). The Oracle, ASML and Meta stories still have no cover files, and the reworded Coinbase brief has not been redrawn. No new covers to check this run.
+
+No story this run: the queue holds only the four blocked events, and the headlines (still as of 5:30 a.m. ET) carry nothing material we haven't covered.
