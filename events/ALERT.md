@@ -33,3 +33,9 @@ Update, writer run at about 9:25 a.m. ET Wednesday 30 December: **still stale; t
 Covers: covers run 52749751342 ended "success" at 14:10 UTC but committed nothing; the newest covers commit is still 929b88d (12:22 UTC). The Oracle, ASML and Meta stories still have no cover files, and the reworded Coinbase brief has not been redrawn. No new covers to check this run.
 
 No story this run: the queue holds only the four blocked events, and the headlines (still as of 5:30 a.m. ET) carry nothing material we haven't covered.
+
+Update, writer run at about 10:25 a.m. ET Wednesday 30 December: **still stale, an hour into the session.** `data_pull.sh` still pulls "data 2026-12-30 05:30 ET", so quotes are about five hours old (past the 45-minute limit). Data run 52699837617 has been "in progress" since 12:57 UTC (about 2.5 hours) with nothing landed, and run 52775496807 is pending behind it. `data/prices/MU.csv` still ends on 2026-12-16 although `refresh_marks.json` shows "history" at 2026-12-30. The four why-it-moved events (move-MU, move-MRNA, move-IONQ, move-ALAB) stay queued and expire at noon.
+
+Covers: no covers commit since 929b88d (12:22 UTC), already checked last run, so nothing new to check. The Oracle, ASML and Meta stories still have no covers, and the reworded Coinbase brief has not been redrawn.
+
+No story this run: the queue holds only the four blocked events, and the headlines (still as of 5:30 a.m. ET) carry nothing material we haven't covered.
