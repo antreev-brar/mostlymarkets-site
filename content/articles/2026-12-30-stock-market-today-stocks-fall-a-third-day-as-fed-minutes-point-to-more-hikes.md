@@ -24,6 +24,9 @@ sources = [
   "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/",
   "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/",
   "https://www.nasdaq.com/articles/stocks-finish-lower-tech-weakness-and-higher-bond-yields",
+  "https://www.marketscreener.com/news/stocks-drop-as-ai-uncertainty-mounts-ce7959d8d08ef12c",
+  "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+  "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-sinks-musk-engineers-174632420.html",
   "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
   "https://www.nbcnews.com/tech/tech-news/snap-pay-500-million-overhaul-platform-us-teen-safety-harm-settlement-rcna617060",
   "https://finance.yahoo.com/markets/stocks/articles/snap-stock-gains-350m-teen-162559808.html",
@@ -46,7 +49,7 @@ Stocks fell for a third straight day on Wednesday, 30 December, after minutes of
 
 Almost all officials judged that further rate increases would likely be appropriate, according to the minutes of the 8–9 December meeting released at 2 p.m. ET, Investing.com and StockAnalysis reported ([our brief](/news/2026-12-30/almost-all-fed-officials-saw-more-rate-hikes-ahead-december-minutes-show/)). The Fed raised its target range by a quarter point to 4% to 4.25% at that meeting, and a couple of officials saw merit in a half-point move instead. Yahoo Finance said the minutes strengthened bets on more than one hike in 2027.
 
-The selling was broad and led by technology, the Associated Press reported. Nvidia ($NVDA) **fell 2.5%** and Meta ($META) 2.3%, and CoreWeave ($CRWV), which rents out AI computing power on borrowed money, fell 4.7%. The Russell 2000 of smaller companies did worst of the big indexes, down 1.53%; small companies lean more on floating-rate loans, so more hikes cost them sooner.
+The selling was broad and led by technology, the Associated Press reported, and Reuters tied part of it to fresh doubts about the AI trade after The New York Times reported that SpaceX engineers had used Anthropic's AI models to help train the Grok chatbot; Elon Musk disputed the report on X, CNBC reported. Nvidia ($NVDA) **fell 2.5%** and Meta ($META) 2.3%, and CoreWeave ($CRWV), which rents out AI computing power on borrowed money, fell 4.7%. The Russell 2000 of smaller companies did worst of the big indexes, down 1.53%; small companies lean more on floating-rate loans, so more hikes cost them sooner.
 
 The bond market had already priced most of it in. The 10-year Treasury yield ended at 5.07%, almost unchanged, and the 2-year yield slipped 0.01 point to 4.85%, by our quotes. Homebuilders, whose buyers pay mortgage rates tied to those yields, fell anyway: Lennar ($LEN) **lost 4.2%**, and D.R. Horton ($DHI) and PulteGroup ($PHM) 2.6% each. We found no company news behind those moves.
 
