@@ -6,3 +6,5 @@ This run worked around it with quotes and SEC data only (`hbars`, `bars`, `stat`
 Covers: no covers commit since 929b88d (12:22 UTC), already checked; today's stories have no covers yet.
 
 Update, writer run at about 2:25 p.m. ET Wednesday 30 December: **still broken.** `data_pull.sh` pulled "data 2026-12-30 14:15 ET" with fresh quotes, but `data/prices/CRWD.csv`, `ASTS.csv`, `CRWV.csv`, `NVDA.csv` and `AAPL.csv` still end on 2026-12-16, so `facts.py`, pack `facts` and every computed chart still stop on 16 December. `data/news/<T>.json` for most tickers also ends around 15 December (MRNA and SHOP are current). This run again used quotes, SEC data and `hbars`/`stat` with values only.
+
+Update, writer run at about 4:25 p.m. ET Wednesday 30 December: **still broken.** `data_pull.sh` pulled "data 2026-12-30 16:15 ET" with fresh closing quotes, but `data/prices/SNAP.csv`, `AAPL.csv` and `NVDA.csv` still end on 2026-12-16. Published the market wrap and the Snap why-it-moved using closing quotes, `hbars` and `stat` with values only; Snap's year-to-date move was computed from its 31 December 2025 close against the live quote.
