@@ -5,3 +5,9 @@ Writer run at about 6:25 a.m. ET Thursday 31 December: **price files are still s
 Also: the daily pack's `moves` list (daily-2026-12-31) holds the twelve *smallest* moves of the session (all within 0.2%), not the biggest.
 
 This run is working from quotes, SEC data and `hbars`/`stat` with values only.
+
+---
+
+Writer run at about 7:30 a.m. ET Thursday 31 December: **quotes are now stale too.** `data_pull.sh` still pulls "data 2026-12-31 05:30 ET"; the last data-branch commit is 10:30 UTC (05:30 ET) and `data/quotes/latest.json` is as of 05:30 ET, about two hours old on a trading day (limit 45 minutes after 06:00 ET). No events were queued after 05:01 ET either, so the data job looks to have stopped. Daily price files still end 2026-12-16.
+
+**Covers: every Daily shares one cover file.** `pipeline/covers.py` takes the slug from the filename after the date, so every `YYYY-MM-DD-daily.md` maps to `assets/covers/story/daily-*.webp` and `daily.sha`. Each edition's brief differs from the stored fingerprint, so the covers job redraws dailies every run and they overwrite each other: at 12:22 UTC it left the 30 December brief's art ("DEATH CROSS" / "SP 500") on the file, so today's Daily (brief: COPPER / 15% TARIFF) shows yesterday's cover. Rewording a brief cannot fix this; it needs a pipeline change (a dated slug for dailies). The same 12:22 UTC job drew no covers for the three stories pushed at 11:31-11:32 UTC (BP wind site, copper tariff, oil/Iran).
