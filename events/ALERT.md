@@ -15,3 +15,9 @@ Writer run at about 7:30 a.m. ET Thursday 31 December: **quotes are now stale to
 ---
 
 Writer run at about 9:25 a.m. ET Thursday 31 December: **still stale, now about four hours.** `data_pull.sh` again pulled "data 2026-12-31 05:30 ET"; quotes and `data/news/*.json` both stop at about 05:30 ET, and no events have been queued since 05:01 ET, with the open five minutes away. The data job looks stopped. Queue empty; this run only reworded four failing cover briefs (ASML, BP, oil, copper) and wrote no stories. The Daily cover is still wrong (no labels, garbled signs) because of the shared `daily-*.webp` file noted above.
+
+---
+
+Writer run at about 10:25 a.m. ET Thursday 31 December: **quotes have recovered; daily price history has not.** `data_pull.sh` pulled "data 2026-12-31 10:15 ET" and later "10:30 ET", with `data/quotes/latest.json` current and events queuing again. But `data/prices/*.csv` (FCX, AAPL, MSTR, PLTR, MU checked) still end on 2026-12-16, so `facts.py`, pack `facts` and every computed chart (`price`, `compare`, `moves`, `treemap`, `contrib`, `stat` with `metric`) stop two weeks back. This run wrote from quotes and SEC data, with `hbars`/`stat` values only.
+
+The `movers-2026-12-30` pack again listed the twelve *smallest* moves of the session (all under 0.2%), so it was skipped. The shared `daily-*.webp` cover file for every Daily (noted above) is unchanged.
