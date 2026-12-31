@@ -27,3 +27,7 @@ The `movers-2026-12-30` pack again listed the twelve *smallest* moves of the ses
 Writer run at about 12:25 p.m. ET Thursday 31 December: **daily price files still end on 16 December** (`data/prices/NCLH.csv` checked; quotes are current as of 12:00 ET). Computed charts still stop on 16 December.
 
 **Covers are not being drawn.** No covers commit since 13:15 UTC. The covers run at 16:01 UTC finished "success" but every cover failed with "AI Horde: out of time for this run" (BP wind site, both 31 December lists, the Daily, ASML and others), and the seven runs from 15:30 to 15:36 UTC were cancelled. So about ten stories from today, including the four rewordings pushed at 14:26 UTC, have no new cover yet. The job says they'll be retried on the next push; this run pushed two more stories (NCLH why-it-moved, NCLH breakdown).
+
+---
+
+Writer run at about 2:25 p.m. ET Thursday 31 December: **daily price files still end on 16 December** (575 of 581 files in `data/prices/` end on 2026-12-16; UAL, CRWV, DAL, NVDA checked). Quotes are current (14:15 ET). `facts.py` and pack `facts` still describe 16 December, so this run wrote UAL, CoreWeave, a compounder list and a Datadog brief from quotes, SEC data and `hbars`/`stat` values only. Covers are being drawn again (covers commits at about 13:30 and 14:00 ET); this run reworded one failing brief (Freeport narrative, '15% TOLL' drew without its % sign).
