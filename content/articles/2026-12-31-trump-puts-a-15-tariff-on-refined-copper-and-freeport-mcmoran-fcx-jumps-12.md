@@ -34,4 +34,4 @@ Freeport-McMoRan ($FCX), the biggest US copper miner, **jumped 12%** to $56.01 i
 
 It reverses the surprise of July 2025, when Trump spared refined metal from his 50% copper tariff and US copper futures fell more than 20%, Bloomberg and ING reported then. The new duty covers cathodes and unwrought copper but not ores, concentrates or scrap, Reuters reported. A tax on imported metal lifts the price of copper sold inside the US, which favors miners that produce there, such as Freeport, and costs wire and pipe makers that buy it; Southern Copper rose 6.7% before the open, Reuters reported.
 
-Freeport had ended Wednesday down 1.5% for 2026, by our prices, so it would finish the year up if the gain holds. The proclamation also opens talks with trading partners, and an analyst told Reuters he expects Chile, the biggest supplier, to seek an exemption.
+Freeport had ended Wednesday down 1.5% for 2026, by our prices, so it would finish the year up if the gain holds. The proclamation also opens talks with trading partners, and an analyst told Reuters that Chile, the biggest supplier, is likely to seek an exemption.
