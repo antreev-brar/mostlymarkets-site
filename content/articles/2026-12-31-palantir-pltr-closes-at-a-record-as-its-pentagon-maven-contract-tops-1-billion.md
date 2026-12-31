@@ -1,6 +1,6 @@
 +++
 title = "Palantir (PLTR) Closes at a Record as Its Pentagon Maven Contract Tops $1 Billion"
-dek = "Palantir closed at a record $212.92 on Wednesday, up 24% in December, after William Blair put its Maven contract's run rate at $1.1 billion, up 158% in a year."
+dek = "Palantir closed at a record $212.92 on Wednesday, up 26% in December, after William Blair put its Maven contract's run rate at $1.1 billion, up 158% in a year."
 type = "brief"
 published = 2026-12-31T10:31:01-05:00
 author = "dev-malhotra"
@@ -23,7 +23,7 @@ sources = [
 ]
 +++
 
-Palantir ($PLTR) **closed at a record $212.92** on Wednesday, up 2.1% on the day and 23.7% in December, by our prices, as analysts pointed to the Pentagon's growing use of its Maven AI software. William Blair estimated that Maven Smart System, Palantir's biggest contract, has reached an annual revenue run rate of $1.1 billion, up 158% from a year earlier, Yahoo Finance and Futu's Moomoo News reported.
+Palantir ($PLTR) **closed at a record $212.92** on Wednesday, up 2.1% on the day and 26.4% in December, by our prices, as analysts pointed to the Pentagon's growing use of its Maven AI software. William Blair estimated that Maven Smart System, Palantir's biggest contract, has reached an annual revenue run rate of $1.1 billion, up 158% from a year earlier, Yahoo Finance and Futu's Moomoo News reported.
 
 ```stat
 [{"value": "$212.92", "label": "Palantir's record close", "note": "Wednesday, 30 December; up 19.8% in 2026", "tone": "up"},
