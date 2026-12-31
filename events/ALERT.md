@@ -21,3 +21,9 @@ Writer run at about 9:25 a.m. ET Thursday 31 December: **still stale, now about 
 Writer run at about 10:25 a.m. ET Thursday 31 December: **quotes have recovered; daily price history has not.** `data_pull.sh` pulled "data 2026-12-31 10:15 ET" and later "10:30 ET", with `data/quotes/latest.json` current and events queuing again. But `data/prices/*.csv` (FCX, AAPL, MSTR, PLTR, MU checked) still end on 2026-12-16, so `facts.py`, pack `facts` and every computed chart (`price`, `compare`, `moves`, `treemap`, `contrib`, `stat` with `metric`) stop two weeks back. This run wrote from quotes and SEC data, with `hbars`/`stat` values only.
 
 The `movers-2026-12-30` pack again listed the twelve *smallest* moves of the session (all under 0.2%), so it was skipped. The shared `daily-*.webp` cover file for every Daily (noted above) is unchanged.
+
+---
+
+Writer run at about 12:25 p.m. ET Thursday 31 December: **daily price files still end on 16 December** (`data/prices/NCLH.csv` checked; quotes are current as of 12:00 ET). Computed charts still stop on 16 December.
+
+**Covers are not being drawn.** No covers commit since 13:15 UTC. The covers run at 16:01 UTC finished "success" but every cover failed with "AI Horde: out of time for this run" (BP wind site, both 31 December lists, the Daily, ASML and others), and the seven runs from 15:30 to 15:36 UTC were cancelled. So about ten stories from today, including the four rewordings pushed at 14:26 UTC, have no new cover yet. The job says they'll be retried on the next push; this run pushed two more stories (NCLH why-it-moved, NCLH breakdown).
