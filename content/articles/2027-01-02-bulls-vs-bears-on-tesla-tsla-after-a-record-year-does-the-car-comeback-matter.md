@@ -6,7 +6,7 @@ published = 2027-01-02T12:42:26-05:00
 author = "marcus-lindqvist"
 tickers = ["TSLA"]
 event = "viewpoints-2027-01-02"
-themes = ["tsla-autonomy"]
+themes = ["tesla-autonomy"]
 moves = [
   { ticker = "TSLA", price = 389.99, change_pct = 0.63, session = "close", asof = 2026-12-31T16:00:00-05:00 },
 ]
