@@ -1,3 +1,0 @@
-# ALERT: price files still end on 16 December
-
-Writer run at about 10:40 p.m. ET Friday 1 January (market holiday): the earlier ALERT was removed at 6:20 p.m. ET, but the price files in `data/prices/` still end on 2026-12-16 (A.csv checked; `facts.py` for EOG, XOM and DAL returns 16 December closes). Quotes are fresh (`data/quotes/latest.json` as of 10:00 p.m. ET). So `price`, `compare`, `moves`, `treemap` and `contrib` charts and `facts.py` still stop at 16 December. This run used `stat` blocks from closing quotes instead. The daily history refresh for `data/prices` needs fixing before Monday's open.
